@@ -132,7 +132,7 @@ La cérémonie civile se tient à la mairie. Si votre réception commence plus t
 
 ### Texte pour une cérémonie laïque ou religieuse
 
-Une cérémonie laïque ou religieuse donne souvent une autre couleur au faire-part. Vous pouvez évoquer le lieu, la musique, les personnes qui vous entourent ou l’idée de vous retrouver. Gardez toutefois une phrase lisible pour l’horaire et l’adresse. Les invités doivent pouvoir rêver un peu, puis savoir où se garer.
+Une cérémonie laïque ou religieuse donne souvent une autre couleur au faire-part. Vous pouvez évoquer le lieu, la musique, les personnes qui vous entourent ou l’idée de vous retrouver. Gardez toutefois une phrase lisible pour l’horaire et l’adresse. Les invités doivent pouvoir rêver un peu, puis savoir où se garer. Avant d’annoncer l’heure du vin d’honneur, gardez en tête qu’une [cérémonie laïque dure en général 20 à 45 minutes](/blog/ceremonie-laique/#deroulement).
 
 > **Modèle cérémonie laïque**  
 > [Prénom] et [Prénom] vous invitent à partager avec eux une journée qui leur ressemble.  

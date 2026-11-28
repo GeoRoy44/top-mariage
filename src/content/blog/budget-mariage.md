@@ -174,7 +174,7 @@ Dans votre budget, séparez les formalités administratives de ce qui relève de
 
 ### Cérémonie religieuse ou laïque : faire préciser le périmètre
 
-Une cérémonie religieuse ou laïque peut appeler des choix différents : lieu, livret, musique, fleurs, officiant, sonorisation ou transport. Rien n’est automatique. Rien ne doit être supposé. Demandez ce qui est inclus, ce qui reste à organiser et qui intervient à quel moment.
+Une cérémonie religieuse ou laïque peut appeler des choix différents : lieu, livret, musique, fleurs, officiant, sonorisation ou transport. Rien n’est automatique. Rien ne doit être supposé. Demandez ce qui est inclus, ce qui reste à organiser et qui intervient à quel moment. Pour une cérémonie laïque, chiffrez aussi l’officiant : son tarif dépend surtout du temps de préparation, comme je l’explique en détaillant [ce que coûte un officiant de cérémonie laïque](/blog/ceremonie-laique/#cout-officiant).
 
 Un **wedding planner** peut aussi accompagner cette coordination. Mais le mot recouvre des missions variées. Certains professionnels gèrent seulement le jour J. D’autres suivent les prestataires, les contrats et la scénographie. Là encore, il faut comparer ce qui se trouve réellement derrière le nom.
 

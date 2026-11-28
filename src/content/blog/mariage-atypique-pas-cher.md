@@ -274,7 +274,7 @@ Choisissez une palette sobre, quelques fleurs et des objets empruntés. Un repas
 
 ### Une cérémonie laïque est-elle obligatoire ?
 
-Non, vous pouvez choisir un mariage civil sans cérémonie symbolique supplémentaire. Le passage légal en mairie reste distinct des choix de réception et de mise en scène. Contactez le service d’état civil pour préparer votre situation.
+Non, vous pouvez choisir un mariage civil sans cérémonie symbolique supplémentaire. Le passage légal en mairie reste distinct des choix de réception et de mise en scène. Contactez le service d’état civil pour préparer votre situation. Si vous en voulez une, voici [comment se déroule une cérémonie laïque](/blog/ceremonie-laique/#deroulement) et qui peut l’officier.
 
 ### Le mariage en semaine coûte-t-il moins cher ?
 
