@@ -2,7 +2,7 @@
 title: "Se marier à la mairie sans cérémonie : le cadre d’un mariage simple"
 description: "Se marier à la mairie sans cérémonie : témoins, démarches et choix facultatifs. Préparez votre passage à la mairie, sans fête ni réception imposée."
 pubDate: 2026-10-01
-updatedDate: 2026-11-27
+updatedDate: 2026-11-29
 category: "organisation-mariage"
 tags:
   - mariage mairie
@@ -250,6 +250,14 @@ Gardez enfin ces questions pour votre échange avec la mairie :
 
 Non : le mariage exige deux témoins au minimum et quatre au maximum, selon [l’article 75](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006). Si vous rencontrez une difficulté, contactez la mairie sans attendre. Un agent municipal n’est pas tenu d’accepter cette fonction, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1248).
 
+### Quel délai pour se marier rapidement à la mairie ?
+
+Vous pouvez vous marier au plus tôt le dixième jour qui suit la publication des bans, sauf dispense du procureur, selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Vous fixez la date en accord avec la mairie, à condition que votre dossier soit complet. Demandez au service état civil quand déposer ce dossier et quels créneaux restent libres.
+
+### Peut-on se marier en semaine à la mairie ?
+
+Oui, si la mairie est d’accord : vous fixez le jour de la célébration avec elle, à condition que votre dossier soit complet, indique [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Au dépôt du dossier, proposez au service état civil le jour de semaine qui vous convient et demandez quels horaires restent libres.
+
 ### L’échange des alliances est-il imposé par la cérémonie civile ?
 
 L’échange des alliances ne figure pas parmi les actes prescrits par [l’article 75 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006). Indiquez votre préférence à la mairie avant le rendez-vous. Demandez comment se déroule la célébration prévue, plutôt que de vous fier aux habitudes d’un autre couple.
@@ -261,6 +269,10 @@ Oui : aucune réception après la célébration n’est prescrite par [l’artic
 ### Un mariage sans fête dispense-t-il de la publication des bans ?
 
 Non : l’absence de fête ne figure pas parmi les motifs de dispense présentés par [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Une dispense de publication peut être demandée au procureur pour un motif grave, selon [cette fiche](https://www.service-public.fr/particuliers/vosdroits/F930). Votre souhait de discrétion ne dispense donc pas automatiquement d’affichage.
+
+### Comment se marier en toute discrétion ?
+
+Limitez les invitations à vos témoins, deux à quatre selon [l’article 75](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006), et à quelques proches qui comptent pour vous. La célébration reste toutefois publique, avec des bans affichés dix jours, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Vous décidez ensuite librement quand annoncer la nouvelle au reste de votre entourage.
 
 <a id="preparer-votre-passage"></a>
 
@@ -292,7 +304,7 @@ Demandez ce qui reste à fournir, quand la date sera confirmée et comment prép
     "url": "https://top-mariage.fr/"
   },
   "datePublished": "2026-10-01",
-  "dateModified": "2026-11-27"
+  "dateModified": "2026-11-29"
 }
 </script>
 <script type="application/ld+json">
@@ -306,6 +318,22 @@ Demandez ce qui reste à fournir, quand la date sera confirmée et comment prép
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Non : le mariage exige deux témoins au minimum et quatre au maximum, selon l’article 75 . Si vous rencontrez une difficulté, contactez la mairie sans attendre. Un agent municipal n’est pas tenu d’accepter cette fonction, rappelle Service-Public ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel délai pour se marier rapidement à la mairie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous pouvez vous marier au plus tôt le dixième jour qui suit la publication des bans, sauf dispense du procureur, selon Service-Public. Vous fixez la date en accord avec la mairie, à condition que votre dossier soit complet. Demandez au service état civil quand déposer ce dossier et quels créneaux restent libres."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on se marier en semaine à la mairie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, si la mairie est d’accord : vous fixez le jour de la célébration avec elle, à condition que votre dossier soit complet, indique Service-Public. Au dépôt du dossier, proposez au service état civil le jour de semaine qui vous convient et demandez quels horaires restent libres."
       }
     },
     {
@@ -330,6 +358,14 @@ Demandez ce qui reste à fournir, quand la date sera confirmée et comment prép
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Non : l’absence de fête ne figure pas parmi les motifs de dispense présentés par Service-Public . Une dispense de publication peut être demandée au procureur pour un motif grave, selon cette fiche . Votre souhait de discrétion ne dispense donc pas automatiquement d’affichage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment se marier en toute discrétion ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Limitez les invitations à vos témoins, deux à quatre selon l’article 75, et à quelques proches qui comptent pour vous. La célébration reste toutefois publique, avec des bans affichés dix jours, rappelle Service-Public. Vous décidez ensuite librement quand annoncer la nouvelle au reste de votre entourage."
       }
     }
   ]
