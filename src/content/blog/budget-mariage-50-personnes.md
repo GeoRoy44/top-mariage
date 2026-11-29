@@ -200,28 +200,6 @@ draft: true
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Budget mariage 50 personnes : une réception intime à organiser",
-  "name": "Budget mariage 50 personnes : une réception intime à organiser",
-  "description": "Budget mariage 50 personnes : lieu, repas, boissons et dépenses à anticiper pour organiser une réception intimiste.",
-  "url": "https://top-mariage.fr/blog/budget-mariage-50-personnes/",
-  "author": {
-    "@type": "Organization",
-    "name": "Top Mariage"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Top Mariage"
-  },
-  "datePublished": "2026-09-25",
-  "dateModified": "2026-09-25",
-  "mainEntityOfPage": "https://top-mariage.fr/blog/budget-mariage-50-personnes/"
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {

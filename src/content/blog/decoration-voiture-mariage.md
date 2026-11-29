@@ -167,31 +167,6 @@ La voiture décorée se règle en quelques décisions : un style repris de votre
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Décoration de voiture de mariage : idées par style, fixation sans dégâts et règles de la route",
-  "name": "Décoration de voiture de mariage : idées par style, fixation sans dégâts et règles de la route",
-  "description": "Idées pour décorer la voiture des mariés selon le style et la somme prévue, fixations qui ménagent la carrosserie, code de la route et rôles du jour J.",
-  "inLanguage": "fr-FR",
-  "url": "https://top-mariage.fr/blog/decoration-voiture-mariage/",
-  "mainEntityOfPage": "https://top-mariage.fr/blog/decoration-voiture-mariage/",
-  "image": "https://top-mariage.fr/images/decoration-voiture-mariage-partage.webp",
-  "author": {
-    "@type": "Person",
-    "name": "Coralie Foussard",
-    "url": "https://top-mariage.fr/a-propos/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Top Mariage",
-    "url": "https://top-mariage.fr/"
-  },
-  "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {

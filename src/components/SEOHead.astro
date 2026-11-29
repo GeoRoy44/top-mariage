@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import seoMetadata from '../data/seo-metadata.json';
+import ArticleJsonLd from './ArticleJsonLd.astro';
 
 interface Props {
   title: string;
@@ -31,3 +32,4 @@ const imageUrl = article?.data.image ? new URL(article.data.image, Astro.site) :
 <meta name="twitter:card" content="summary" />
 {article && <meta property="article:published_time" content={article.data.pubDate.toISOString()} />}
 {article?.data.updatedDate && <meta property="article:modified_time" content={article.data.updatedDate.toISOString()} />}
+{article && <ArticleJsonLd article={article} url={canonicalUrl} />}

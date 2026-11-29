@@ -287,31 +287,6 @@ Demandez ce qui reste à fournir, quand la date sera confirmée et comment prép
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Se marier à la mairie sans cérémonie : le cadre d’un mariage simple",
-  "name": "Se marier à la mairie sans cérémonie : le cadre d’un mariage simple",
-  "description": "Se marier à la mairie sans cérémonie : témoins, démarches et choix facultatifs. Préparez votre passage à la mairie, sans fête ni réception imposée.",
-  "inLanguage": "fr-FR",
-  "url": "https://top-mariage.fr/blog/mariage-mairie-sans-ceremonie/",
-  "mainEntityOfPage": "https://top-mariage.fr/blog/mariage-mairie-sans-ceremonie/",
-  "image": "https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/f7707e71-937b-5e84-b0a2-9d3f3b8f1e86/ff65e6a8-7fa7-5800-a68d-40c87b06ce82.jpg",
-  "author": {
-    "@type": "Person",
-    "name": "Coralie Foussard",
-    "url": "https://top-mariage.fr/a-propos/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Top Mariage",
-    "url": "https://top-mariage.fr/"
-  },
-  "datePublished": "2026-10-01",
-  "dateModified": "2026-11-29"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
