@@ -196,6 +196,8 @@ Préparez votre **mariage sans réception** avec ce que vous possédez déjà. A
 - Le trajet, le stationnement et l’accessibilité du lieu.
 - Une tenue déjà présente dans votre garde-robe.
 
+Une robe courte, un tailleur ou un costume que vous avez déjà font une bonne [tenue de mariage civil](/blog/tenue-mariage-civil/).
+
 Pour les éventuels services payants, gardez cet ordre :
 
 1. Confirmez les disponibilités du couple et des témoins.

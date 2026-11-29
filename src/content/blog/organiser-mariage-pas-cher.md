@@ -156,7 +156,7 @@ Pour les faire-part, comparez une carte simple avec une invitation numérique. M
 
 Sur Vinted, en dépôt-vente ou en boutique, additionnez le vêtement, les retouches, le nettoyage et les accessoires. Une robe peu chère mais difficile à ajuster peut dépasser votre enveloppe. Vérifiez les mesures et les conditions de retour avant d’acheter.
 
-Vous pouvez aussi réutiliser une tenue, emprunter un accessoire ou choisir des chaussures que vous reporterez. Ne transformez pas l’économie des mariés en achats obligatoires pour les témoins.
+Vous pouvez aussi réutiliser une tenue, emprunter un accessoire ou choisir des chaussures que vous reporterez. Une robe courte, un tailleur pantalon ou un costume de prêt-à-porter suffisent souvent comme [tenue de mariage civil](/blog/tenue-mariage-civil/). Ne transformez pas l’économie des mariés en achats obligatoires pour les témoins.
 
 ### Choisir les alliances selon votre enveloppe
 

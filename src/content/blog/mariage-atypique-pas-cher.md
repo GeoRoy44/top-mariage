@@ -154,7 +154,7 @@ Explorez Vinted, les dépôts-vente ou les boutiques de seconde main, puis ajout
 
 ### 16. Réutiliser une tenue et choisir un accessoire fort
 
-Un costume déjà porté, une robe simple ou un ensemble de votre garde-robe peut convenir. Donnez une touche personnelle avec un bijou de famille ou un accessoire choisi, sans multiplier les achats.
+Un costume déjà porté, une robe simple ou un ensemble de votre garde-robe peut convenir. Donnez une touche personnelle avec un bijou de famille ou un accessoire choisi, sans multiplier les achats. Un tailleur pantalon ou une combinaison que vous avez déjà font aussi de belles [tenues pour un mariage à la mairie](/blog/tenue-mariage-civil/).
 
 ### 17. Envoyer un faire-part numérique
 
