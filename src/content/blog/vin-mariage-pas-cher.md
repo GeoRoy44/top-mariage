@@ -2,7 +2,7 @@
 title: "Vin pour mariage pas cher : choix, quantités et bonnes pistes d’achat"
 description: "Choisissez un vin pour mariage pas cher : sélection à prix relevés, accords, calcul des bouteilles pour 50 à 150 invités et frais à vérifier avant l’achat."
 pubDate: 2026-10-16
-updatedDate: 2026-10-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - vin mariage pas cher
@@ -138,6 +138,8 @@ Prévoyez une offre sans alcool pour tous, aucune boisson alcoolisée pour les m
 | Traiteur | Forfait coordonné avec le service | Quantités, références, verrerie, horaires et exclusions |
 
 La vente directe n’est pas automatiquement la moins chère une fois le déplacement ou la livraison ajouté. De même, un forfait traiteur plus cher par bouteille peut comprendre des services que vous devriez financer autrement.
+
+Mon conseil : je ne recommande pas une formule plutôt que l’autre par principe. Je compare les deux à périmètre identique : prix des bouteilles, droit de bouchon éventuel, livraison, stockage, mise au frais, verrerie, service et reprise des bouteilles non ouvertes. L’achat direct se défend quand vous voulez choisir précisément vos vins et que leur prise en charge le jour J est clairement organisée ; le forfait du traiteur ou du lieu, quand vous préférez tout centraliser, à condition d’en vérifier les références, les quantités et les exclusions.
 
 ### Acheter au carton sans suracheter
 
