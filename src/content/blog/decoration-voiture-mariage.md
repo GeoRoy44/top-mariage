@@ -2,7 +2,7 @@
 title: "Décoration de voiture de mariage : idées par style, fixation sans dégâts et règles de la route"
 description: "Idées pour décorer la voiture des mariés selon le style et la somme prévue, fixations qui ménagent la carrosserie, code de la route et rôles du jour J."
 pubDate: 2026-11-27
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - décoration voiture mariage
@@ -116,7 +116,7 @@ Désignez une personne pour poser la décoration, avec un horaire et un lieu. Le
 - Le fleuriste s’en charge si votre devis prévoit la livraison et la pose de la composition sur la voiture, au lieu de départ.
 - Le loueur s’en occupe parfois pour une voiture de collection avec chauffeur : demandez-lui ce qu’il installe lui-même et ce qu’il refuse sur sa carrosserie.
 
-<!-- TODO ANECDOTE: retour de Coralie sur la façon dont ses couples confient la décoration de la voiture (proche, fleuriste ou loueur) et sur ce qui coince le plus souvent ce jour-là. -->
+Mon conseil avant de choisir : confirmez d’abord avec le propriétaire ou le loueur ce qu’il autorise sur la voiture, puis confiez la pose selon ce qui a vraiment été convenu avec lui. Quatre points sont à anticiper : les fixations acceptées, le temps que prend la pose, l’heure à laquelle la voiture est disponible pour être décorée et le retrait de la décoration après le trajet.
 
 Quelle que soit la solution, inscrivez la pose dans votre feuille de route : l’adresse et l’heure de pose, le numéro du conducteur, l’endroit où la décoration attend, et la personne qui la retire puis rend le matériel prêté le lendemain. Je conseille toujours d’envoyer à chaque personne sa mission avant le jour J pour qu’elle la valide, plutôt que de tout garder sur votre téléphone. Prévoyez cette validation dans les [derniers jours avant le mariage](/blog/retroplanning-mariage-md/), avec vos autres confirmations.
 
