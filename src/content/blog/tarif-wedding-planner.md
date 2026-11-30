@@ -2,7 +2,7 @@
 title: "Tarif wedding planner : combien coûte un organisateur de mariage ?"
 description: "Comparez les tarifs wedding planner : organisation complète, partielle, coordination jour J et coaching, avec prix sourcés et conseils pour lire les devis."
 pubDate: 2026-10-21
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "prestataires-mariage"
 tags:
   - tarif wedding planner
@@ -50,7 +50,9 @@ La qualification HT ou TTC n’étant pas précisée pour ces fourchettes dans l
 
 ## Quels sont les tarifs selon la prestation ?
 
-> Dans les mariages que j’accompagne ou que je vois passer depuis 2015, une prestation de wedding planner coûte à partir de 7 000 €, et parfois jusqu’à 75 000 €, voire plus. Ce sont mes repères de terrain, pas une moyenne nationale. Ils commencent plus haut que les fourchettes publiées par Yllana Vidal. Je ne les détaille pas formule par formule, alors demandez toujours ce que couvre le montant annoncé.
+> Dans les mariages que j’accompagne ou que je vois passer depuis 2015, les montants vont de 7 000 € à 75 000 €, parfois davantage. Ce sont mes repères de terrain, pas une moyenne nationale ni une fourchette habituelle d’honoraires : selon le devis, un tel montant peut désigner les seuls honoraires du wedding planner, les dépenses qu’il gère pour vous ou le budget total du mariage. Demandez d’abord ce qu’il recouvre.
+>
+> Pour comprendre l’écart entre deux devis, je vous conseille de comparer le périmètre de la mission, la durée de l’accompagnement, le nombre de journées couvertes, l’équipe prévue, les déplacements et la complexité logistique. Le nombre d’invités fait partie du contexte, mais il ne permet pas à lui seul de calculer des honoraires. Pour l’organisation partielle et la coordination du jour J, appuyez-vous sur les fourchettes d’Yllana Vidal et sur l’exemple HH Créations présenté plus bas.
 
 ### Organisation complète du mariage
 
