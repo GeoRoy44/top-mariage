@@ -2,7 +2,7 @@
 title: "Budget mariage : comment prévoir vos dépenses sans mauvaise surprise"
 description: "Budget mariage : méthode, postes de dépenses, devis et suivi pour construire une enveloppe adaptée à votre réception."
 pubDate: 2026-09-26
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - budget mariage
@@ -47,6 +47,8 @@ Le **prix du mariage** dépend surtout de vos arbitrages. Vous voulez peut-être
 | Indispensable | Ce que vous voulez vivre à tout prix |
 | Important | Ce qui compte, mais peut évoluer |
 | Optionnel | Ce qui serait joli, sans déséquilibrer le reste |
+
+Quand l’enveloppe se resserre, je conseille de protéger d’abord ce dont vous avez besoin pour que la journée se déroule bien et que vos invités soient reçus confortablement, puis les deux ou trois choses que vous voulez vivre à tout prix. Je propose de réduire en premier les postes optionnels : la décoration qui s’accumule, les cadeaux d’invités, la papeterie en plus, les animations qui ne font pas partie de vos priorités. Aucun de ces postes n’est inutile en soi. Je préfère simplement que votre argent aille d’abord à ce qui compte pour vous, et seulement ensuite aux détails.
 
 Je ne dis pas qu’il faut tout rationner. Un coup de cœur pour une robe ou un bouquet peut compter. Mais un **financement mariage** clair évite que ce coup de cœur déplace silencieusement tout le reste.
 

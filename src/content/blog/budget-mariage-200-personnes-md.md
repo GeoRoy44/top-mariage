@@ -2,7 +2,7 @@
 title: "Budget mariage 200 personnes : combien prévoir ?"
 description: "Budget mariage 200 personnes : réception, traiteur, lieu, logistique et coûts fixes pour construire une enveloppe réaliste."
 pubDate: 2026-09-25
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - budget mariage 200 personnes
@@ -31,7 +31,7 @@ Dans les retours d’expérience fournis, le même phénomène revient : un lieu
 - Les déplacements, hébergements et accès pour les invités
 - La coordination nécessaire au déroulé de la journée
 
-Un grand mariage ne devient pas automatiquement luxueux. Il devient surtout **plus sensible aux détails**. Une ligne oubliée à 200 personnes ne reste rarement une petite ligne !
+Un grand mariage ne devient pas automatiquement luxueux. Il devient surtout **plus sensible aux détails**. Une ligne oubliée à 200 personnes reste rarement une petite ligne ! Un cadeau prévu pour chaque invité, par exemple, se commande deux cents fois. Si le budget se resserre, je vous propose d’[alléger d’abord les postes optionnels](/blog/budget-mariage/), comme les cadeaux d’invités, la décoration qui s’accumule ou la papeterie en plus, pour protéger l’accueil de vos invités et vos deux ou trois priorités.
 
 ## Le lieu, le repas et les boissons : le noyau du budget
 

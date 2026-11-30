@@ -2,7 +2,7 @@
 title: "Budget mariage 100 personnes : combien prévoir ?"
 description: "Budget mariage 100 personnes : lieu, traiteur, boissons et dépenses à prévoir pour une réception de taille classique."
 pubDate: 2026-09-25
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - budget mariage 100 personnes
@@ -31,7 +31,7 @@ Le **coût mariage 100 personnes** ne se limite donc pas à cent repas. Il porte
 - La photo, la musique, les fleurs et la décoration
 - Les frais de livraison, les heures supplémentaires et les repas prestataires
 
-Cent personnes, c’est aussi une question de rythme. Une file qui s’allonge au bar, une salle trop petite, un service qui ralentit ou un plan de table impossible à lire peuvent peser davantage que la couleur des serviettes. Le budget devient alors un outil de **circulation**, pas seulement une addition.
+Cent personnes, c’est aussi une question de rythme. Une file qui s’allonge au bar, une salle trop petite, un service qui ralentit ou un plan de table impossible à lire peuvent peser davantage que la couleur des serviettes. Le budget devient alors un outil de **circulation**, pas seulement une addition. C’est pourquoi, si l’enveloppe se resserre, je conseille de protéger d’abord ce dont cent personnes ont besoin pour être bien reçues, puis vos deux ou trois priorités, et d’[alléger en premier les postes optionnels](/blog/budget-mariage/) : décoration qui s’accumule, cadeaux d’invités, papeterie en plus.
 
 ## Quel budget mariage prévoir pour 100 personnes ?
 

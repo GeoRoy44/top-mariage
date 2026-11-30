@@ -2,7 +2,7 @@
 title: "Budget mariage 50 personnes : combien prévoir ?"
 description: "Budget mariage 50 personnes : lieu, repas, boissons et dépenses à anticiper pour organiser une réception intimiste."
 pubDate: 2026-09-25
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - budget mariage 50 personnes
@@ -72,7 +72,7 @@ Les boissons complètent la réception. Demandez ce qui est fourni, ce qui est f
 
 Le **budget mariage 50 personnes** peut soutenir une réception très personnelle. Vous n’avez pas besoin de reproduire les codes d’un mariage de 150 invités. Un petit comité autorise parfois un repas unique, une grande tablée, un discours plus spontané ou davantage de temps avec les proches.
 
-Ce format donne aussi une autre place aux détails. Les prénoms des invités, les attentions de table ou une playlist construite à plusieurs peuvent créer du lien. Ne les ajoutez pas tous par réflexe. Gardez ceux qui vous ressemblent !
+Ce format donne aussi une autre place aux détails. Les prénoms des invités, les attentions de table ou une playlist construite à plusieurs peuvent créer du lien. Ne les ajoutez pas tous par réflexe. Gardez ceux qui vous ressemblent ! Si l’enveloppe se resserre, je vous propose d’[alléger d’abord les postes optionnels](/blog/budget-mariage/), comme la décoration qui s’accumule, les cadeaux d’invités ou la papeterie en plus, pour protéger le confort de vos 50 invités et vos deux ou trois priorités.
 
 La logistique existe toujours. Prévenez les invités des horaires, des accès, du stationnement et des solutions d’hébergement si nécessaire. Même une réception intime gagne à être facile à rejoindre.
 
