@@ -241,6 +241,8 @@ Au premier rendez-vous, je vous conseille de poser ces questions, telles quelles
 - Payable en plusieurs fois ?
 - Jusqu’où intervenez-vous ?
 
+Quand une réponse ne vous permet pas de comprendre ce qui sera réellement fourni, je vous conseille de demander des précisions avant de vous engager : « tout est compris » ne suffit pas tant que vous n’avez pas le détail de la mission, des exclusions, de la présence le jour J, des frais éventuels et des modalités de paiement, et, si cela fait partie de votre besoin, du temps qu’on vous demandera et de l’accueil de vos invités venant de loin. Je vois ces zones floues comme des points à clarifier, pas comme la preuve qu’un prestataire manque de sérieux.
+
 ## Peut-on être accompagné avec un petit budget ?
 
 Un besoin limité peut conduire à comparer conseil ponctuel, organisation partielle et coordination, plutôt qu’un suivi complet. Evenoria présente notamment plusieurs niveaux d’accompagnement, mais chaque professionnel définit ses formules et leur périmètre.

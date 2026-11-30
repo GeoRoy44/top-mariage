@@ -183,6 +183,8 @@ Au premier rendez-vous, je vous conseille de poser ces questions, telles quelles
 - Payable en plusieurs fois ?
 - Jusqu’où intervenez-vous ?
 
+Quand une réponse ne vous permet pas de comprendre ce qui sera réellement fourni, je vous conseille de demander des précisions avant de vous engager : « tout est compris » ne suffit pas tant que vous n’avez pas le détail de la mission, des exclusions, de la présence le jour J, des frais éventuels et des modalités de paiement, et, si cela fait partie de votre besoin, du temps qu’on vous demandera et de l’accueil de vos invités venant de loin. Je vois ces zones floues comme des points à clarifier, pas comme la preuve qu’un prestataire manque de sérieux.
+
 ### Un brief prêt à adapter
 
 > Bonjour, nous préparons notre mariage le [date], à [lieu ou région], pour environ [nombre] personnes. Notre plafond global est de [montant], honoraires d’organisation [inclus / à ajouter]. Nous avons déjà réservé [prestataires]. Nous souhaitons déléguer [missions] et prévoyons [programme et horaires]. Pourriez-vous préciser votre périmètre, l’équipe présente, le total TTC, les frais éventuels et vos conditions de paiement ?
