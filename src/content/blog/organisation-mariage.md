@@ -2,7 +2,7 @@
 title: "Organisation mariage : étapes, budget et conseils pour tout préparer"
 description: "Organisez votre mariage étape par étape : budget, invités, lieu, prestataires et planning pour préparer sereinement votre journée."
 pubDate: 2026-09-25
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 draft: false
 ---
@@ -72,6 +72,8 @@ L’erreur que je retiendrais, c’est de préparer chaque détail sans organise
 - Les récupérations et les retours de matériel du lendemain
 
 Faites ensuite valider chaque mission par la personne concernée, car un nom inscrit sur la feuille de route ne vaut pas un accord ! Envoyez-la à ces personnes avant le mariage, plutôt que de tout garder sur votre téléphone.
+
+Reste à savoir qui tiendra cette feuille de route le jour J. Je vous conseille d’envisager une coordinatrice ou un coordinateur professionnel quand le déroulé devient trop complexe pour être confié sereinement à un proche qui souhaite aussi profiter de la journée : plusieurs lieux à coordonner, de nombreux intervenants, des installations à superviser pendant les préparatifs ou l’absence d’une personne volontaire et disponible pour centraliser les informations. Quand les missions restent simples et qu’un proche disponible accepte de les prendre en charge, vos proches suffisent. Aucun budget ni nombre d’invités ne tranche à lui seul : listez d’abord les tâches, les horaires et les responsabilités, puis comparez si besoin les formules de [coordination du jour J](/blog/tarif-wedding-planner/) avant de choisir.
 
 ## À retenir
 
