@@ -52,7 +52,7 @@ Vous la choisirez peut-être parce que la mairie vous paraît trop courte pour d
 | Contenu | Lectures du Code civil, consentements, signature de l’acte | Le rite de la religion | Libre : textes, vœux, rituels, musique |
 | Ordre | En premier | Après le mariage civil, [obligatoirement](https://www.service-public.gouv.fr/particuliers/vosdroits/F930) | Le même jour que la mairie ou à une autre date |
 
-Vous pouvez placer la cérémonie laïque le même jour que la mairie, le lendemain ou plusieurs semaines après. Je conseille souvent de garder la mairie très simple, avec les témoins et la famille proche, et de réserver la cérémonie laïque au moment où tous les invités sont réunis. Si vous voulez justement un passage en mairie sans rien autour, j’explique comment [se marier à la mairie sans cérémonie supplémentaire](/blog/mariage-mairie-sans-ceremonie/).
+Vous pouvez placer la cérémonie laïque le même jour que la mairie, le lendemain ou plusieurs semaines après. Je conseille souvent de garder la mairie très simple, avec les témoins et la famille proche, et de réserver la cérémonie laïque au moment où tous les invités sont réunis. La même logique vaut pour les vêtements : une [tenue de mariage civil](/blog/tenue-mariage-civil/) plus simple à la mairie, et la grande tenue gardée pour la cérémonie laïque. Si vous voulez justement un passage en mairie sans rien autour, j’explique comment [se marier à la mairie sans cérémonie supplémentaire](/blog/mariage-mairie-sans-ceremonie/).
 
 <a id="deroulement"></a>
 

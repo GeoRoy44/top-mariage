@@ -144,7 +144,7 @@ Conservez les devis, les contrats et les échéances de paiement dans votre docu
 
 Le jour J, un professionnel ou un proche peut coordonner les arrivées et les questions pratiques. Cette mission doit être définie avec son accord. Elle ne doit pas reposer sur une personne qui découvre les consignes le matin même !
 
-Pour les **tenues de mariage**, lancez les essayages ou planifiez les retouches nécessaires. Si la robe est déjà choisie, concentrez-vous sur l’ajustement, les accessoires et les essais prévus.
+Pour les **tenues de mariage**, lancez les essayages ou planifiez les retouches nécessaires. Si la robe est déjà choisie, concentrez-vous sur l’ajustement, les accessoires et les essais prévus. Pour le passage à la mairie, une tenue de ville se trouve souvent plus vite : mes repères pour [choisir quoi porter au mariage civil](/blog/tenue-mariage-civil/) vous aident à décider si une seconde tenue est utile.
 
 Les délais varient selon les boutiques et les prestations. Demandez-les par écrit, puis inscrivez chaque rendez-vous dans votre calendrier. Vous pourrez ainsi [préparer les tenues de mariage et les rendez-vous d’essayage](/robes-tenues/) sans perdre le fil.
 
