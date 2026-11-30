@@ -75,7 +75,7 @@ Le lieu, le repas et les boissons forment souvent le cœur du **prix mariage**. 
 
 Pour cette raison, je regarderais toujours la réception comme un petit écosystème. Le lieu définit parfois les contraintes. Le traiteur s’adapte à la cuisine disponible, aux horaires et au nombre de couverts. Les boissons peuvent être comprises, imposées, facturées à part ou soumises à certaines conditions. Il faut tout lire, même les petites lignes qui semblent parler d’un monde parallèle.
 
-Vous pourrez ensuite [analyser le prix d’une salle de mariage](/blog/prix-salle-mariage/) et [évaluer le prix d’un traiteur de mariage](/blog/traiteur-mariage-prix-choix/) plus en détail. Ces deux décisions se répondent. L’une sans l’autre, c’est un peu comme une table sans chaises. Très belle à regarder, peut-être. Mais pas très commode pour recevoir vos proches.
+Vous pourrez ensuite [analyser le prix d’une salle de mariage](/blog/prix-salle-mariage/) et [évaluer le prix d’un traiteur de mariage](/blog/prix-traiteur-mariage/) plus en détail. Ces deux décisions se répondent. L’une sans l’autre, c’est un peu comme une table sans chaises. Très belle à regarder, peut-être. Mais pas très commode pour recevoir vos proches.
 
 > **À vérifier dans chaque devis :** les horaires d’accès et de fin de soirée, le mobilier inclus, le nettoyage, les frais de livraison, le personnel, les boissons, le droit de bouchon, les repas des prestataires et les éventuelles heures supplémentaires.
 

@@ -62,7 +62,7 @@ Pour une lecture plus large, [préparer le budget moyen de votre mariage](/blog/
 
 Avec 50 personnes, le **lieu de réception** peut devenir plus facile à trouver. Restaurant privatisé, maison familiale, petit domaine ou salle de caractère ouvrent des pistes différentes. Vérifiez surtout les horaires, les accès, le mobilier, le nettoyage et le plan B météo.
 
-Le repas mérite le même soin. Un déjeuner, un dîner, un cocktail long ou un buffet ne demandent ni le même personnel ni les mêmes équipements. Pour comparer, vous pouvez [évaluer le prix d’un traiteur de mariage](/blog/traiteur-mariage-prix-choix/) à partir d’un brief identique.
+Le repas mérite le même soin. Un déjeuner, un dîner, un cocktail long ou un buffet ne demandent ni le même personnel ni les mêmes équipements. Pour comparer, vous pouvez [évaluer le prix d’un traiteur de mariage](/blog/prix-traiteur-mariage/) à partir d’un brief identique.
 
 Les boissons complètent la réception. Demandez ce qui est fourni, ce qui est facturé à part et ce que vous pouvez apporter. Le droit de bouchon, la verrerie, le service et les horaires peuvent changer la lecture d’une offre.
 

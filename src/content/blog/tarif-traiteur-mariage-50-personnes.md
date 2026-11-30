@@ -2,7 +2,7 @@
 title: "Tarif traiteur mariage 50 personnes : budget et devis 2026"
 description: "Quel tarif traiteur pour un mariage de 50 personnes en 2026 ? Prix par formule, trois budgets détaillés et conseils pour comparer les devis sans oubli."
 pubDate: 2026-10-15
-updatedDate: 2026-11-27
+updatedDate: 2026-11-30
 category: "organisation-mariage"
 tags:
   - tarif traiteur mariage 50 personnes
@@ -29,7 +29,7 @@ Un buffet livré peut revenir moins cher ; un dîner gastronomique avec personne
 
 <a id="prix-formules"></a>
 
-## Quel prix par personne pour un traiteur de mariage en 2026 ?
+## Quel prix pour 50 invités selon la formule ?
 
 Les prix publiés ne couvrent pas tous le même périmètre. [Chez Annie](https://chezannie.fr/prix-traiteur-mariage/) indique notamment 35 à 85 € par personne pour un buffet, 25 à 60 € pour un cocktail dînatoire et 60 à 150 € pour un repas servi à table. Le service et les boissons doivent être vérifiés dans chaque offre.
 
@@ -45,9 +45,7 @@ Source des fourchettes : [Chez Annie, prix traiteur mariage](https://chezannie.f
 
 ### Pourquoi trouve-t-on des fourchettes différentes ?
 
-Un cocktail composé de quelques bouchées livrées n’est pas équivalent à un dîner complet avec pièces chaudes, animation culinaire et personnel. Dans son guide 2026, [Traiteur Gallot](https://www.traiteurgallot.fr/prix-moyen-traiteur-mariage-en-2026/) affiche ainsi 50 à 90 € pour le buffet, 60 à 100 € pour le cocktail dînatoire et 80 à 130 € pour le repas assis.
-
-Ces écarts ne permettent pas de désigner un prestataire moins cher sans examiner sa proposition. Pour comparer, précisez le contenu, les quantités, les horaires et les services attendus. Ne faites pas la moyenne de fourchettes portant sur des offres différentes.
+Les sources ne chiffrent pas toutes la même prestation : quelques bouchées livrées ne valent pas un dîner servi avec pièces chaudes et personnel. [Traiteur Gallot](https://www.traiteurgallot.fr/prix-moyen-traiteur-mariage-en-2026/) annonce par exemple 80 à 130 € pour le repas assis, là où Chez Annie part de 60 €. J’ai comparé ces fourchettes formule par formule dans mon guide du [prix d’un traiteur de mariage par personne](/blog/prix-traiteur-mariage/), de 30 à 200 invités.
 
 ### Le budget traiteur n’est pas le budget total du mariage
 

@@ -51,7 +51,7 @@ Mariée.fr indique, à titre de repère éditorial, des tarifs de repas assis ho
 
 Le lieu et le traiteur coûtent ensemble de 5 500 € pour un mariage accessible à 23 000 € pour un mariage premium, hors boissons. Le bas de fourchette du traiteur revient à 25 € par invité, alors que Mariée.fr situe un repas assis entre 60 € et 150 € par personne. Pour un dîner assis de 200 personnes, attendez-vous plutôt au haut de la fourchette, voire au-delà.
 
-Le **prix mariage 200 personnes** dépend alors moins du seul nombre d’assiettes que de l’expérience recherchée : dîner assis, cocktail prolongé, bar, brunch, menu sur mesure, groupe de musique ou réception sur plusieurs jours. [Évaluer le prix d’un traiteur de mariage](/blog/traiteur-mariage-prix-choix/) permet de regarder ces inclusions plus finement.
+Le **prix mariage 200 personnes** dépend alors moins du seul nombre d’assiettes que de l’expérience recherchée : dîner assis, cocktail prolongé, bar, brunch, menu sur mesure, groupe de musique ou réception sur plusieurs jours. Comparer le [prix d’un traiteur de mariage selon le nombre d’invités](/blog/prix-traiteur-mariage/) aide à regarder ces inclusions de plus près.
 
 | Poste | Ce qui fait varier l’enveloppe |
 |---|---|

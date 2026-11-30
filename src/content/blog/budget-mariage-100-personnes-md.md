@@ -65,7 +65,7 @@ Le tableau ne remplace pas un devis. Il permet de voir ce qui doit y figurer. [P
 
 À 100 personnes, la **salle de réception** ne se résume plus à une jauge maximale. Elle doit accueillir le repas, la piste de danse, les prestataires, parfois la cérémonie et le vin d’honneur. Les accès, les sanitaires, le stationnement et le plan B météo deviennent rapidement des sujets de budget. [Analyser le prix d’une salle de mariage](/blog/prix-salle-mariage/) permet de rapprocher ces éléments avant toute signature.
 
-Le **budget traiteur 100 personnes** rassemble plus que le menu. Service, boissons, verrerie, dessert, repas prestataires et heures supplémentaires peuvent être compris, optionnels ou facturés à part. [Évaluer le prix d’un traiteur de mariage](/blog/traiteur-mariage-prix-choix/) aide à lire cette différence sans se laisser séduire par un seul tarif d’appel.
+Le **budget traiteur 100 personnes** rassemble plus que le menu. Service, boissons, verrerie, dessert, repas prestataires et heures supplémentaires peuvent être compris, optionnels ou facturés à part. Le [prix d’un traiteur de mariage pour 100 personnes](/blog/prix-traiteur-mariage/) se compare ligne par ligne, sans se laisser séduire par un seul tarif d’appel.
 
 > **À vérifier dans chaque devis :** nombre de couverts minimum, durée de service, boissons incluses, personnel, droit de bouchon, vaisselle, mobilier, nettoyage et conditions de report.
 
