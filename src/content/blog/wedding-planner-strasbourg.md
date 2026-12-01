@@ -277,7 +277,7 @@ Une organisation complète peut commencer dès les premières recherches. La coo
 
 ### Une agence située dans les environs de Strasbourg peut-elle convenir ?
 
-Présentez l’adresse du lieu et le programme avant de décider. Vérifiez la zone couverte, les visites prévues et les frais de déplacement. Vous pourrez ensuite comparer le coût complet et la manière de travailler, sans vous limiter à l’adresse de l’agence.
+Présentez l’adresse du lieu et le programme avant de décider. Vérifiez la zone couverte, les visites prévues et les frais de déplacement. Vous pourrez ensuite comparer le coût complet et la manière de travailler, sans vous limiter à l’adresse de l’agence. Pour une réception en Lorraine, notre sélection de [wedding planners à Nancy](/blog/wedding-planner-nancy/) sépare de la même façon l’implantation réelle et la zone annoncée.
 
 ### La décoration et la cérémonie laïque sont-elles incluses ?
 
