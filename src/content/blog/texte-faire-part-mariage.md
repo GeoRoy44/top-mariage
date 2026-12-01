@@ -58,7 +58,7 @@ Une cérémonie civile se déroule à la mairie. Si vous organisez ensuite une r
 
 ### Distinguez l’invitation principale des informations complémentaires
 
-Votre texte principal raconte l’essentiel de la journée. Il peut annoncer votre mariage, préciser le ou les lieux, puis inviter vos proches à vous rejoindre. Les détails plus longs trouvent aussi leur place sur un carton séparé, un site de mariage ou un QR code.
+Votre texte principal raconte l’essentiel de la journée. Il peut annoncer votre mariage, préciser le ou les lieux, puis inviter vos proches à vous rejoindre. Les détails plus longs trouvent aussi leur place sur un carton séparé, un site de mariage ou un QR code. Si certains de vos invités viennent de loin, envoyez-leur un [save the date quelques mois avant le faire-part](/blog/save-the-date-mariage/) pour qu’ils gardent la date libre.
 
 D’ailleurs, cette séparation rend souvent le faire-part plus agréable à lire. Vous pouvez réserver le carton complémentaire aux hébergements, au plan d’accès, aux navettes, à la liste de mariage ou aux informations qui évoluent encore. Vos invités retrouvent alors l’essentiel sans chercher une adresse au milieu d’une longue phrase.
 

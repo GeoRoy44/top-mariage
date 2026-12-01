@@ -45,6 +45,8 @@ Le lieu et la date structurent une grande partie de l’organisation. Vérifiez 
 
 Demandez également ce qui est compris dans le prix : mobilier, vaisselle, nettoyage, accès la veille, droit de bouchon ou contraintes concernant les prestataires externes.
 
+Dès que la date et le lieu sont réservés, vous pouvez [envoyer un save the date à vos invités](/blog/save-the-date-mariage/), surtout à ceux qui doivent organiser un voyage.
+
 ## Réserver les prestataires essentiels
 
 Une fois la date et le lieu choisis, réservez les professionnels qui comptent le plus pour vous. Il peut s’agir du traiteur, du photographe, du DJ, du fleuriste, de la coiffeuse ou d’un wedding planner.

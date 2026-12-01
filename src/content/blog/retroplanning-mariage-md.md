@@ -99,6 +99,8 @@ Le **lieu de réception** donne une forme concrète à votre journée. Avant de 
 
 Lors des visites, prenez le temps de [choisir un lieu de mariage adapté à votre réception](/lieux-mariage/). Regardez les accès, le stationnement, les horaires, le mobilier disponible et les espaces prévus si la météo change.
 
+Une fois la date et le lieu réservés, prévenez vos invités qui viennent de loin avec un [save the date de mariage](/blog/save-the-date-mariage/) : le faire-part suivra quelques mois plus tard.
+
 La restauration suit généralement cette décision. Transmettez au traiteur la date envisagée, le lieu, l’effectif approximatif et le format choisi. Vous recevrez des propositions plus faciles à rapprocher.
 
 Demandez ce qui est inclus avant de verser une somme. Le service, les boissons, la vaisselle, les livraisons ou le nettoyage ne recouvrent pas toujours les mêmes réalités d’un devis à l’autre…
