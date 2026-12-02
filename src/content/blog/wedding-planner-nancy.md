@@ -68,7 +68,7 @@ Question à poser : « Qui prend en charge installation, démontage et coordinat
 
 ## Préparer votre mariage à Nancy
 
-Si vous hésitez entre un lieu à Nancy et une réception ailleurs en Lorraine, transmettez les deux hypothèses. Faites chiffrer les déplacements, les visites et l’hébergement éventuel de l’équipe. Une présence annoncée dans le Grand Est ne signifie pas que tous ces frais sont inclus.
+Si vous hésitez entre un lieu à Nancy et une réception ailleurs en Lorraine, transmettez les deux hypothèses. Faites chiffrer les déplacements, les visites et l’hébergement éventuel de l’équipe. Une présence annoncée dans le Grand Est ne signifie pas que tous ces frais sont inclus. Si votre réception se tient plutôt en Alsace, comparez aussi les [wedding planners de Strasbourg et du Bas-Rhin](/blog/wedding-planner-strasbourg/).
 
 ## Comparer les accompagnements et les devis
 

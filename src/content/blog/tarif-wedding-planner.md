@@ -118,7 +118,7 @@ Le guide d’Yllana Vidal relie notamment les écarts à l’ampleur de la missi
 
 ### Tarif à Paris, en province ou pour un mariage haut de gamme
 
-Ne transposez pas un forfait d’une région à une autre sans tenir compte du déplacement et du projet. Les sources consultées ne permettent pas d’appliquer un coefficient fiable « Paris contre province ». Comparez plusieurs offres pour la même adresse et le même programme.
+Ne transposez pas un forfait d’une région à une autre sans tenir compte du déplacement et du projet. Les sources consultées ne permettent pas d’appliquer un coefficient fiable « Paris contre province ». Comparez plusieurs offres pour la même adresse et le même programme. À Strasbourg, par exemple, plusieurs fiches affichent un tarif de départ qui ne décrit pas une prestation complète : notre [comparatif des wedding planners à Strasbourg](https://top-mariage.fr/blog/wedding-planner-strasbourg/) liste les frais à faire préciser avant de rapprocher deux devis.
 
 Une organisation haut de gamme peut ajouter de la scénographie, plusieurs événements, des transports ou des échanges avec des invités internationaux. Faites chiffrer ces missions plutôt que de considérer « luxe » comme une formule suffisamment précise.
 
