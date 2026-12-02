@@ -221,7 +221,7 @@ Si vous prévoyez des navettes, faites préciser qui les recherche, les réserve
 
 ### Des préparatifs à distance
 
-Indiquez vos disponibilités et vos possibilités de déplacement. Demandez quelles étapes peuvent être préparées à distance et lesquelles nécessitent votre présence.
+Indiquez vos disponibilités et vos possibilités de déplacement. Demandez quelles étapes peuvent être préparées à distance et lesquelles nécessitent votre présence. Si vous vivez à Paris et vous mariez en Normandie, comparez aussi les professionnels proches du lieu : notre [sélection de wedding planners à Rouen](https://top-mariage.fr/blog/wedding-planner-rouen/) distingue l’implantation et la zone annoncée de cinq profils.
 
 Précisez aussi les langues nécessaires aux échanges, sans présumer qu’un accompagnement multilingue est compris.
 
