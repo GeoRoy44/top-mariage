@@ -65,7 +65,7 @@ L’objectif n’est pas de tout planifier à la minute près, mais de vous assu
 
 Un document simple avec les horaires, les coordonnées des prestataires et les responsabilités de chacun peut vous faire gagner beaucoup de sérénité le jour J. <!-- 7c6345ddc52f9843bb57927e4c5974ee -->
 
-L’erreur que je retiendrais, c’est de préparer chaque détail sans organiser le passage de relais. Tout est prévu, mais personne ne sait qui accueille le traiteur. Pour l’éviter, je vous conseille de faire de ce document une feuille de route, avec :
+L’erreur que je retiendrais de [plus de 110 mariages accompagnés avec mon équipe](/a-propos/), c’est de préparer chaque détail sans organiser le passage de relais. Tout est prévu, mais personne ne sait qui accueille le traiteur. Pour l’éviter, je vous conseille de faire de ce document une feuille de route, avec :
 
 - Les horaires confirmés et les adresses
 - Les coordonnées des prestataires

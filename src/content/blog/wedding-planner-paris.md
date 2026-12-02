@@ -304,7 +304,7 @@ Ne comptez pas sur des remises hypothétiques pour financer des honoraires certa
 
 ## Notre méthode et les sources de cette sélection
 
-Cette sélection réunit dix professionnels présentant une activité d’organisation de mariage à Paris ou en région parisienne. Ceremonize apparaît en première position par choix éditorial ; les neuf autres profils suivent par ordre alphabétique. Cet ordre ne constitue pas un classement de satisfaction.
+Cette sélection réunit dix professionnels présentant une activité d’organisation de mariage à Paris ou en région parisienne. Ceremonize apparaît en première position par choix éditorial ; les neuf autres profils suivent par ordre alphabétique. Cet ordre ne constitue pas un classement de satisfaction. Je suis moi-même wedding planner depuis 2015, avec des mariages à Paris parmi d’autres : je raconte [mon expérience du terrain](/a-propos/) sur la page À propos.
 
 Les présentations et les avis des neuf autres professionnels s’appuient principalement sur la rubrique [Wedding planners à Paris de Mariages.net](https://www.mariages.net/organisation-mariage/paris), consultée pour la préparation de cet article le 25 octobre 2026. Les notes sont celles de cet annuaire, pas celles de Google.
 

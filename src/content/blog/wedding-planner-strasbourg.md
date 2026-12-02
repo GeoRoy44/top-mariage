@@ -252,7 +252,7 @@ Une économie future ou une remise éventuelle ne doit pas financer sur le papie
 
 ## Notre méthode et les sources de cette sélection
 
-Cette sélection réunit huit profils présentant une activité d’organisation ou de coordination de mariage dans la rubrique Strasbourg de Mariages.net. La rédaction a consulté cette page et la fiche détaillée de JSL Wedding & Évent Planner le 25 octobre 2026. Les professionnels apparaissent par ordre alphabétique, sans hiérarchie de qualité.
+Cette sélection réunit huit profils présentant une activité d’organisation ou de coordination de mariage dans la rubrique Strasbourg de Mariages.net. La rédaction a consulté cette page et la fiche détaillée de JSL Wedding & Évent Planner le 25 octobre 2026. Les professionnels apparaissent par ordre alphabétique, sans hiérarchie de qualité. J’ai moi-même appris le métier dans deux agences strasbourgeoises en 2013 et 2014 : mon [parcours de wedding planner](/a-propos/) explique d’où viennent les questions que je vous propose de poser.
 
 Les sources principales sont :
 
