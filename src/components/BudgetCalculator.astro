@@ -199,6 +199,10 @@ const initialGuests = normalizeGuests(guests);
   .budget-calculator__result ul { display: grid; gap: .55rem; margin: .85rem 0 0; padding: .9rem 0 0; border-top: 1px solid rgba(255, 255, 255, .2); list-style: none; }
   .budget-calculator__result li { display: flex; justify-content: space-between; gap: 1rem; color: #e2ece5; font-size: .82rem; }
   .budget-calculator__result li strong { color: #fff; white-space: nowrap; }
+  /* Le thème clair du site passe le résultat sur fond bleu pâle : ces règles doivent l'emporter sur les sélecteurs scopés ci-dessus. */
+  :global(body.theme-wedding) .budget-calculator__result summary,
+  :global(body.theme-wedding) .budget-calculator__result li strong { color: #74364C; }
+  :global(body.theme-wedding) .budget-calculator__result li { color: #302B32; }
   @media (max-width: 760px) {
     .budget-calculator { margin: 1.5rem auto; border-radius: 18px; }
     .budget-calculator__layout { grid-template-columns: 1fr; }

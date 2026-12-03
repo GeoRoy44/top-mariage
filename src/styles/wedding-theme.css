@@ -77,9 +77,6 @@ body.theme-wedding .budget-calculator__result { background: #EEF4F8; color: #302
 body.theme-wedding .budget-calculator__result-label,
 body.theme-wedding .budget-calculator__per-guest,
 body.theme-wedding .budget-calculator__hint { color: #6D626C; }
-body.theme-wedding .budget-calculator__total,
-body.theme-wedding .budget-calculator__result summary,
-body.theme-wedding .budget-calculator__result li strong { color: #74364C; }
-body.theme-wedding .budget-calculator__result li { color: #302B32; }
+body.theme-wedding .budget-calculator__total { color: #74364C; }
 body.theme-wedding .budget-calculator__divider { background: #E8DDE3; }
 body.theme-wedding .budget-calculator__result ul { border-color: #E8DDE3; }
