@@ -164,7 +164,7 @@ Comparez matériau, dimensions, mise à taille, gravure et entretien. Une transf
 
 ### Réduire le périmètre photo, pas cacher vos attentes
 
-Si les photos sont prioritaires, demandez une proposition courte centrée sur la cérémonie, les proches et les portraits. Vérifiez le portfolio, les livrables, les délais et les conditions du contrat. Une couverture courte n’équivaut pas à un reportage complet, et un tarif bas ne garantit ni n’exclut la qualité.
+Si les photos sont prioritaires, demandez une proposition courte centrée sur la cérémonie, les proches et les portraits, puis comparez-la aux [prix d’un photographe de mariage selon la durée](/blog/prix-photographe-mariage/#duree). Vérifiez le portfolio, les livrables, les délais et les conditions du contrat. Une couverture courte n’équivaut pas à un reportage complet, et un tarif bas ne garantit ni n’exclut la qualité.
 
 Les photos des invités peuvent compléter les souvenirs, sans promettre le même résultat qu’un professionnel. Demandez leur accord avant un partage public.
 

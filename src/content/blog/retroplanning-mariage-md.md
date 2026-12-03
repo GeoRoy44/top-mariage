@@ -122,7 +122,7 @@ Gardez uniquement les options compatibles avec votre format. Vérifiez ensuite q
 
 Parmi les réservations à anticiper, je place le photographe. Je ne dirais pas qu’il est le prestataire le plus souvent contacté trop tard, mais pour un samedi très demandé, commencer les recherches 12 à 18 mois avant le mariage me semble un repère raisonnable.
 
-Plusieurs photographes recommandent cette anticipation, tout en rappelant que la date et la demande changent beaucoup la situation. Ce n’est pas un délai obligatoire.
+Plusieurs photographes recommandent cette anticipation, tout en rappelant que la date et la demande changent beaucoup la situation. Ce n’est pas un délai obligatoire. Prévoyez aussi son budget dès cette étape : le [prix d’un photographe de mariage](/blog/prix-photographe-mariage/) dépend surtout de ses heures de présence.
 
 ## J-9 à J-7 mois : avancer sur la mairie, les prestataires et les tenues
 

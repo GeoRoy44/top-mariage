@@ -158,7 +158,7 @@ Attention toutefois. Un lieu extérieur ou rural peut demander des vérification
 
 Un **budget mariage luxe** peut inclure une privatisation, plusieurs jours de réception, des hébergements, une gastronomie plus travaillée, une scénographie florale ou une coordination étendue. Ce ne sont pas seulement des objets plus chers. Ce sont parfois des services, du temps et une logistique plus large.
 
-Pour les souvenirs, vous pourrez aussi choisir un photographe de mariage selon votre budget. Un reportage, une présence longue, une galerie, un album ou un second photographe ne recouvrent pas le même travail.
+Pour les souvenirs, vous pourrez aussi choisir [un photographe de mariage selon votre budget](/blog/prix-photographe-mariage/). Un reportage, une présence longue, une galerie, un album ou un second photographe ne recouvrent pas le même travail.
 
 > **Alerte devis :** un intitulé identique ne garantit pas une prestation équivalente. Vérifiez les inclusions, les horaires, les plafonds, les frais de déplacement et les conditions de report.
 
