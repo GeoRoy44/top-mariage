@@ -2,7 +2,7 @@
 title: "Tarif wedding planner : combien coûte un organisateur de mariage ?"
 description: "Comparez les tarifs wedding planner : organisation complète, partielle, coordination jour J et coaching, avec prix sourcés et conseils pour lire les devis."
 pubDate: 2026-10-21
-updatedDate: 2026-11-30
+updatedDate: 2026-12-03
 category: "prestataires-mariage"
 tags:
   - tarif wedding planner
@@ -13,18 +13,24 @@ tags:
 draft: false
 ---
 
-Le tarif d’un wedding planner dépend d’abord de la mission confiée. Pour poser une première enveloppe, le guide professionnel d’[Yllana Vidal](https://yllanavidal.fr/combien-coute-une-wedding-planner/) publie des repères de 1 200 à 4 500 € pour la coordination du jour J, de 2 500 à 6 500 € pour une organisation partielle et de 4 000 à 9 000 € pour une organisation totale. Le coaching est annoncé autour de 80 à 150 € de l’heure. Ce sont des fourchettes publiées par une professionnelle, pas une moyenne statistique nationale ni des devis garantis pour votre mariage.
+Le coût d’un wedding planner en France va de 1 200 à 4 500 € pour une coordination du jour J, de 2 500 à 6 500 € pour une organisation partielle et de 4 000 à 9 000 € pour une organisation complète, d’après les repères publiés par la wedding planner [Yllana Vidal](https://yllanavidal.fr/combien-coute-une-wedding-planner/). Le coaching se facture autour de 80 à 150 € de l’heure. Ces honoraires paient le travail d’organisation, alors que le lieu, le traiteur et les autres prestataires se règlent en plus. Ce sont des ordres de grandeur, à confirmer sur devis pour votre mariage.
 
-Comparer le prix d’un wedding planner revient donc à comparer des missions : recherches, rendez-vous, suivi budgétaire, préparation du planning et présence sur place. Voici comment distinguer les formules, comprendre les honoraires et demander un devis adapté à votre budget.
+> **En bref**  
+> Comptez de 1 200 à 4 500 € pour une coordination du jour J et de 4 000 à 9 000 € pour une organisation complète, prestataires non compris. Avec la coordination, vous organisez vous-mêmes et le wedding planner dirige la journée. Avec l’organisation complète, il vous suit du choix du lieu jusqu’au jour J. Un montant annoncé peut désigner les seuls honoraires, les dépenses gérées par le wedding planner ou le budget total du mariage. Avant de signer, demandez lequel, ce que le prix comprend, qui sera présent le jour J et quels frais s’ajoutent.
+
+Pour comparer deux wedding planners, regardez les missions que couvre leur prix : recherches, rendez-vous, suivi du budget, préparation du planning et présence sur place. Je détaille ici les formules, le calcul du prix total de votre mariage et les questions à poser avant de signer.
 
 ## Sommaire
 
 - [Quel est le prix moyen d’un wedding planner ?](#prix)
 - [Les tarifs selon la prestation](#formules)
+- [Coordination du jour J ou organisation complète](#choisir)
 - [Forfait, pourcentage et commissions](#facturation)
 - [Ce qui fait varier les honoraires](#facteurs)
 - [Mariage de 50, 100 ou 200 personnes](#invites)
+- [Le prix total d’un mariage avec wedding planner](#cout-total)
 - [Comparer les devis](#devis)
+- [Les questions à poser avant de signer](#questions)
 - [Wedding planner et petit budget](#petit-budget)
 - [Questions fréquentes](#faq)
 
@@ -34,7 +40,7 @@ Comparer le prix d’un wedding planner revient donc à comparer des missions : 
 
 Il n’existe pas, dans les sources retenues ici, de moyenne nationale permettant de résumer toutes les prestations par un chiffre unique. Une heure de conseil, une coordination sur un lieu et une organisation complète sur trois jours ne sont pas comparables.
 
-Le tableau suivant reprend les fourchettes publiées par [Yllana Vidal](https://yllanavidal.fr/combien-coute-une-wedding-planner/), consultées le 21 octobre 2026. Il ne s’agit pas d’une enquête menée par Top Mariage. Les inclusions indiquées sont des missions à faire confirmer, pas des prestations automatiquement garanties dans chaque offre.
+Le tableau suivant reprend les fourchettes publiées par [Yllana Vidal](https://yllanavidal.fr/combien-coute-une-wedding-planner/), consultées le 3 décembre 2026. Il ne s’agit pas d’une enquête menée par Top Mariage. Les inclusions indiquées sont des missions à faire confirmer, pas des prestations automatiquement garanties dans chaque offre.
 
 | Formule | Repère de prix publié | Missions à vérifier | Frais ou limites à clarifier |
 | --- | --- | --- | --- |
@@ -50,9 +56,9 @@ La qualification HT ou TTC n’étant pas précisée pour ces fourchettes dans l
 
 ## Quels sont les tarifs selon la prestation ?
 
-> Dans les [mariages que j’accompagne](/a-propos/) ou que je vois passer depuis 2015, les montants vont de 7 000 € à 75 000 €, parfois davantage. Ce sont mes repères de terrain, pas une moyenne nationale ni une fourchette habituelle d’honoraires : selon le devis, un tel montant peut désigner les seuls honoraires du wedding planner, les dépenses qu’il gère pour vous ou le budget total du mariage. Demandez d’abord ce qu’il recouvre.
+> Dans les [mariages que j’accompagne](/a-propos/) ou que je vois passer depuis 2015, les montants vont de 7 000 € à 75 000 €, parfois davantage. Ce sont mes repères de terrain, pas une moyenne nationale ni une fourchette habituelle d’honoraires : selon le devis, un tel montant peut désigner les seuls honoraires du wedding planner, les dépenses qu’il gère pour vous ou le budget total du mariage. Demandez d’abord ce qu’il désigne.
 >
-> Pour comprendre l’écart entre deux devis, je vous conseille de comparer le périmètre de la mission, la durée de l’accompagnement, le nombre de journées couvertes, l’équipe prévue, les déplacements et la complexité logistique. Le nombre d’invités fait partie du contexte, mais il ne permet pas à lui seul de calculer des honoraires. Pour l’organisation partielle et la coordination du jour J, appuyez-vous sur les fourchettes d’Yllana Vidal et sur l’exemple HH Créations présenté plus bas.
+> Pour comprendre l’écart entre deux devis, je vous conseille de comparer le périmètre de la mission, la durée de l’accompagnement, le nombre de journées couvertes, l’équipe prévue, les déplacements et la complexité logistique. Le nombre d’invités fait partie du contexte, mais il ne permet pas à lui seul de calculer des honoraires. Pour chiffrer une formule, appuyez-vous sur les fourchettes d’Yllana Vidal et, pour la coordination, sur l’exemple HH Créations présenté plus bas.
 
 ### Organisation complète du mariage
 
@@ -82,13 +88,28 @@ Une consultation peut suffire pour hiérarchiser les dépenses, relire le dérou
 
 HH Créations affiche par exemple 39,95 € pour un rendez-vous individuel de 40 minutes sur sa page de tarifs 2025 encore consultable. Ce format n’est pas équivalent à une heure d’accompagnement avec analyse préalable et suivi : comparez le contenu avant de comparer le prix.
 
+<a id="choisir"></a>
+
+## Coordination du jour J ou organisation complète : quelle formule choisir ?
+
+Le bon choix dépend du travail qui reste à faire et du temps dont vous disposez. La coordination du jour J convient quand le lieu et les prestataires sont réservés et que vous voulez seulement confier la journée. L’organisation complète convient quand vous partez de zéro, manquez de temps ou vous mariez loin de chez vous.
+
+| Votre situation | Formule à comparer en priorité | Repère publié par Yllana Vidal |
+| --- | --- | --- |
+| Lieu, traiteur et prestataires déjà réservés | Coordination du jour J | 1 200 à 4 500 € |
+| Lieu réservé, plusieurs prestataires encore à trouver | Organisation partielle | 2 500 à 6 500 € |
+| Rien de réservé, peu de temps ou mariage loin de chez vous | Organisation complète | 4 000 à 9 000 € |
+| Besoin d’un avis sur le budget ou le planning, sans rien déléguer | Conseil ou coaching | 80 à 150 €/heure |
+
+Vous hésitez à confier la coordination à un proche ? Envisagez une coordination professionnelle quand le déroulé devient trop complexe pour une personne qui veut aussi profiter du mariage. Regardez par exemple le nombre de lieux à relier et d’intervenants, les installations à superviser pendant les préparatifs, et si quelqu’un peut centraliser les informations. En listant les tâches, les horaires et les responsables, vous verrez ce qu’un proche peut prendre en charge et ce qui demande un professionnel.
+
 <a id="facturation"></a>
 
 ## Comment sont calculés les honoraires d’un wedding planner ?
 
 ### Le forfait
 
-Un montant est convenu pour un périmètre précis. Il peut évoluer si vous ajoutez une journée, un lieu ou une mission. Demandez comment les changements seront chiffrés et validés ; un forfait n’implique pas que toutes les demandes futures soient incluses.
+Un montant est convenu pour un périmètre précis. Il peut évoluer si vous ajoutez une journée, un lieu ou une mission. Demandez comment les changements seront chiffrés et validés. Un forfait couvre le périmètre écrit au contrat : une demande ajoutée ensuite peut être facturée en plus.
 
 ### Le pourcentage du budget
 
@@ -118,7 +139,7 @@ Le guide d’Yllana Vidal relie notamment les écarts à l’ampleur de la missi
 
 ### Tarif à Paris, en province ou pour un mariage haut de gamme
 
-Ne transposez pas un forfait d’une région à une autre sans tenir compte du déplacement et du projet. Les sources consultées ne permettent pas d’appliquer un coefficient fiable « Paris contre province ». Comparez plusieurs offres pour la même adresse et le même programme. À Strasbourg, par exemple, plusieurs fiches affichent un tarif de départ qui ne décrit pas une prestation complète : notre [comparatif des wedding planners à Strasbourg](https://top-mariage.fr/blog/wedding-planner-strasbourg/) liste les frais à faire préciser avant de rapprocher deux devis.
+Ne transposez pas un forfait d’une région à une autre sans tenir compte du déplacement et du projet. Les sources consultées ne permettent pas d’appliquer un coefficient fiable « Paris contre province ». Comparez plusieurs offres pour la même adresse et le même programme. À Strasbourg, par exemple, plusieurs fiches affichent un tarif de départ qui couvre une partie de la prestation seulement. Avant de rapprocher deux devis de [wedding planners à Strasbourg](https://top-mariage.fr/blog/wedding-planner-strasbourg/), faites préciser les frais qui s’ajoutent. Pour un mariage ailleurs, j’ai aussi comparé les [wedding planners à Paris](https://top-mariage.fr/blog/wedding-planner-paris/), [à Angers](https://top-mariage.fr/blog/wedding-planner-angers/), [à Nancy](https://top-mariage.fr/blog/wedding-planner-nancy/), [à Quimper](https://top-mariage.fr/blog/wedding-planner-quimper/) et [à Rouen](https://top-mariage.fr/blog/wedding-planner-rouen/).
 
 Une organisation haut de gamme peut ajouter de la scénographie, plusieurs événements, des transports ou des échanges avec des invités internationaux. Faites chiffrer ces missions plutôt que de considérer « luxe » comme une formule suffisamment précise.
 
@@ -140,7 +161,7 @@ Pour 100 personnes, précisez les horaires, les lieux, les interventions et le n
 
 Notre guide du [budget mariage pour 200 personnes](https://top-mariage.fr/blog/budget-mariage-200-personnes-md/) aide à distinguer les honoraires d’organisation des dépenses de réception et de logistique.
 
-### Trois exemples de calcul du coût complet
+### Trois exemples d’honoraires, frais de l’équipe compris
 
 Les montants suivants sont des simulations éditoriales TTC, pas des devis réels ni des tarifs moyens. Ils servent uniquement à montrer comment additionner forfait et frais non inclus.
 
@@ -151,6 +172,20 @@ Les montants suivants sont des simulations éditoriales TTC, pas des devis réel
 | Organisation complète | 5 000 € | 400 € de renfort et 350 € de déplacement et nuitée | 5 750 € |
 
 Ces scénarios ne comprennent ni fournisseurs ni achats de mariage et ne décrivent pas les prestations d’une agence citée. Si les frais sont déjà inclus dans votre forfait, ne les additionnez pas une seconde fois.
+
+<a id="cout-total"></a>
+
+## Quel est le prix d’un mariage avec un wedding planner ?
+
+Le prix d’un mariage avec un wedding planner correspond à ses honoraires ajoutés au budget de la réception, puisque le lieu, le traiteur et les autres prestataires sont facturés à part. Le site de mariage Mariée.fr publie un total moyen de [9 900 € pour 50 invités](https://www.mariee.fr/budget-mariage/50-personnes/), de [17 100 € pour 100 invités](https://www.mariee.fr/budget-mariage/100-personnes/) et de [22 300 € pour 200 invités](https://www.mariee.fr/budget-mariage/200-personnes/), constaté en France en 2024 sur sept postes : salle, traiteur, tenues, photographe, DJ, décoration et alliances.
+
+| Invités | Total moyen publié par Mariée.fr | Avec une coordination du jour J (1 200 à 4 500 €) | Avec une organisation complète (4 000 à 9 000 €) |
+| --- | --- | --- | --- |
+| 50 | 9 900 € | 11 100 à 14 400 € | 13 900 à 18 900 € |
+| 100 | 17 100 € | 18 300 à 21 600 € | 21 100 à 26 100 € |
+| 200 | 22 300 € | 23 500 à 26 800 € | 26 300 à 31 300 € |
+
+Ces additions donnent un ordre de grandeur. Les boissons, les fleurs, la papeterie et les déplacements de l’équipe restent à ajouter. Si votre wedding planner facture 10 à 15 % du budget, refaites le calcul sur cette base. Pour situer votre projet entre accessible et premium poste par poste, partez de votre [budget mariage](https://top-mariage.fr/blog/budget-mariage/).
 
 <a id="devis"></a>
 
@@ -176,7 +211,11 @@ Vous pouvez commencer votre recherche dans notre rubrique [prestataires de maria
 
 Ajoutez le statut de chaque offre et les exclusions. Une ligne non renseignée reste « à confirmer », pas « inclus ». Examinez également l’identité professionnelle, l’assurance annoncée et la continuité prévue en cas d’indisponibilité.
 
-Au premier rendez-vous, je vous conseille de poser ces questions, telles quelles :
+<a id="questions"></a>
+
+## Quelles questions poser à un wedding planner avant de signer ?
+
+Au premier rendez-vous, je vous conseille de poser ces six questions :
 
 - Ça coûte combien ?
 - Combien de temps ça va nous prendre ?
@@ -185,7 +224,9 @@ Au premier rendez-vous, je vous conseille de poser ces questions, telles quelles
 - Payable en plusieurs fois ?
 - Jusqu’où intervenez-vous ?
 
-Quand une réponse ne vous permet pas de comprendre ce qui sera réellement fourni, je vous conseille de demander des précisions avant de vous engager : « tout est compris » ne suffit pas tant que vous n’avez pas le détail de la mission, des exclusions, de la présence le jour J, des frais éventuels et des modalités de paiement, et, si cela fait partie de votre besoin, du temps qu’on vous demandera et de l’accueil de vos invités venant de loin. Je vois ces zones floues comme des points à clarifier, pas comme la preuve qu’un prestataire manque de sérieux.
+Quand une réponse reste vague, demandez des précisions avant de vous engager. « Tout est compris » ne suffit pas tant que vous n’avez pas le détail de la mission, des exclusions, de la présence le jour J, des frais éventuels et des modalités de paiement. Ajoutez-y le temps que la préparation vous prendra et, si vous en avez, l’accueil de vos invités venant de loin. Je vois une réponse floue comme un point à clarifier, avant de juger le sérieux du prestataire.
+
+Pour savoir si le professionnel peut tenir votre date, demandez aussi combien de mariages comparables au vôtre il a accompagnés, combien il en suit le même week-end et qui le remplace en cas d’empêchement. Au moment de signer, vérifiez que le contrat reprend ses réponses par écrit : missions, présence le jour J, frais, commissions, échéancier de paiement, report et annulation.
 
 ### Un brief prêt à adapter
 
@@ -195,7 +236,7 @@ Quand une réponse ne vous permet pas de comprendre ce qui sera réellement four
 
 ## Peut-on faire appel à un wedding planner avec un petit budget ?
 
-Oui, un besoin limité peut conduire à comparer coaching, vérification du planning ou coordination ciblée plutôt qu’organisation complète. Demandez d’abord si le professionnel propose ce périmètre ; ne supposez pas qu’il réduira son forfait sans réduire la mission.
+Oui. Si votre besoin est limité, comparez le coaching, la vérification du planning ou une coordination ciblée plutôt qu’une organisation complète. Demandez d’abord si le professionnel propose ce périmètre. Un forfait plus bas va en général avec une mission plus courte.
 
 Exemple de répartition, pas devis : dans un plafond de 5 000 €, affecter 1 500 € à la coordination laisse 3 500 € pour tous les autres postes. La prestation peut être importante pour vous, mais elle doit rester compatible avec le repas, le lieu, les tenues et les dépenses déjà engagées.
 
@@ -219,6 +260,14 @@ Le guide professionnel d’Yllana Vidal publie un repère de 4 000 à 9 000 €,
 
 La même source propose une fourchette de 1 200 à 4 500 €. Vérifiez le travail préparatoire, les horaires et les assistants. L’exemple HH Créations à partir de 2 000 € provient d’une grille affichée comme tarifs 2025 : il doit être reconfirmé pour votre date.
 
+### Quel est le prix d’un mariage avec un wedding planner ?
+
+Additionnez le budget de la réception et les honoraires. Pour 100 invités, le total moyen publié par Mariée.fr pour 2024, 17 100 €, monte entre 18 300 et 21 600 € avec une coordination du jour J facturée 1 200 à 4 500 €, et entre 21 100 et 26 100 € avec une organisation complète facturée 4 000 à 9 000 €. Les boissons, les fleurs et la papeterie s’ajoutent à ces montants.
+
+### Est-ce que ça vaut le coup de prendre un wedding planner ?
+
+Oui, si vous manquez de temps, vous mariez loin de chez vous ou prévoyez un déroulé chargé : plusieurs lieux, plusieurs jours, de nombreux intervenants. Si vous aimez organiser et que vos prestataires sont déjà réservés, une coordination du jour J ou quelques heures de coaching peuvent suffire. Les économies sur les prestataires restent incertaines : jugez plutôt le temps que vous déléguez et la tranquillité du jour J. Listez d’abord les [étapes de l’organisation du mariage](https://top-mariage.fr/blog/organisation-mariage/) que vous voulez garder.
+
 ### Un mariage de 50 personnes coûte-t-il moins cher à organiser ?
 
 Pas automatiquement. Le nombre de convives influence certaines tâches, mais la préparation, les déplacements et la durée peuvent rester proches d’un projet plus grand. Demandez une proposition pour votre format au lieu d’appliquer une simple règle de trois.
@@ -233,7 +282,7 @@ Comparez le coût final et les missions avant le mode de calcul. Pour un pourcen
 
 ### Le wedding planner paie-t-il les autres prestataires ?
 
-Ne le supposez pas. Demandez qui signe les contrats, reçoit les factures et règle les fournisseurs. Le suivi des paiements n’est pas la même chose que leur prise en charge financière ; les honoraires ne constituent pas automatiquement une enveloppe tout compris.
+Ne le supposez pas. Demandez qui signe les contrats, reçoit les factures et règle les fournisseurs. Un wedding planner peut suivre vos paiements sans les financer. Ses honoraires paient son travail. Les prestataires se règlent à part, sauf mention contraire au contrat.
 
 ### Quand demander un devis ?
 
@@ -241,4 +290,4 @@ Dès que vous pouvez présenter une date ou une période, une région, une premi
 
 ## Votre prochaine étape : définir les missions avant le prix
 
-Listez ce qui reste à préparer, ce que vous voulez déléguer et votre plafond honoraires compris. Demandez ensuite des devis portant sur ce même périmètre. Le tarif wedding planner le plus pertinent n’est pas seulement le plus bas : c’est celui dont vous comprenez le contenu, les limites et l’incidence sur votre budget global.
+Listez ce qui reste à préparer, ce que vous voulez déléguer et votre plafond honoraires compris. Demandez ensuite des devis portant sur ce même périmètre. Le bon tarif de wedding planner est celui dont vous comprenez le contenu, les limites et le poids dans votre budget global.
