@@ -280,7 +280,7 @@ L’organisation complète peut commencer dès les premiers choix, tandis que la
 
 ### Une agence située près d’Angers peut-elle convenir ?
 
-La proximité peut faciliter certains échanges, mais vérifiez surtout la zone couverte et les conditions de déplacement. Donnez l’adresse du lieu dès votre demande, même si vous ne l’avez pas encore réservé.
+La proximité peut faciliter certains échanges, mais vérifiez surtout la zone couverte et les conditions de déplacement. Donnez l’adresse du lieu dès votre demande, même si vous ne l’avez pas encore réservé. Pour une réception plus à l’ouest, en Cornouaille, notre [comparatif des wedding planners à Quimper](/blog/wedding-planner-quimper/) distingue de la même façon les implantations et les zones annoncées.
 
 ### La décoration et la cérémonie laïque sont-elles comprises ?
 
