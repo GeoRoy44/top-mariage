@@ -76,7 +76,7 @@ Ce format donne aussi une autre place aux détails. Les prénoms des invités, l
 
 La logistique existe toujours. Prévenez les invités des horaires, des accès, du stationnement et des solutions d’hébergement si nécessaire. Même une réception intime gagne à être facile à rejoindre.
 
-Pour rapprocher les offres sans mélanger leurs périmètres, [comparer les devis des prestataires de mariage](/blog/comparer-devis-prestataires/) permet de relire les inclusions, les échéances et les conditions annoncées.
+Pour rapprocher les offres sans mélanger leurs périmètres, suivez la méthode pour [comparer les devis des prestataires de mariage](/blog/budget-mariage/#comparer-les-devis) : relisez les inclusions, les échéances et les conditions annoncées.
 
 ## Questions fréquentes
 

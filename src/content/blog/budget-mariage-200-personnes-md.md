@@ -71,7 +71,7 @@ Mais chaque ambition en appelle une autre. Un lieu très travaillé invite parfo
 
 > **À retenir avant tout devis :** un poste haut de gamme n’oblige pas tous les autres à suivre. Il faut seulement savoir quels écarts sont assumés et lesquels risquent de créer une réception incohérente.
 
-La comparaison devient plus lisible lorsque chaque prestataire reçoit le même brief : date, nombre de convives, durée, lieu, format de repas, contraintes d’accès et prestations souhaitées. [Comparer les devis de prestataires de mariage](/blog/comparer-devis-prestataires/) donne une méthode pour rapprocher les offres sans les confondre.
+La comparaison devient plus lisible lorsque chaque prestataire reçoit le même brief : date, nombre de convives, durée, lieu, format de repas, contraintes d’accès et prestations souhaitées. Pour rapprocher les offres sans les confondre, suivez la méthode pour [comparer les devis des prestataires de mariage](/blog/budget-mariage/#comparer-les-devis).
 
 ## Questions fréquentes
 
