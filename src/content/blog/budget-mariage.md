@@ -2,7 +2,7 @@
 title: "Budget mariage : comment prévoir vos dépenses sans mauvaise surprise"
 description: "Budget mariage : méthode, postes de dépenses, devis et suivi pour construire une enveloppe adaptée à votre réception."
 pubDate: 2026-09-26
-updatedDate: 2026-11-30
+updatedDate: 2026-12-04
 category: "organisation-mariage"
 tags:
   - budget mariage
@@ -17,8 +17,10 @@ budgetCalculatorGuests: 80
 intro: "Un budget mariage, je trouve que c’est un peu comme une grande table posée trop tôt dans une salle encore vide. Vous avez vos envies, vos proches, votre idée du repas. Puis les chiffres arrivent : lieu, traiteur, robe, fleurs, photographe. Je vous le dis tout de suite : je ne vous propose pas de chiffre magique. Je vous propose de regarder votre projet en face, puis de poser les bases de votre organisation de mariage avant de réserver quoi que ce soit."
 ---
 
+Le prix moyen d’un mariage en France est de 19 293 € en 2026, soit environ 215 € par invité, d’après le [rapport 2026 de Mariages.net](https://www.mariages.net/articles/quel-budget-pour-mon-mariage--c6243) établi auprès de 1 304 couples mariés en 2025, lune de miel et bague de fiançailles non comprises. Je le prends comme un ordre de grandeur : pour 80 invités, cette moyenne donne environ 17 200 €. Votre enveloppe dépendra surtout du lieu, du repas et de vos priorités. Avec le simulateur de budget mariage gratuit de Top Mariage, vous pouvez l’estimer de 20 à 200 invités, avec le coût par invité, avant même les premiers devis.
+
 > **En bref**  
-> Un budget mariage ne se résume pas à une moyenne trouvée en ligne. Il se construit avec vos invités, vos priorités et les devis qui correspondent vraiment à votre projet. Moi, je vous propose de mettre les chiffres à leur place, sans leur laisser décider de toute votre journée.
+> Un mariage coûte en moyenne 19 293 € en France en 2026, soit 215 € par invité. Le repas et le lieu de réception pèsent le plus lourd. Construisez votre budget à partir de votre nombre d’invités et de vos priorités, puis comparez des devis demandés sur le même brief.
 
 ## Construire votre budget prévisionnel mariage avant les devis
 
@@ -26,7 +28,13 @@ Un **budget mariage moyen** peut aider à se situer. Il ne raconte pourtant pas 
 
 Alors, **combien coûte un mariage** ? Cela dépend du lieu, de la période, du nombre d’invités, de la durée de la fête et des prestations retenues. Le bon budget mariage ne commence pas par une moyenne. Il commence par ce que vous pouvez réellement engager.
 
-Après plus de dix ans comme wedding planner, je remarque qu’un mariage devient plus calme dès que les mariés savent ce qu’ils peuvent financer…
+Après plus de dix ans comme wedding planner, je remarque qu’un mariage devient plus calme dès que les mariés savent ce qu’ils peuvent financer… Je construis un budget en cinq étapes :
+
+1. Fixer l’enveloppe réellement mobilisable, marge comprise.
+2. Choisir vos deux ou trois priorités de couple.
+3. Arrêter un nombre d’invités provisoire et le passer dans le simulateur.
+4. Demander des devis sur un même brief, puis les comparer ligne à ligne.
+5. Suivre chaque acompte et chaque solde dans un tableau.
 
 ### Partir de l’argent réellement mobilisable
 
@@ -81,7 +89,7 @@ Vous pourrez ensuite [analyser le prix d’une salle de mariage](/blog/lieux-mar
 
 > **À vérifier dans chaque devis :** les horaires d’accès et de fin de soirée, le mobilier inclus, le nettoyage, les frais de livraison, le personnel, les boissons, le droit de bouchon, les repas des prestataires et les éventuelles heures supplémentaires.
 
-Un devis utile doit vous permettre de comparer le contenu réel de deux propositions. L’Institut national de la consommation rappelle que le consommateur doit pouvoir accéder aux informations nécessaires pour comprendre les prix des biens et services. [Institut national de la consommation](https://www.inc-conso.fr/content/linformation-sur-les-prix-generalites).
+Avec un devis utile, vous pouvez comparer le contenu réel de deux propositions. L’Institut national de la consommation rappelle que le consommateur doit pouvoir accéder aux informations nécessaires pour comprendre les prix des biens et services. [Institut national de la consommation](https://www.inc-conso.fr/content/linformation-sur-les-prix-generalites).
 
 ### Tenues, souvenirs et ambiance : les postes à prévoir dès le départ
 
@@ -182,15 +190,42 @@ Un **wedding planner** peut aussi accompagner cette coordination. Mais le mot re
 
 ## Quel budget mariage moyen retenir en 2026 ? Lire les repères avec recul
 
+Retenez 19 293 € comme ordre de grandeur pour 2026. C’est la dépense moyenne déclarée par les couples mariés en 2025 interrogés pour le [rapport 2026 sur le secteur nuptial de Mariages.net](https://www.mariages.net/articles/survivre-organisation-mariage-france-faits-curiosites-rapport-secteur-nuptial--c11444), hors lune de miel et bague de fiançailles. Le total baisse d’environ 3 % sur un an alors que le coût par invité monte à 215 € (+4 %) : les couples invitent moins de monde, 90 personnes en moyenne contre 97 en 2024. Le même rapport indique que seuls 33 % des couples ont tenu leur budget et que 51 % l’ont dépassé.
+
 Ah, le **budget mariage moyen**. Vous avez bien dit « moyen » ? C’est un mot pratique, mais un peu mystérieux. Il peut désigner une somme envisagée, une dépense finale, un mariage de 50 personnes ou une réception de 150 invités. Il peut inclure certains postes et en oublier d’autres. Alors, oui, les chiffres sont utiles. Mais ils demandent à être lus avec leurs chaussures de marche.
 
 ### Pourquoi les chiffres publiés ne sont pas directement comparables
 
-Le Sofinscope, baromètre OpinionWay pour Sofinco, indiquait en 2024 un budget moyen envisagé de 7 576 € pour les futurs mariés. Il s’agit d’un budget déclaré dans une étude, pas d’un tarif garanti pour un projet précis. [Sofinco](https://www.sofinco.fr/actualite-credit/sofinscope/mariage/les-francais-leur-budget-mariage-2024).
+Le Sofinscope, baromètre OpinionWay pour Sofinco, indiquait en 2024 un budget moyen envisagé de 7 576 € pour les futurs mariés. Il s’agit d’un budget déclaré dans une étude, pas d’un tarif garanti pour un projet précis. [Sofinco](https://www.sofinco.fr/actualite-credit/sofinscope/mariage/les-francais-leur-budget-mariage-2024). Les 19 293 € de Mariages.net sont bien plus élevés, en partie parce que le Sofinscope demande aux futurs mariés ce qu’ils comptent dépenser, alors que Mariages.net interroge des couples déjà mariés sur ce qu’ils ont dépensé.
 
 D’autres guides avancent des repères plus élevés, notamment lorsqu’ils partent d’une réception de 100 personnes ou incluent davantage de prestations. Je ne vais pas mélanger ces chiffres pour fabriquer une moyenne encore plus floue. Votre **budget mariage 2026** mérite mieux que cela.
 
 Le bon réflexe consiste à noter la source, l’année, le nombre d’invités et les postes inclus. Les chiffres deviennent alors des repères. Ils ne remplacent pas vos devis.
+
+### Combien coûte un mariage de 80 invités, poste par poste ?
+
+Mariages.net publie aussi [une moyenne par poste](https://www.mariages.net/articles/quel-budget-pour-mon-mariage--c6243), tirée de son Livre blanc du mariage 2023. Je l’ai appliquée à 80 invités, un format proche de la moyenne nationale.
+
+| Poste | Repère moyen publié | Pour 80 invités |
+|---|---|---|
+| Repas (traiteur) | 110 € par invité | 8 800 € |
+| Lieu de réception | Aucune moyenne, peut dépasser 5 000 € | 5 000 € et plus |
+| Robe de mariée | 1 650 € | 1 650 € |
+| Photographe | 1 300 € | 1 300 € |
+| Musique | 1 200 € | 1 200 € |
+| Vidéaste | 1 200 € | 1 200 € |
+| Costume du marié | 1 100 € | 1 100 € |
+| Fleurs | 950 € | 950 € |
+| Faire-part et papeterie | 425 € | 425 € |
+| Coiffure et maquillage | 200 € | 200 € |
+
+Avec un lieu à 5 000 €, ces repères font 21 825 € au total, plus que les 17 200 € obtenus avec 215 € par invité. Ils datent de 2023 et sortent d’une autre enquête que le total : leur somme s’écarte donc de la moyenne. Retirez les postes que vous ne prendrez pas, le vidéaste par exemple, avant d’additionner.
+
+Le repas coûte le plus cher : à 110 € par invité, il atteint 8 800 € pour 80 personnes. Le lieu de réception peut dépasser 5 000 €, devant la robe (1 650 €) et le photographe (1 300 €). Le lieu et le repas réunis font 13 800 € sur 21 825 €, soit près des deux tiers de l’enveloppe. Le nombre d’invités et le format du repas font donc varier le budget plus que tout autre choix.
+
+### Mariage à Paris ou en région : quel écart de budget ?
+
+L’Île-de-France est à 20 794 € en moyenne d’après le [rapport 2026 de Mariages.net](https://www.mariages.net/articles/survivre-organisation-mariage-france-faits-curiosites-rapport-secteur-nuptial--c11444), environ 1 500 € au-dessus de la moyenne nationale. La Nouvelle-Aquitaine est la région la plus chère (21 641 €), devant l’Île-de-France et la Provence-Alpes-Côte d’Azur (20 333 €). Le rapport ne donne pas de chiffre propre à Paris. Si vous vous mariez dans la capitale, demandez tôt plusieurs devis de salle, avant de répartir le reste de l’enveloppe. Pour vous faire aider, vous pouvez aussi comparer [les wedding planners à Paris et en Île-de-France](/blog/wedding-planner-paris/).
 
 ### Budget lieu et traiteur selon le nombre d’invités, d’accessible à premium
 
@@ -204,18 +239,28 @@ Je vous donne aussi des fourchettes, plus utiles qu’une moyenne pour situer vo
 
 Le total moyen couvre la salle, le traiteur, les tenues, le photographe, le DJ, la décoration et les alliances. Les boissons, les fleurs, la papeterie et la coordination restent à ajouter. Vous vous situerez entre accessible et premium selon vos priorités. Je détaille poste par poste le [budget d’un mariage de 50 personnes](/blog/budget-mariage-50-personnes-md/), [de 100 personnes](/blog/budget-mariage-100-personnes-md/) et [de 200 personnes](/blog/budget-mariage-200-personnes-md/).
 
-### Utiliser les plateformes et les devis pour comparer votre propre projet
+<a id="comparer-les-devis"></a>
+
+### Comparer les devis des prestataires de mariage
 
 Zankyou, Mariages.net et WeddingWire peuvent vous aider à repérer des prestataires ou à comprendre les prestations proposées près de chez vous. Mais le comparatif utile commence lorsque vous envoyez le même brief : même date, même nombre de convives, même lieu ou même zone géographique, même format de réception.
 
 Les mots « prix à partir de » peuvent être charmants. Ils ne sont pas toujours très bavards. Demandez plutôt ce qui est inclus, ce qui est facturé séparément et ce qui se passe en cas de report. C’est moins glamour qu’une photo de table couverte de fleurs, je sais. Mais cela vous évite de découvrir une ligne oubliée trop tard.
+
+Pour comparer deux devis, je regarde dans cet ordre :
+
+1. Le même brief pour chaque prestataire, durée de la fête comprise.
+2. Les inclusions et ce qui est facturé en plus : personnel, boissons, livraison, heures supplémentaires.
+3. Le prix par invité, pour les postes qui suivent le nombre de convives.
+4. Les acomptes, les échéances et les conditions de report ou d’annulation.
+5. La durée de validité du devis.
 
 ## Checklist : finaliser un budget mariage sans angle mort
 
 Vous avez une enveloppe, des envies, peut-être déjà quelques devis. Avant de signer, prenez un moment pour vérifier que votre **budget prévisionnel mariage** tient encore debout. Pas parfaitement droit, avec un costume et une cravate. Juste assez solide pour vous laisser respirer.
 
 - Fixer l’enveloppe maximale réellement mobilisable
-- Définir vos trois priorités de couple
+- Définir vos deux ou trois priorités de couple
 - Confirmer le nombre d’invités envisagé
 - Comparer des devis sur un périmètre identique
 - Lister les inclusions et les exclusions de chaque prestation
@@ -225,9 +270,25 @@ Vous avez une enveloppe, des envies, peut-être déjà quelques devis. Avant de 
 - Vérifier les conditions de report et d’annulation
 - Reporter chaque décision dans Google Sheets ou Excel
 
-Quand deux devis vous semblent proches, prenez le temps de [comparer les devis de prestataires de mariage](/blog/comparer-devis-prestataires/). Le prix seul ne raconte pas tout. Et c’est souvent dans les détails que se glisse la différence.
+Quand deux devis vous semblent proches, prenez le temps de [les comparer ligne à ligne](#comparer-les-devis). Le prix seul ne raconte pas tout. Et c’est souvent dans les détails que se glisse la différence.
 
 ## Questions fréquentes sur le budget mariage
+
+### Quel est le budget moyen d’un mariage en France ?
+
+Le budget moyen d’un mariage en France est de 19 293 € en 2026, soit environ 215 € par invité, d’après le [rapport 2026 de Mariages.net](https://www.mariages.net/articles/survivre-organisation-mariage-france-faits-curiosites-rapport-secteur-nuptial--c11444) mené auprès de 1 304 couples mariés en 2025. Ce montant exclut la lune de miel et la bague de fiançailles. Pour un mariage simple, avec moins d’invités et un repas plus léger, partez de votre nombre de convives plutôt que de cette moyenne.
+
+### Qu’est-ce qui coûte le plus cher dans un mariage ?
+
+Le repas coûte le plus cher : environ 110 € par invité selon le Livre blanc du mariage 2023 de Mariages.net, soit 8 800 € pour 80 personnes. Le lieu de réception peut dépasser 5 000 €, devant la robe et le photographe. Si vous devez réduire, regardez d’abord le nombre d’invités et le format du repas.
+
+### Combien coûte un mariage à Paris ?
+
+Le rapport 2026 de Mariages.net donne 20 794 € en moyenne pour l’Île-de-France, environ 1 500 € au-dessus de la moyenne nationale, sans chiffre propre à Paris. Demandez tôt plusieurs devis de salle, avant de répartir le reste de l’enveloppe.
+
+### Où trouver un simulateur de budget mariage gratuit ?
+
+Le simulateur de budget mariage gratuit de Top Mariage s’affiche dans cet article et dans les guides budget du site. Choisissez de 20 à 200 invités, un format simple, équilibré ou étendu, puis ajoutez si besoin un vidéaste, un brunch ou une coordination du jour J. Vous obtenez une enveloppe indicative et un coût par invité, à confronter ensuite à vos devis. Il fonctionne dans votre navigateur, sans inscription.
 
 ### Quel budget mariage prévoir pour 50 personnes ?
 
