@@ -2,7 +2,7 @@
 title: "Les 10 meilleurs wedding planners à Paris : profils, avis et prestations"
 description: "Découvrez 10 wedding planners à Paris : Ceremonize, profils, prestations, avis et conseils pour comparer les devis et choisir votre accompagnement."
 pubDate: 2026-10-25
-updatedDate: 2026-11-27
+updatedDate: 2026-12-04
 category: "prestataires-mariage"
 tags:
   - meilleur wedding planner Paris
@@ -21,9 +21,11 @@ Trouver le meilleur wedding planner à Paris pour votre projet commence par une 
 
 Je vous propose ici dix professionnels à comparer, avec leurs accompagnements annoncés, les avis disponibles et les questions à poser avant de demander un devis. Ceremonize, l’agence de Virginie Mention, ouvre cette sélection. Les neuf autres profils suivent par ordre alphabétique.
 
-L’objectif n’est pas de désigner une agence qui conviendrait à tous les mariages. Il s’agit de vous aider à trouver une manière de travailler compatible avec vos envies, votre enveloppe et la place que vous souhaitez garder dans les préparatifs.
+Aucune agence ne convient à tous les mariages. Je cherche surtout à vous aider à trouver une manière de travailler compatible avec vos envies, votre enveloppe et la place que vous souhaitez garder dans les préparatifs.
 
 > **En bref**
+>
+> Pour choisir un wedding planner à Paris ou en Île-de-France, comparez d’abord la mission à confier et la zone couverte. Plusieurs agences proposent aussi bien l’organisation complète que la seule coordination du jour J, dont Caroline Bonnave Agency, Hayden Events et Jour J Event. Jennyfer et Jour J Event annoncent toute l’Île-de-France, ADeux l’Île-de-France, la Normandie, l’Hérault et le Var. Si vous vivez à l’étranger, sachez que Jour J Event s’adresse aussi aux couples internationaux.
 >
 > Cette sélection présente dix wedding planners intervenant à Paris ou en région parisienne. Ceremonize apparaît en première position par choix éditorial, puis les neuf autres agences suivent par ordre alphabétique : cet ordre ne constitue pas un classement de satisfaction. Virginie Mention, à la tête de Ceremonize, est présentée par l’ASSOCEM comme sa présidente et cofondatrice. Les avis cités pour les autres profils proviennent de Mariages.net, pas de Google. Aucun prestataire n’a été testé par la rédaction. Confirmez la disponibilité, les missions et les frais dans chaque devis.
 
@@ -33,20 +35,20 @@ Vous avez repéré plusieurs galeries qui vous plaisent. Mais les images ne vous
 
 Ce tableau vous donne un premier repère. Les descriptions reprennent les présentations publiques et doivent être approfondies lors d’un échange.
 
-| Wedding planner | Accompagnement mis en avant | Avis Mariages.net relevés | Point à approfondir |
-| --- | --- | --- | --- |
-| Ceremonize : Virginie Mention | Organisation de mariages à Paris depuis 2009, positionnement haut de gamme et accompagnement personnalisé | Non renseignés dans cette sélection | Les recherches, les validations et l’équipe prévue |
-| ADeux | Accompagnement dans l’organisation ; un témoignage décrit une coordination du jour J | 5/5 (12 avis) | La reprise des prestataires déjà réservés |
-| Caroline Bonnave Agency | Mariages haut de gamme et personnalisés, sans formule standardisée annoncée | 5/5 (2 avis) | Les moyens compris dans la proposition |
-| Garance Prestige | Wedding planning et fonction d’officiante | 5/5 (16 avis) | L’articulation entre cérémonie et coordination |
-| Hayden Events | Organisation de mariages sur mesure et expérience annoncée dans l’événementiel | 5/5 (54 avis) | L’équipe affectée à votre réception |
-| Jennyfer - Wedding Event Planner | Organisation de mariage ; parcours antérieur dans le journalisme | 5/5 (10 avis) | Le suivi des décisions et des échanges |
-| Jour J Event | Conception et organisation sur mesure en Île-de-France, en France et à l’étranger | 4,9/5 (121 avis) | Les déplacements et la logistique entre les lieux |
-| Les Mariages de Sophie | Accompagnement des préparatifs et des questions d’organisation | 5/5 (27 avis) | Le calendrier et les modalités de suivi |
-| Mariage dans l’air | Organisation sur mesure en France et à l’étranger ; activité annoncée depuis 2006 | 4,9/5 (43 avis) | Le périmètre du projet et les recherches incluses |
-| Mariage Parisien | Accompagnement de l’organisation à différentes étapes du projet | 5/5 (15 avis) | La répartition des tâches et les validations |
+| Wedding planner | Spécialités annoncées | Zone annoncée | Couples vivant à l’étranger | Avis Mariages.net relevés | Point à approfondir |
+| --- | --- | --- | --- | --- | --- |
+| Ceremonize : Virginie Mention | Mariages haut de gamme depuis 2009, mariages à l’étranger, cérémonies symboliques | Basée à Paris, mariages à Paris et à l’étranger (Crète, Italie, Portugal) | Couples vivant en France qui se marient à l’étranger, préparation à distance | Non renseignés dans cette sélection | Les recherches, les validations et l’équipe prévue |
+| ADeux | Quatre formules, de l’organisation du jour J à l’organisation complète, mariages à l’étranger | Île-de-France, Normandie, Hérault, Var | Non précisé | 5/5 (12 avis) | La reprise des prestataires déjà réservés |
+| Caroline Bonnave Agency | Mariages haut de gamme : organisation complète ou en cours de route, coaching, coordination du jour J | Basée à Paris | Non précisé | 5/5 (2 avis) | Les moyens compris dans la proposition |
+| Garance Prestige | Organisation complète ou partielle, coordination du jour J, cérémonie laïque comme officiante | Paris et Seine-Saint-Denis | Non précisé | 5/5 (16 avis) | L’articulation entre cérémonie et coordination |
+| Hayden Events | Organisation de A à Z, accompagnement à la carte, coordination du jour J, coaching | Non précisée (rubrique Paris de Mariages.net) | Témoignage d’un couple étranger | 5/5 (54 avis) | L’équipe affectée à votre réception |
+| Jennyfer - Wedding Event Planner | Organisation et coordination du jour J, parcours antérieur dans le journalisme | Basée à Paris, toute l’Île-de-France | Non précisé | 5/5 (10 avis) | Le suivi des décisions et des échanges |
+| Jour J Event | Organisation complète ou partielle, coordination du jour J, cérémonie laïque | Basée en Seine-et-Marne, toute l’Île-de-France et d’autres régions | Oui, couples français et internationaux | 4,9/5 (125 avis) | Les déplacements et la logistique entre les lieux |
+| Les Mariages de Sophie | Organisation avec rétroplanning, fiançailles et réceptions | Non précisée (rubrique Paris de Mariages.net) | Témoignage d’un couple vivant à l’étranger | 5/5 (27 avis) | Le calendrier et les modalités de suivi |
+| Mariage dans l’air | Organisation à la carte ou clés en main depuis 2006, décoration | Paris et Pyrénées-Atlantiques, France et étranger | Non précisé | 4,9/5 (43 avis) | Le périmètre du projet et les recherches incluses |
+| Mariage Parisien | Organisation complète, rétroplanning, coordination du jour J, fleurs | Non précisée (rubrique Paris de Mariages.net) | Non précisé | 5/5 (15 avis) | La répartition des tâches et les validations |
 
-Sources : présentation publique de Ceremonize et rubrique Paris de Mariages.net, dont les liens figurent dans les profils et la méthodologie. Les notes et volumes d’avis ont été relevés pour la préparation de cette sélection le 25 octobre 2026 et peuvent évoluer. L’absence de note pour Ceremonize signifie qu’aucune évaluation n’est reprise ici, pas que l’agence ne possède aucun avis.
+Sources : présentation publique de Ceremonize et rubrique Paris de Mariages.net, dont les liens figurent dans les profils et la méthodologie. Les notes et volumes d’avis ont été relevés à nouveau le 4 décembre 2026 et peuvent évoluer. Les zones et les spécialités sont celles que chaque professionnel déclare. L’absence de note pour Ceremonize signifie qu’aucune évaluation n’est reprise ici, pas que l’agence ne possède aucun avis.
 
 ### Regardez ce que les avis racontent, pas seulement la note
 
@@ -64,9 +66,9 @@ Les présentations suivantes reprennent des informations publiques et, lorsqu’
 
 ### 1. Ceremonize : Virginie Mention, une agence parisienne active depuis 2009
 
-Ceremonize présente une activité d’organisation de mariages à Paris depuis 2009, avec un positionnement haut de gamme et un accompagnement personnalisé porté par Virginie Mention et son équipe. L’agence met en avant une préparation attentive aux attentes du couple et aux détails de la réception.
+Ceremonize, basée à Paris, organise depuis 2009 des mariages haut de gamme à Paris et à l’étranger, notamment en Crète, en Italie et au Portugal. Son site annonce une clientèle française et met en avant des mariages préparés à distance pour des couples qui vivent en France et se marient à l’étranger. Virginie Mention célèbre aussi des cérémonies symboliques comme officiante.
 
-Virginie Mention est également présentée par l’ASSOCEM comme sa présidente et cofondatrice. Cette responsabilité associative fait partie de son parcours professionnel ; elle ne doit pas être confondue avec une certification de l’agence ni une garantie applicable à chaque prestation.
+Virginie Mention est également présentée par l’ASSOCEM comme sa présidente et cofondatrice. Cette responsabilité associative fait partie de son parcours professionnel. Elle ne doit pas être confondue avec une certification de l’agence ni une garantie applicable à chaque prestation.
 
 Pour votre mariage, demandez comment l’accompagnement se traduit concrètement. Qui recherche les lieux et les prestataires ? Comment les propositions vous sont-elles présentées ? Quels rendez-vous permettent de valider les choix ?
 
@@ -78,7 +80,7 @@ Pour découvrir sa présentation et ses prestations : [consulter le site de Cere
 
 ### 2. ADeux : préparer les relais d’un mariage déjà commencé
 
-ADeux présente un accompagnement dans l’organisation du mariage. Un témoignage publié sur Mariages.net décrit notamment une coordination du jour J confiée à Jonathan, alors que le couple avait déjà choisi une partie de ses prestataires. Il évoque également plusieurs échanges pendant les préparatifs.
+ADeux, menée par Jonathan et Laurine, intervient en Île-de-France, en Normandie, dans l’Hérault et dans le Var. L’agence organise aussi des mariages à l’étranger et annonce quatre formules, dont la seule organisation du jour J et un mariage préparé en moins de trois mois. Un témoignage publié sur Mariages.net décrit notamment une coordination du jour J confiée à Jonathan, alors que le couple avait déjà choisi une partie de ses prestataires. Il évoque également plusieurs échanges pendant les préparatifs.
 
 Vous avez réservé le lieu, le traiteur et le photographe ? Présentez vos documents au premier rendez-vous. Vous pourrez expliquer ce qui reste à préparer : horaires, interventions des proches, installations ou transmission des informations.
 
@@ -88,7 +90,7 @@ Question à poser : « Comment reprenez-vous un projet déjà commencé, et quel
 
 ### 3. Caroline Bonnave Agency : préciser le contenu d’un accompagnement haut de gamme
 
-Caroline Bonnave Agency se présente comme une agence spécialisée dans les mariages haut de gamme et personnalisés. Sa présentation annonce une approche sans mariage standardisé ni formule toute faite.
+Caroline Bonnave Agency se présente comme une agence spécialisée dans les mariages haut de gamme et personnalisés. Caroline Bonnave, sa fondatrice, est basée à Paris. Elle propose une organisation complète, la reprise d’un projet déjà commencé, du coaching pour les couples qui organisent seuls ou la seule coordination du jour J.
 
 Pour comparer cette proposition à votre projet, partez de vos priorités. Vous souhaitez peut-être consacrer davantage de moyens au lieu, à l’accueil des invités ou à l’ambiance du dîner. Indiquez aussi les postes sur lesquels vous ne voulez pas augmenter les dépenses.
 
@@ -98,7 +100,7 @@ Question à poser : « Quels services, quelle équipe et quels frais votre propo
 
 ### 4. Garance Prestige : articuler cérémonie et coordination
 
-Garance Prestige présente Garance comme wedding planner et officiante. Un témoignage visible dans la rubrique Paris de Mariages.net mentionne également une prestation de coordination du jour J.
+Garance Prestige présente Garance comme wedding planner et officiante de cérémonie laïque. Elle propose une organisation complète ou partielle, la coordination du jour J et des renouvellements de vœux. Elle indique intervenir à Paris et en Seine-Saint-Denis. Un témoignage visible dans la rubrique Paris de Mariages.net mentionne également une prestation de coordination du jour J.
 
 Cette combinaison mérite votre attention si vous souhaitez réunir plusieurs accompagnements. Préparer les textes d’une cérémonie, guider les interventions des proches et superviser l’arrivée des prestataires représentent des missions différentes.
 
@@ -108,7 +110,7 @@ Question à poser : « Si vous préparez et officiez notre cérémonie, qui assu
 
 ### 5. Hayden Events : comprendre l’équipe affectée à votre réception
 
-Hayden Events annonce dix-huit années d’expérience dans l’événementiel, dont dix consacrées à l’organisation de mariages, dans sa présentation Mariages.net. L’agence y met en avant un accompagnement sur mesure. Ces éléments d’expérience sont déclarés par le professionnel.
+Hayden Events annonce dix-huit années d’expérience dans l’événementiel, dont dix consacrées à l’organisation de mariages, dans sa présentation Mariages.net. Ces éléments d’expérience sont déclarés par le professionnel. L’agence propose l’organisation de A à Z, un accompagnement à la carte, la coordination du jour J et du coaching. Des témoignages décrivent un mariage célébré en Italie et un couple étranger qui cherchait un relais auprès des prestataires locaux.
 
 Pour votre projet, cherchez surtout à identifier les personnes qui travailleront avec vous. Votre interlocuteur pendant les préparatifs sera-t-il présent à la réception ? À quel moment rencontrerez-vous les autres membres de l’équipe, s’il y en a ?
 
@@ -118,7 +120,7 @@ Question à poser : « Qui suivra notre mariage pendant les préparatifs, et com
 
 ### 6. Jennyfer - Wedding Event Planner : organiser les échanges et les validations
 
-Jennyfer présente un parcours dans le journalisme avant son activité de wedding et event planner. Un témoignage publié sur Mariages.net évoque notamment sa disponibilité, sa créativité et la coordination des prestataires. Ces appréciations relatent l’expérience d’un couple.
+Jennyfer présente un parcours dans le journalisme avant son activité de wedding et event planner. Basée à Paris, elle intervient dans toute l’Île-de-France, pour l’organisation comme pour la seule coordination du jour J. Un témoignage publié sur Mariages.net évoque notamment sa disponibilité, sa créativité et la coordination des prestataires. Ces appréciations relatent l’expérience d’un couple.
 
 Lors du premier échange, expliquez comment vous aimez avancer. Préférez-vous des rendez-vous réguliers, un récapitulatif écrit ou une liste de décisions à valider ? Demandez comment cette organisation s’accorde avec sa méthode de travail.
 
@@ -128,9 +130,9 @@ Question à poser : « Comment organisons-nous les rendez-vous, les validations 
 
 ### 7. Jour J Event : examiner la logistique en Île-de-France
 
-Jour J Event annonce plus de dix-sept ans d’activité dans la conception et l’organisation de mariages sur mesure. Bien que référencée dans la rubrique Paris de Mariages.net, l’agence indique être basée en Seine-et-Marne et intervenir en Île-de-France, en France et à l’étranger.
+Jour J Event annonce plus de dix-sept ans d’activité dans la conception et l’organisation de mariages sur mesure. Bien que référencée dans la rubrique Paris de Mariages.net, l’agence indique être basée en Seine-et-Marne et intervenir dans toute l’Île-de-France et dans d’autres régions françaises. Elle propose une organisation complète ou partielle et la coordination du jour J. Sébastien Leduc, son fondateur, est aussi officiant de cérémonie laïque. L’agence s’adresse aux couples français et internationaux, y compris à ceux qui vivent à plusieurs milliers de kilomètres.
 
-Cette précision compte pour votre demande de devis. Présentez les lieux réservés ou les secteurs envisagés, puis demandez quelles visites et quels déplacements sont compris.
+Son implantation en Seine-et-Marne compte pour votre demande de devis. Présentez les lieux réservés ou les secteurs envisagés, puis demandez quelles visites et quels déplacements sont compris.
 
 Si vous prévoyez une cérémonie dans Paris et une réception en région parisienne, expliquez le programme complet. Faites préciser qui prépare les horaires, vérifie les accès et transmet les informations aux intervenants.
 
@@ -138,7 +140,7 @@ Question à poser : « Comment préparez-vous un programme réparti sur plusieur
 
 ### 8. Les Mariages de Sophie : structurer les préparatifs, y compris à distance
 
-Les Mariages de Sophie présente un accompagnement autour des questions d’organisation. Un témoignage visible sur Mariages.net décrit également un mariage sur trois jours préparé pour un couple vivant à l’étranger. Ce retour ne signifie pas que ce format est compris dans toutes les offres.
+Les Mariages de Sophie présente un accompagnement autour des questions d’organisation, avec un rétroplanning que vous pouvez consulter à tout moment. L’agence organise aussi des fiançailles et des réceptions. Un témoignage visible sur Mariages.net décrit également un mariage sur trois jours préparé pour un couple vivant à l’étranger. Ce retour ne signifie pas que ce format est compris dans toutes les offres.
 
 Si vous préparez votre mariage depuis une autre ville ou un autre pays, indiquez vos disponibilités et vos possibilités de déplacement. Demandez comment les visites, les rendez-vous et les validations seraient organisés.
 
@@ -148,7 +150,7 @@ Question à poser : « Quel suivi proposez-vous entre les rendez-vous, notamment
 
 ### 9. Mariage dans l’air : cadrer les recherches et le rétroplanning
 
-Mariage dans l’air annonce une activité depuis 2006 et près de trois cents mariages en France et à l’étranger dans sa présentation Mariages.net. Son site présente un accompagnement dans la préparation sur mesure et la gestion du rétroplanning. Ces chiffres restent des déclarations de l’agence.
+Mariage dans l’air annonce une activité depuis 2006 et près de trois cents mariages en France et à l’étranger dans sa présentation Mariages.net. Ces chiffres restent des déclarations de l’agence. Son site présente un accompagnement dans la préparation sur mesure et la gestion du rétroplanning. L’agence propose des prestations à la carte ou un mariage clés en main, décoration et fleurs comprises si vous le souhaitez. Sur l’annuaire, elle indique intervenir à Paris et dans les Pyrénées-Atlantiques.
 
 Pour votre réception, décrivez les recherches encore nécessaires. Le lieu est-il choisi ? Hésitez-vous entre Paris et une autre destination ? Le mariage doit-il se dérouler sur une journée ou plusieurs jours ?
 
@@ -158,13 +160,21 @@ Question à poser : « Quelles recherches et quelles étapes de préparation son
 
 ### 10. Mariage Parisien : définir les tâches à garder et à déléguer
 
-Mariage Parisien présente une équipe accompagnant les couples à différentes étapes de l’organisation. Un témoignage publié sur l’annuaire cite Florian et décrit un suivi depuis les premières idées jusqu’à la réception. Il s’agit d’une expérience individuelle.
+Mariage Parisien présente une équipe accompagnant les couples à différentes étapes de l’organisation : rétroplanning, rendez-vous réguliers avec compte rendu, sélection des lieux et des prestataires, coordination du jour J et compositions florales. Florian Perrault, son dirigeant, a auparavant organisé des événements au Ritz Paris. Un témoignage publié sur l’annuaire le cite et décrit un suivi depuis les premières idées jusqu’à la réception. Il s’agit d’une expérience individuelle.
 
 Pour préparer votre échange, faites deux listes : les tâches que vous souhaitez garder et celles que vous aimeriez confier. Vous pouvez apprécier les rencontres avec les prestataires tout en déléguant les prises de contact ou le suivi des devis.
 
 Demandez ensuite comment les rôles seraient répartis. Qui prépare les options ? Qui transmet les décisions ? Qui actualise le calendrier ? Précisez aussi la participation éventuelle de vos proches, avec leur accord.
 
 Question à poser : « Quelles tâches prenez-vous en charge directement, et quelles validations attendez-vous de nous à chaque étape ? »
+
+### Trois autres agences d’Île-de-France à comparer
+
+D’autres agences reviennent souvent dans les sélections de wedding planners parisiens. Je ne les ai pas ajoutées aux dix profils, mais leurs fiches Mariages.net, consultées le 4 décembre 2026, méritent un coup d’œil selon votre projet :
+
+- [Atout Cœur Wedding](https://www.atoutcoeurwedding.paris/) (5/5, 60 avis), basée à Paris, organise des mariages haut de gamme en France et à l’étranger. Son site, en anglais par défaut, s’adresse à une clientèle internationale.
+- [MC2 Mon Amour](https://www.mc2monamour.com/) (5/5, 19 avis), référencée à Pontault-Combault en Seine-et-Marne, propose l’organisation complète, la coordination du jour J, la conception du décor et une officiante pour la cérémonie, en France et à l’étranger.
+- [Ma Vie de Bohème](https://www.maviedeboheme.fr/) (5/5, 8 avis), basée dans les Yvelines, intervient surtout à Paris et en région parisienne pour l’organisation et la décoration. Deux témoignages viennent de couples étrangers, qui précisent que l’équipe parle anglais.
 
 ## Quel accompagnement choisir pour votre mariage à Paris ?
 
@@ -304,9 +314,9 @@ Ne comptez pas sur des remises hypothétiques pour financer des honoraires certa
 
 ## Notre méthode et les sources de cette sélection
 
-Cette sélection réunit dix professionnels présentant une activité d’organisation de mariage à Paris ou en région parisienne. Ceremonize apparaît en première position par choix éditorial ; les neuf autres profils suivent par ordre alphabétique. Cet ordre ne constitue pas un classement de satisfaction. Je suis moi-même wedding planner depuis 2015, avec des mariages à Paris parmi d’autres : je raconte [mon expérience du terrain](/a-propos/) sur la page À propos.
+Cette sélection réunit dix professionnels présentant une activité d’organisation de mariage à Paris ou en région parisienne. Ceremonize apparaît en première position par choix éditorial, puis les neuf autres profils suivent par ordre alphabétique. Cet ordre ne constitue pas un classement de satisfaction. Je suis moi-même wedding planner depuis 2015, avec des mariages à Paris parmi d’autres : je raconte [mon expérience du terrain](/a-propos/) sur la page À propos.
 
-Les présentations et les avis des neuf autres professionnels s’appuient principalement sur la rubrique [Wedding planners à Paris de Mariages.net](https://www.mariages.net/organisation-mariage/paris), consultée pour la préparation de cet article le 25 octobre 2026. Les notes sont celles de cet annuaire, pas celles de Google.
+Les présentations et les avis des neuf autres professionnels s’appuient principalement sur la rubrique [Wedding planners à Paris de Mariages.net](https://www.mariages.net/organisation-mariage/paris), consultée pour la préparation de cet article le 25 octobre 2026, puis à nouveau le 4 décembre 2026. Les notes sont celles de cet annuaire, pas celles de Google.
 
 Pour Ceremonize, les informations sur l’agence proviennent de sa présentation publique. Le rôle de Virginie Mention est documenté par l’[ASSOCEM, l’Association des consultants en mariage](https://assocem.org/media-presse/), qui la présente comme présidente et cofondatrice. Cette fonction ne constitue pas une garantie de prestation.
 
@@ -329,11 +339,11 @@ Retenez les professionnels dont les missions correspondent à votre programme, p
 
 ### Faut-il choisir une agence située dans Paris même ?
 
-Vérifiez sa zone d’intervention, les visites prévues et les frais liés à votre réception. L’adresse de l’agence est un point à examiner, mais elle ne décrit pas à elle seule son accompagnement.
+Pas forcément. Une agence installée ailleurs en Île-de-France peut couvrir Paris : Jour J Event, par exemple, est basée en Seine-et-Marne et intervient dans toute la région. Vérifiez surtout sa zone d’intervention, les visites prévues et les frais liés à votre réception.
 
 ### Peut-on réserver uniquement une coordination du jour J ?
 
-Des témoignages de l’annuaire mentionnent cette mission pour certains profils, notamment ADeux et Garance Prestige. Confirmez la formule disponible, son travail préparatoire et les horaires prévus.
+Oui, plusieurs profils de cette sélection l’annoncent, dont ADeux, Caroline Bonnave Agency, Garance Prestige, Hayden Events, Jennyfer et Jour J Event. Confirmez la formule disponible, son travail préparatoire et les horaires prévus.
 
 ### La décoration est-elle comprise dans l’organisation ?
 
@@ -341,7 +351,7 @@ Seulement si votre proposition la décrit. Faites distinguer conception, achats,
 
 ### Comment préparer son mariage à Paris depuis l’étranger ?
 
-Présentez vos disponibilités, vos possibilités de déplacement et les langues nécessaires. Demandez comment les visites, les propositions et les validations seraient organisées à distance.
+Présentez vos disponibilités, vos possibilités de déplacement et les langues nécessaires. Demandez comment les visites, les propositions et les validations seraient organisées à distance. Dans cette sélection, Jour J Event s’adresse aux couples internationaux. Hayden Events et Les Mariages de Sophie ont aussi reçu des témoignages de couples étrangers ou installés hors de France.
 
 ### Comment comparer les avis des wedding planners ?
 
