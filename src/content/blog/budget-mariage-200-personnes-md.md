@@ -61,7 +61,7 @@ Le **prix mariage 200 personnes** dépend alors moins du seul nombre d’assiett
 | Animation | DJ, groupe, matériel, durée, sonorisation de cérémonie |
 | Décoration et fleurs | Nombre de tables, installation, scénographie, saison |
 
-La taille du lieu mérite aussi son propre examen. [Analyser le prix d’une salle de mariage](/blog/prix-salle-mariage/) aide à repérer les horaires, les frais annexes et les contraintes parfois cachées derrière une capacité de 200 personnes.
+La taille du lieu mérite aussi son propre examen. [Analyser le prix d’une salle de mariage](/blog/lieux-mariage/) aide à repérer les horaires, les frais annexes et les contraintes parfois cachées derrière une capacité de 200 personnes.
 
 ## Une grande liste d’invités, des choix qui doivent se répondre
 
