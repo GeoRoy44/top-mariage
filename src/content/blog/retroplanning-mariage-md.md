@@ -132,7 +132,7 @@ Votre **rétroplanning mariage civil 12 mois** gagne à intégrer la mairie dès
 
 La date du mariage civil se fixe avec la mairie et les futurs époux, lorsque le dossier est complet et à jour. La publication des bans dure dix jours. Le mariage est célébré au plus tôt le dixième jour suivant cette publication, hors dérogation. [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
 
-Ce délai ne correspond pas au temps total de préparation du dossier. Une mairie peut demander des documents, proposer des rendez-vous ou organiser son propre calendrier. Notez donc la réponse obtenue, plutôt qu’une date supposée.
+Ce délai ne correspond pas au temps total de préparation du dossier. Une mairie peut demander des documents, proposer des rendez-vous ou organiser son propre calendrier. Notez donc la réponse obtenue, plutôt qu’une date supposée. Vous pouvez déjà réunir [les pièces du dossier de mariage civil](/blog/dossier-mariage-civil/), en gardant l’acte de naissance pour la fin : quand la mairie le demande, il doit dater de moins de trois mois au jour du dépôt.
 
 Ajoutez dans votre planning le nom de votre interlocuteur, les pièces à vérifier et la prochaine relance. Vous éviterez ainsi de chercher une information administrative entre deux demandes de devis…
 

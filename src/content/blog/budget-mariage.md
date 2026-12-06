@@ -178,7 +178,7 @@ La cérémonie, ce n’est pas la réception. Dit comme ça, c’est presque ét
 
 ### Le mariage civil et les démarches de mairie
 
-En France, le mariage civil suppose notamment de remplir les conditions requises, de choisir la mairie compétente et d’y déposer un dossier. Le détail dépend de votre situation et de la commune concernée. Vous pouvez consulter les [conditions et démarches du mariage civil sur Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
+En France, le mariage civil suppose notamment de remplir les conditions requises, de choisir la mairie compétente et d’y déposer un dossier. La liste des [pièces du dossier de mariage en mairie](/blog/dossier-mariage-civil/) dépend de votre situation et de la commune concernée. Vous pouvez consulter les [conditions et démarches du mariage civil sur Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
 
 Dans votre budget, séparez les formalités administratives de ce qui relève de la réception. Les dépenses peuvent ensuite venir de [la tenue choisie pour la mairie](/blog/tenue-mariage-civil/), des déplacements, d’un repas, de la musique ou de la décoration choisie autour de ce moment. Pour avancer sans tout mélanger, vous pourrez bientôt préparer les démarches du mariage civil en mairie.
 

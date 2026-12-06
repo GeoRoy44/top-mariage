@@ -104,14 +104,7 @@ Un témoin manque ? Contactez la mairie : la participation d’un agent comme t�
 
 Le mariage exige un lien avec la commune, notamment par le domicile ou la résidence des époux ou d’un parent, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). La mairie la plus proche n’est donc pas forcément compétente, selon [ces règles](https://www.service-public.fr/particuliers/vosdroits/F930).
 
-Demandez au **service état civil** la liste adaptée à votre situation. Préparez notamment ces familles de documents :
-
-- Identité et justificatifs de domicile ou de résidence, selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
-- Informations et pièces concernant les témoins, selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
-
-L’acte de naissance n’est pas toujours à fournir : cela dépend notamment de l’accès municipal aux données d’état civil, explique [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Vérifiez ce point avant de multiplier les demandes.
-
-Lors du rendez-vous, indiquez toute situation nécessitant des justificatifs supplémentaires. Demandez comment transmettre les pièces manquantes et vérifier leur bonne réception.
+Demandez au service état civil la liste des pièces adaptée à votre situation. Pour un passage simple à la mairie, vous déposez le même dossier que pour un grand mariage, avec [les mêmes pièces à fournir et les mêmes délais](/blog/dossier-mariage-civil/).
 
 ### Attendre les confirmations avant de fixer votre programme
 
