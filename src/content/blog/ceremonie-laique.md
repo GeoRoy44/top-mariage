@@ -2,7 +2,7 @@
 title: "Cérémonie laïque : déroulement, officiant et idées pour votre mariage"
 description: "Une cérémonie laïque dure 20 à 45 minutes et n’a pas de valeur légale. Déroulé type, choix de l’officiant (500 à 1 500 €), rituels, vœux et calendrier."
 pubDate: 2026-11-18
-updatedDate: 2026-11-27
+updatedDate: 2026-12-06
 category: "organisation-mariage"
 tags:
   - cérémonie laïque
@@ -150,6 +150,8 @@ Un rituel donne un geste à ce que vous venez de dire. Il reste facultatif. Si v
 | Pierres | Chaque invité tient une pierre en formulant un vœu, puis la dépose dans un panier | Prévoyez le temps de collecter les pierres |
 
 Vous pouvez aussi associer les familles : deux parents qui versent chacun un sable, ou des grands-parents qui nouent le ruban. Ceux qui ne prennent pas la parole trouvent ainsi leur place dans la cérémonie.
+
+Pour une cérémonie plus ludique, j’aime l’idée d’un jeu inspiré de « Qui est-ce ? ». Chacun de vous doit reconnaître des invités de l’autre à partir d’une anecdote ou d’un détail : la personne qui a fait une grosse soirée avec votre moitié en 2013, ou sa tante passionnée de voile. Chaque anecdote est écrite sur une carte que vous trouvez au fil d’un parcours en labyrinthe. Le maître de cérémonie la lit à voix haute et termine par « Qui est-ce ? ». Quand vous désignez la bonne personne, vous dévoilez en même temps sa place à table, si bien qu’à la fin du jeu, tous vos invités savent où s’asseoir. Vos invités se sentent inclus et en apprennent davantage sur votre vie. De votre côté, vous testez ce que vous savez l’un de l’autre. Vous pouvez aussi ramasser des objets pendant le parcours, puis construire avec eux l’arche sous laquelle vous vous direz oui.
 
 <a id="logistique"></a>
 
