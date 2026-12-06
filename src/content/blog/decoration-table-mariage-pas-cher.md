@@ -1,10 +1,11 @@
 ---
 title: "Décoration de table de mariage pas chère : 20 idées élégantes"
-description: "20 idées de décoration de table de mariage pas chère : centres de table DIY, budgets pour 6 à 10 invités et sélection de boutiques et accessoires."
+description: "Je partage 20 idées de décoration de table de mariage pas chère, des centres de table DIY, des budgets pour 6 à 10 invités et une sélection de boutiques."
 pubDate: 2026-10-16
-updatedDate: 2026-10-16
+updatedDate: 2026-12-06
 category: "organisation-mariage"
 tags:
+  - décoration table mariage
   - décoration table mariage pas cher
   - centre de table mariage pas cher
   - déco mariage petit budget
@@ -13,12 +14,19 @@ tags:
 draft: false
 ---
 
-Pour une décoration de table de mariage pas chère, partez de ce que la salle et le traiteur fournissent déjà. Ajoutez ensuite un centre de table bas, une couleur dominante et quelques éléments utiles, comme un numéro de table ou un menu partagé. Une table élégante n’a pas besoin d’un accessoire devant chaque invité.
+Sur une table de mariage, on pose d’abord le couvert du repas (nappe, assiettes, couverts, verres et serviettes), puis un centre de table bas, un numéro ou un nom de table et des marque-places. Le menu, le chemin de table, les bougies et le cadeau invité sont des options. Pour une décoration de table de mariage pas chère, partez de ce que la salle et le traiteur fournissent déjà : la décoration seule d’une table de 8 personnes revient alors à 12 ou 35 € dans les deux simulations de cet article.
 
-Vous trouverez ici 20 idées, deux tutoriels DIY et des budgets illustratifs pour une table de 6 à 10 personnes. Une sélection de boutiques et de produits vous aide aussi à comparer vos achats, sans confondre petit prix affiché et coût réel livré.
+Vous trouverez ici la liste des éléments d’une table de mariage, 20 idées, deux tutoriels DIY et des budgets illustratifs pour une table de 6 à 10 personnes. Une sélection de boutiques et de produits vous aide aussi à comparer vos achats, sans confondre petit prix affiché et coût réel livré.
+
+> **En bref**
+> - Une table de mariage réunit le couvert du repas, un centre de table et un repère de placement (numéro ou nom de table, marque-places). Le menu, le chemin de table, les bougies et le cadeau invité s’ajoutent selon vos envies.
+> - Le traiteur, le lieu ou un loueur fournit souvent la nappe, la vaisselle et les serviettes : demandez la liste avant d’acheter.
+> - Quand le couvert est déjà fourni, comptez de 12 à 35 € de décoration pour une table de 8 personnes, soit de 1,50 € à 4,40 € environ par invité.
+> - Un centre de table bas laisse les invités se voir et se parler.
 
 ## Sommaire
 
+- [Que mettre sur une table de mariage ?](#elements)
 - [Préparer une table sans se ruiner](#preparer)
 - [Quel budget par table ?](#budget-table)
 - [10 centres de table faits maison](#centres)
@@ -29,29 +37,50 @@ Vous trouverez ici 20 idées, deux tutoriels DIY et des budgets illustratifs pou
 - [Calculer les quantités et préparer l’installation](#quantites)
 - [Questions fréquentes](#faq)
 
+<a id="elements"></a>
+
+## Que mettre sur une table de mariage ?
+
+Une table de mariage réunit le couvert du repas et une décoration que vous choisissez. Pour une table de 8 personnes, j’ai listé chaque élément, qui le fournit en général et ce qu’il coûte dans les deux simulations de budget de l’article.
+
+| Élément | À quoi il sert | Fourni en général par | Coût indicatif pour une table de 8 |
+| --- | --- | --- | --- |
+| Nappe | Protéger la table et donner la couleur de fond | Le lieu, le traiteur ou un loueur | Supposé fourni |
+| Assiettes, couverts et verres | Servir le repas | Le traiteur ou un loueur | Supposé fourni |
+| Serviettes | Compléter chaque couvert | Le traiteur ou un loueur | Supposé fourni |
+| Centre de table (contenant et fleurs ou plantes) | Décorer le milieu de la table | Vous ou votre fleuriste | 6 à 20 € |
+| Bougies LED ou photophores | Éclairer la table le soir | Vous | 4 à 6 € |
+| Numéro ou nom de table et marque-places | Aider chacun à trouver sa place | Vous | 2 à 4 € |
+| Chemin de table | Ajouter une couleur sans changer de nappe | Vous | 0 à 5 € |
+| Menu | Annoncer le repas, un par table suffit | Vous ou le traiteur | Non chiffré ici |
+| Dragées ou cadeau invité | Laisser un souvenir, sans obligation | Vous | Hors budget déco |
+| Total de la décoration | | | 12 à 35 € |
+
+Sur une table ronde, une seule composition au centre suffit en général. Une longue table rectangulaire en demande plusieurs, réparties sur sa longueur. Le menu et le cadeau invité dépendent de votre budget. Un menu par table suffit à la place d’une carte par invité. La table reste soignée sans cadeau invité. Pour la plupart de ces éléments, vous trouverez une version à petit prix parmi les [20 idées de décoration de table](#centres).
+
 <a id="preparer"></a>
 
 ## Comment décorer une table de mariage sans se ruiner ?
 
-Commencez par demander la liste du matériel inclus : tables, nappes, serviettes, assiettes, couverts et verres. Une vaisselle déjà comprise ne doit pas être achetée une deuxième fois pour correspondre à une image d’inspiration.
+Commencez par demander la liste du matériel inclus : tables, nappes, serviettes, assiettes, couverts et verres. Si la vaisselle est déjà comprise, ne la rachetez pas pour coller à une image d’inspiration.
 
 ### Séparer décoration et matériel du repas
 
-La nappe, la vaisselle et les serviettes peuvent relever du traiteur, du lieu ou d’un loueur. Votre budget déco vient ensuite. Pour vérifier les inclusions, consultez notre guide du [tarif traiteur mariage pour 50 personnes](https://top-mariage.fr/blog/tarif-traiteur-mariage-50-personnes/), puis notez les dépenses dans votre [budget mariage](https://top-mariage.fr/blog/budget-mariage/).
+La nappe, la vaisselle et les serviettes peuvent relever du traiteur, du lieu ou d’un loueur. Calculez votre budget déco une fois ces postes réglés. Regardez ce que comprend un [tarif de traiteur pour 50 personnes](https://top-mariage.fr/blog/tarif-traiteur-mariage-50-personnes/), puis notez les dépenses dans votre [budget mariage](https://top-mariage.fr/blog/budget-mariage/).
 
 Avant de choisir un chemin de table, mesurez le mobilier. Une table ronde et une longue table rectangulaire ne demandent pas les mêmes longueurs de tissu ni le même nombre de compositions. Vérifiez aussi l’espace pour les plats partagés, les bouteilles et le service.
 
-### Acheter après un essai, pas avant
+### Faire un essai avant d’acheter
 
 Dressez une table test avec les éléments disponibles. Asseyez-vous pour vérifier la vue et les mouvements : le centre de table doit laisser les convives se parler, poser leurs verres et manger confortablement. Photographiez l’ensemble pour repérer les ajouts inutiles.
 
-Ne transformez pas chaque envie en achat obligatoire. Les confettis, dragées, cadeaux invités, rubans et ronds de serviette sont facultatifs. Gardez ce qui améliore réellement l’accueil ou porte votre thème.
+Ne transformez pas chaque envie en achat obligatoire. Les confettis, dragées, cadeaux invités, rubans et ronds de serviette sont facultatifs. Gardez ce qui améliore réellement l’accueil ou rappelle votre thème.
 
 <a id="budget-table"></a>
 
 ## Quel budget prévoir pour une table de 6 à 10 invités ?
 
-Les montants suivants sont des simulations éditoriales, pas des prix moyens ni des paniers marchands vérifiés. Ils supposent que table, nappe, vaisselle, couverts, verres et serviettes sont déjà fournis. Ils excluent livraison, matériel de bricolage à acheter et éventuels frais de location ou de nettoyage.
+Les montants suivants sont des simulations faites pour l’exemple, à partir d’hypothèses plutôt que de prix moyens ou de paniers vérifiés en magasin. Ils supposent que table, nappe, vaisselle, couverts, verres et serviettes sont déjà fournis. Ils excluent livraison, matériel de bricolage à acheter et éventuels frais de location ou de nettoyage.
 
 | Composition pour une table de 8 personnes | Récupération simple | Petit achat coordonné |
 | --- | --- | --- |
@@ -63,13 +92,13 @@ Les montants suivants sont des simulations éditoriales, pas des prix moyens ni 
 | Total hypothétique par table | 12 € | 35 € |
 | Coût décoratif par convive à 8 | 1,50 € | Environ 4,38 € |
 
-Ces enveloppes montrent deux niveaux de décoration possibles, pas une promesse de résultat à ces prix. La solution à 12 € suppose notamment des contenants et des outils déjà disponibles.
+Ces enveloppes montrent deux niveaux de décoration possibles. Vos propres achats peuvent coûter davantage. La solution à 12 € suppose notamment des contenants et des outils déjà disponibles.
 
 ### Comment adapter le calcul à 6 ou 10 personnes ?
 
-Une composition centrale coûte le même montant tant que vous ne la multipliez pas. Les marque-places et certains accessoires, eux, augmentent avec chaque convive. Avec une enveloppe centrale fixe de 10 € et 0,25 € de papeterie par personne, la simulation donne 11,50 € pour 6 personnes, 12 € pour 8 et 12,50 € pour 10.
+Une composition centrale coûte le même montant tant que vous ne la multipliez pas. Les marque-places et certains accessoires, eux, se comptent par convive. Avec une enveloppe centrale fixe de 10 € et 0,25 € de papeterie par personne, la simulation donne 11,50 € pour 6 personnes, 12 € pour 8 et 12,50 € pour 10.
 
-Pour une grande table, la longueur peut imposer plusieurs groupes décoratifs : le nombre de places ne suffit donc pas à déterminer le coût. Préparez le plan de salle et les dimensions avant de commander.
+Une grande table peut demander plusieurs compositions sur sa longueur. Le nombre de places ne suffit donc pas à calculer le coût. Préparez le plan de salle et les dimensions avant de commander.
 
 <a id="centres"></a>
 
@@ -77,7 +106,7 @@ Pour une grande table, la longueur peut imposer plusieurs groupes décoratifs : 
 
 ### 1. Trois bocaux transparents et quelques tiges
 
-Récupérez des contenants propres et stables, retirez les étiquettes et composez un petit groupe bas. Ajoutez quelques fleurs choisies avec le fleuriste selon l’enveloppe disponible. Vérifiez l’absence d’éclats sur le verre.
+Récupérez des contenants propres et stables, retirez les étiquettes et composez un petit groupe bas. Ajoutez quelques fleurs choisies avec le fleuriste selon l’enveloppe disponible. Vérifiez que le verre n’a pas d’éclats.
 
 ### 2. Une bouteille en soliflore
 
@@ -89,7 +118,7 @@ Placez quelques LED dans des supports adaptés. Vérifiez la lumière dans la sa
 
 ### 4. Une plante en pot
 
-Utilisez un petit pot déjà présent à la maison ou emprunté. Ajoutez une soucoupe étanche pour protéger la nappe. Plusieurs plantes peuvent ensuite être réutilisées plutôt que remplacées par des objets à usage unique.
+Utilisez un petit pot déjà présent à la maison ou emprunté. Ajoutez une soucoupe étanche pour protéger la nappe. Vous pourrez ensuite réutiliser les plantes, contrairement aux objets à usage unique.
 
 ### 5. Des fleurs séchées dans un contenant emprunté
 
@@ -129,7 +158,7 @@ La gaze de coton, la toile de jute et l’organza ne donnent pas le même effet.
 
 ### 13. Des serviettes pliées simplement
 
-Un pli net peut suffire sans ruban ni rond de serviette. Comparez le coût complet du tissu loué avec une autre solution adaptée au repas, nettoyage inclus.
+Un pli net peut suffire sans ruban ni rond de serviette. Comparez le coût complet du tissu loué, nettoyage inclus, avec celui de serviettes achetées ou en papier épais.
 
 ### 14. Un seul menu partagé
 
@@ -145,7 +174,7 @@ Pliez un carton rigide en chevalet pour le faire tenir seul. Vérifiez qu’il r
 
 ### 17. Une seule touche dorée
 
-Pour un effet gold, choisissez le lettrage ou un petit support plutôt que toute une gamme d’accessoires. Cette répétition limitée peut donner une cohérence sans multiplier les achats.
+Pour un effet doré, choisissez le lettrage ou un petit support plutôt que toute une gamme d’accessoires. Ce doré repris sur chaque table donne une cohérence sans multiplier les achats.
 
 ### 18. Des contenants à dragées facultatifs
 
@@ -171,32 +200,32 @@ Réutilisez certaines compositions après la cérémonie si les horaires et le d
 | Rose romantique | Un ton rose et du verre | Petite composition florale | Pétales dispersés et parfums envahissants |
 | Simple et chic | Deux couleurs et lignes sobres | Numéro de table soigné | Assiettes décoratives achetées sans utilité |
 
-Les idées de [tables monochromes de Søstrene Grene](https://sostrenegrene.com/fr/inspiration/table-de-mariage-avec-une-elegance-monochrome-m-5179) peuvent servir de point de départ visuel, sans devoir acheter tous les objets présentés. Pour personnaliser aussi la réception, consultez nos idées de [mariage atypique pas cher](https://top-mariage.fr/blog/mariage-atypique-pas-cher/).
+Les [tables monochromes de Søstrene Grene](https://sostrenegrene.com/fr/inspiration/table-de-mariage-avec-une-elegance-monochrome-m-5179) donnent des idées de départ, sans devoir acheter tous les objets présentés. Pour personnaliser aussi la réception, consultez mes idées de [mariage atypique pas cher](https://top-mariage.fr/blog/mariage-atypique-pas-cher/).
 
-Adaptez les couleurs à la salle plutôt que de lutter contre son décor. Le mobilier, la lumière et les contraintes du lieu sont à vérifier avant les achats ; notre guide des [lieux de mariage](https://top-mariage.fr/blog/lieux-mariage/) aide à replacer ces choix dans l’organisation de la réception.
+Choisissez des couleurs qui vont avec la salle et son décor. Vérifiez le mobilier, la lumière et les contraintes du lieu avant les achats. Ces points font partie des questions à poser en [choisissant le lieu de votre mariage](https://top-mariage.fr/blog/lieux-mariage/).
 
 <a id="boutiques"></a>
 
 ## Où acheter des décorations de table de mariage pas chères ?
 
-Aucune enseigne ne peut être désignée ici comme la moins chère pour tous les paniers. Comparez le prix à l’unité, le conditionnement, les dimensions, les frais de livraison et la quantité réellement disponible. Les liens ci-dessous mènent vers des fiches ou rayons marchands ; ce guide ne permet pas d’acheter directement sur Top Mariage.
+Je ne peux pas désigner une enseigne moins chère que les autres pour tous les paniers. Comparez le prix à l’unité, le conditionnement, les dimensions, les frais de livraison et la quantité réellement disponible. Les liens vers les enseignes mènent à des fiches produits ou à des rayons. Vous ne pouvez pas acheter directement sur Top Mariage.
 
 ### Une petite sélection de produits avec prix relevés
 
-Prix affichés lors de la consultation du 16 octobre 2026, hors livraison. Ils peuvent évoluer ; le stock pour votre magasin ou votre adresse n’est pas confirmé.
+Ces prix étaient affichés le 16 octobre 2026, hors livraison. Ils peuvent avoir changé depuis. Le stock dans votre magasin ou pour votre adresse reste à vérifier.
 
 | Article repéré | Prix affiché | Utilisation et point à vérifier |
 | --- | --- | --- |
-| [IKEA POMP, vase/lanterne transparent de 18 cm](https://www.ikea.com/fr/fr/p/pomp-vase-lanterne-verre-transparent-80326537/) | 3,99 € l’unité | Vase central ou support adapté ; vérifier l’encombrement sur la table |
+| [IKEA POMP, vase/lanterne transparent de 18 cm](https://www.ikea.com/fr/fr/p/pomp-vase-lanterne-verre-transparent-80326537/) | 3,99 € l’unité | Vase central ou lanterne, vérifier l’encombrement sur la table |
 | [GiFi, chemin de table organza et polyester blanc et doré, 300 × 28 cm](https://www.gifi.fr/meuble-et-deco/linge-de-maison/linge-de-table-et-de-cuisine/chemin-de-table/) | 1,99 € l’unité dans le rayon consulté | Vérifier la variante, la longueur nécessaire et le tarif au panier |
 
-Le POMP mesure 18 cm de haut et 14 cm de diamètre selon IKEA. Si vous l’utilisez avec une bougie à flamme, le fabricant indique une seule bougie maximum, de diamètre maximal 7 cm et de hauteur maximale 14 cm. Les règles du lieu restent à respecter ; une LED peut être préférable pour votre installation.
+Le POMP mesure 18 cm de haut et 14 cm de diamètre selon IKEA. Si vous l’utilisez avec une bougie à flamme, le fabricant indique une seule bougie maximum, de diamètre maximal 7 cm et de hauteur maximale 14 cm. Respectez aussi les règles du lieu. Une LED peut être un meilleur choix pour votre installation.
 
-Ces deux articles ne constituent pas un kit complet : fleurs, lumière, nappe et papeterie ne sont pas inclus. Achetez d’abord un exemplaire pour tester la taille et le rendu.
+Ces deux articles ne forment pas un kit complet : il manque les fleurs, la lumière, la nappe et la papeterie. Achetez d’abord un exemplaire pour tester la taille et le rendu.
 
 ### Les rayons à comparer selon votre besoin
 
-| Boutique | Lien utile | Ce qu’il faut contrôler |
+| Boutique | Lien utile | Points à contrôler |
 | --- | --- | --- |
 | Action | [Pots et vases](https://www.action.com/fr-fr/c/habitat/pots-et-vases/) et [bougies, dont LED](https://www.action.com/fr-fr/c/habitat/bougies/) | Assortiment local, dimensions, piles et quantité disponible |
 | GiFi | [Décoration de table](https://www.gifi.fr/fete-et-cadeaux/fete/table-de-fete/decoration-de-table/) | Prix du lot, nombre de pièces et variante choisie |
@@ -204,7 +233,7 @@ Ces deux articles ne constituent pas un kit complet : fleurs, lumière, nappe et
 | Søstrene Grene | [Inspirations et projets de mariage](https://sostrenegrene.com/fr/inspiration/mariage-t-4597) | Matériel requis et références disponibles pour réaliser le projet |
 | Etsy | [Marque-places de mariage](https://www.etsy.com/fr/market/marque_place_mariage) | Objet physique ou fichier numérique, personnalisation, quantité et expédition |
 
-Sur Etsy, un prix d’appel peut concerner une variante ou un fichier à imprimer : lisez la description avant de le multiplier par le nombre d’invités. Pour un lot discount, calculez également les pièces inutilisées. Un lot plus grand n’est économique que si son coût total correspond à vos besoins.
+Sur Etsy, un prix d’appel peut concerner une variante ou un fichier à imprimer : lisez la description avant de le multiplier par le nombre d’invités. Pour un lot discount, comptez aussi les pièces inutilisées : un lot plus grand n’est économique que si vous en utilisez l’essentiel.
 
 <a id="tutoriels"></a>
 
@@ -220,7 +249,7 @@ Matériel : carton suffisamment rigide, règle, crayon, ciseaux adaptés, stylo 
 4. Posez-le devant une assiette pour vérifier sa stabilité et sa taille.
 5. Ajustez le prototype, puis réalisez la quantité nécessaire.
 
-Si vous imprimez les noms, vérifiez le format accepté par l’imprimante. Calculez les feuilles, l’encre et les ratés ; le coût dépend de votre matériel et n’est pas présenté ici comme un tarif garanti.
+Si vous imprimez les noms, vérifiez le format accepté par l’imprimante. Calculez les feuilles, l’encre et les ratés. Le coût dépend de votre matériel, donc je n’avance pas de tarif ici.
 
 ### Tutoriel : un numéro de table sans support acheté
 
@@ -238,19 +267,19 @@ Un nom de table peut remplacer le numéro, à condition de rester facile à retr
 
 ## Comment calculer les quantités sans acheter trop ?
 
-Partez du plan de table réel. Pour 50 personnes réparties sur 7 tables, prévoir un vase par table signifie 7 vases, pas 50. Pensez séparément à la table du couple, au buffet et à tout autre espace effectivement décoré, sans les compter deux fois.
+Partez du plan de table réel. Pour 50 personnes réparties sur 7 tables, un vase par table, cela fait 7 vases. Pensez séparément à la table du couple, au buffet et à tout autre espace effectivement décoré, sans les compter deux fois.
 
-Avec 7 vases POMP à 3,99 €, le coût des contenants seuls est de 27,93 €, hors livraison et accessoires. Ce calcul ne valide ni le stock ni la décoration complète. Pour les chemins de table, mesurez chaque longueur : les chutes d’un rouleau ne permettent pas toujours de couvrir une autre table.
+Avec 7 vases POMP à 3,99 €, le coût des contenants seuls est de 27,93 €, hors livraison et accessoires. Le stock reste à vérifier. Pour les chemins de table, mesurez chaque longueur : les chutes d’un rouleau ne suffisent pas toujours pour une autre table.
 
 ### Checklist avant de commander
 
-- Le matériel déjà inclus est confirmé avec le lieu ou le traiteur.
-- Les dimensions des tables et le nombre de compositions sont connus.
-- Un prototype a été testé avec le couvert complet.
-- Les prix unitaires, lots et frais de livraison sont comparés.
-- Les piles, outils, impressions et transports sont intégrés au budget.
-- Les conditions de retour et les délais sont vérifiés avant les personnalisations.
-- Une personne volontaire connaît le plan d’installation et la restitution des prêts.
+- Confirmez avec le lieu ou le traiteur le matériel déjà inclus.
+- Notez les dimensions des tables et le nombre de compositions.
+- Testez un prototype avec le couvert complet.
+- Comparez les prix unitaires, les lots et les frais de livraison.
+- Intégrez au budget les piles, les outils, les impressions et les transports.
+- Vérifiez les conditions de retour et les délais avant de faire personnaliser quoi que ce soit.
+- Expliquez à une personne volontaire le plan d’installation et la restitution des prêts.
 
 ### Les erreurs à éviter le jour de la réception
 
@@ -264,19 +293,19 @@ Réservez des contenants alimentaires aux aliments et séparez les objets peints
 
 ### Quels accessoires sont vraiment indispensables ?
 
-Le nécessaire du repas dépend de votre formule : table, assises, vaisselle adaptée et serviettes. La décoration reste un choix. Un petit centre de table et un repère de placement peuvent suffire ; vous pouvez renoncer aux confettis, cadeaux et superpositions de textiles.
+Le nécessaire du repas dépend de votre formule : table, assises, vaisselle adaptée et serviettes. La décoration reste un choix. Un petit centre de table et un repère de placement peuvent suffire. Vous pouvez renoncer aux confettis, aux cadeaux et aux superpositions de textiles.
 
 ### Comment faire un centre de table presque sans achat ?
 
-Réutilisez des contenants propres, empruntez un support et limitez la composition. Vérifiez ce que vous possédez avant d’acheter des outils ou des consommables : une idée récup n’est pas gratuite si elle exige ensuite une longue liste d’accessoires.
+Réutilisez des contenants propres, empruntez un support et limitez la composition. Vérifiez ce que vous possédez avant d’acheter des outils ou des consommables : une idée récup coûte de l’argent si vous devez ensuite acheter une longue liste d’accessoires.
 
 ### Quel budget prévoir pour une table de 8 invités ?
 
-Les simulations du guide proposent 12 € et 35 € de décoration seule pour une table de 8 personnes, avec des niveaux d’achat différents. Ce ne sont pas des moyennes de marché. Nappe, vaisselle et serviettes sont supposées déjà fournies ; ajoutez-les si ce n’est pas votre cas.
+Mes deux simulations donnent 12 € et 35 € de décoration seule pour une table de 8 personnes, avec des niveaux d’achat différents. Ce sont des exemples de calcul faits à partir d’hypothèses. Je pars du principe que la nappe, la vaisselle et les serviettes sont déjà fournies. Ajoutez-les si ce n’est pas votre cas.
 
 ### Où trouver les meilleurs prix ?
 
-Comparez le même panier chez plusieurs boutiques, en tenant compte des dimensions et de la livraison. Les prix relevés chez IKEA et GiFi donnent des repères précis, pas un classement général. L’emprunt ou l’occasion peuvent aussi convenir selon les quantités et le transport.
+Comparez le même panier chez plusieurs boutiques, en tenant compte des dimensions et de la livraison. Les prix relevés chez IKEA et GiFi donnent des repères précis sur deux articles, sans classer les enseignes entre elles. L’emprunt ou l’occasion peuvent aussi convenir selon les quantités et le transport.
 
 ### Le jetable est-il toujours plus économique ?
 
@@ -284,7 +313,7 @@ Non. Additionnez assiettes, couverts, verres, serviettes et déchets, puis compa
 
 ### Comment garder une déco chic avec peu d’objets ?
 
-Répétez deux couleurs, un même type de contenant et une papeterie lisible. Privilégiez l’espace, la cohérence et la qualité de l’installation plutôt qu’une accumulation d’accessoires. La table doit rester accueillante du début à la fin du repas.
+Répétez deux couleurs, un même type de contenant et une papeterie lisible. Laissez de l’espace entre les objets et soignez l’installation plutôt que d’ajouter des accessoires.
 
 ## Votre première étape : dresser une table test
 
