@@ -2,7 +2,7 @@
 title: "Texte faire-part mariage : modèles et formules utiles"
 description: "Texte faire-part mariage : modèles pour une cérémonie civile, laïque, un petit comité ou une réception sans enfants, avec RSVP et dress code."
 pubDate: 2026-10-03
-updatedDate: 2026-10-03
+updatedDate: 2026-12-07
 category: "organisation-mariage"
 tags:
   - texte faire part mariage
@@ -15,7 +15,7 @@ draft: false
 ---
 
 > **En bref**  
-> Un texte faire-part mariage n’a pas besoin d’être solennel pour compter. Il doit surtout annoncer votre journée avec justesse : qui vous êtes, où vous vous retrouvez, ce que vous souhaitez partager et comment vos proches peuvent vous répondre.
+> Le texte d’un faire-part de mariage annonce qui se marie, la date, l’heure et le lieu de chaque moment de la journée, puis comment vous répondre et avant quelle date. Le ton, lui, vous appartient : classique avec la formule des parents, drôle, poétique ou très court. Vous trouverez ici des modèles à copier pour chaque ton et chaque format, et les mots pour répondre quand c’est vous qui recevez l’invitation.
 
 Le faire-part est posé sur la table. Vous avez peut-être déjà choisi le papier, une couleur, un dessin ou simplement vos prénoms. Puis les questions arrivent : faut-il annoncer la mairie, le dîner, le dress code et la réponse attendue sur le même carton ? Et comment écrire tout cela sans que votre invitation ressemble à une liste de consignes ?
 
@@ -25,13 +25,13 @@ D’ailleurs, votre invitation fait plus qu’annoncer un mariage. Elle aide vos
 
 Une cérémonie civile se déroule à la mairie, dans une salle ouverte au public. Si vous prévoyez ensuite un cocktail, un repas ou une cérémonie laïque, votre faire-part peut distinguer clairement chaque rendez-vous. [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930)
 
-Dans ce guide, je vous propose des modèles adaptables pour une mairie, une cérémonie laïque, un petit comité ou une réception entre adultes. Vous trouverez aussi les formulations utiles pour le RSVP, le dress code et les informations pratiques… Bref, de quoi écrire une invitation qui parle de vous, puis la relire avec des yeux d’invité !
+Dans ce guide, je vous propose des modèles adaptables pour une mairie, une cérémonie laïque, un petit comité, un mariage civil sans fête ou une réception entre adultes, et des textes classés par ton : drôle, poétique, chronologique ou très court. Vous trouverez aussi les formulations utiles pour le RSVP, le dress code et les informations pratiques, et les mots pour répondre à un faire-part que vous recevez… Bref, de quoi écrire une invitation qui parle de vous, puis la relire avec des yeux d’invité !
 
 ## Avant d’écrire : rassemblez les informations qui doivent apparaître
 
 Vous avez choisi une formule, peut-être même un papier ou une maquette. Très bien. Avant de chercher la phrase qui fera sourire vos proches, prenez quelques minutes pour réunir les informations qui donneront un cadre à votre invitation.
 
-Un faire-part peut être doux, drôle, très sobre ou plus solennel. Il doit aussi répondre aux questions les plus simples : qui se marie, quand, où, et à quel moment les invités vous retrouvent. Précisons-le : une jolie invitation qui laisse planer le doute sur l’heure du dîner peut compliquer bien des échanges ensuite…
+Un faire-part peut être doux, drôle, très sobre ou plus solennel. Il doit aussi répondre aux questions les plus simples : qui se marie, quand, où, et à quel moment les invités vous retrouvent. Une jolie invitation qui laisse planer le doute sur l’heure du dîner peut compliquer bien des échanges ensuite…
 
 ### Les éléments que chaque invité doit comprendre
 
@@ -66,11 +66,43 @@ Le RSVP mérite une attention particulière. Indiquez une date de réponse et un
 
 Avant de passer aux modèles, posez tous ces éléments sur une même page. Vous pourrez ensuite choisir le ton de votre invitation, tout en gardant les repères dont vos proches ont besoin.
 
+## Quel est le format classique d’un faire-part de mariage ?
+
+Le faire-part classique suit un ordre fixe : les personnes qui invitent, l’annonce du mariage, les prénoms des mariés, la date, l’heure et le lieu de chaque cérémonie, la réception, puis la demande de réponse. Le carton porte aussi les coordonnées des mariés ou des parents qui organisent, et un plan d’accès. [Mariages.net](https://www.mariages.net/articles/textes-de-faire-part--c1536)
+
+### L’ordre des mentions sur le carton
+
+1. Les noms des parents, ou ceux des mariés s’ils invitent eux-mêmes
+2. La formule d’annonce
+3. Les prénoms des mariés
+4. La date, l’heure et le lieu de la cérémonie civile
+5. L’heure et le lieu de la cérémonie religieuse ou laïque, s’il y en a une
+6. Le vin d’honneur, le dîner ou la soirée, souvent sur un carton glissé dans l’enveloppe des invités concernés
+7. La date limite de réponse et le contact
+
+### La formule des parents
+
+Dans la tradition française, les parents invitent pour leurs enfants. Le texte est donc écrit en leur nom. [Mariages.net](https://www.mariages.net/articles/textes-de-faire-part--c1536) Sur les faire-part les plus classiques, les noms des parents de la mariée figurent en haut à gauche, ceux des parents du marié à droite, et les prénoms des mariés viennent dessous. [French Wedding Style](https://frenchweddingstyle.com/planning-a-destination-wedding-in-france/invitation-wording/) Beaucoup de couples gardent simplement une famille de chaque côté, dans l’ordre qui leur convient. Quand des parents ne portent pas le même nom, écrivez le prénom et le nom de chacun.
+
+> **Modèle classique avec les parents**  
+> [Prénom et nom des parents]  
+> [Prénom et nom des parents]  
+>  
+> ont la joie de vous faire part du mariage de leurs enfants  
+>  
+> [Prénom] et [Prénom]  
+>  
+> et vous prient d’assister à la cérémonie civile qui sera célébrée le [jour] [date], à [heure], à la mairie de [ville].  
+>  
+> Réponse souhaitée avant le [date], auprès de [contact].
+
+Cette formule convient bien quand les parents participent à l’organisation, ou quand vous réunissez plusieurs générations. Si vous invitez vous-mêmes, gardez le même ordre : vos prénoms viennent en tête du carton, suivis de « ont la joie de vous faire part de leur mariage ».
+
 ## Quel ton choisir pour votre texte faire-part mariage ?
 
 Vous avez réuni les horaires, les lieux et le moyen de réponse. Il reste maintenant ce petit moment un peu délicat : trouver les mots. Certains couples écrivent leur texte en dix minutes. D’autres passent une soirée entière sur une première phrase. Les deux situations sont parfaitement normales.
 
-Un **texte faire-part mariage** peut être très classique, chaleureux, poétique, drôle ou simplement direct. Il n’a pas besoin d’impressionner vos invités. Il a surtout besoin de leur donner envie de vous rejoindre, tout en leur indiquant clairement comment se déroulera la journée.
+Un **texte de faire-part de mariage** peut être très classique, chaleureux, poétique, drôle ou simplement direct. Il n’a pas besoin d’impressionner vos invités. Il a surtout besoin de leur donner envie de vous rejoindre, tout en leur indiquant clairement comment se déroulera la journée.
 
 Les modèles publiés par les créateurs de faire-part proposent souvent plusieurs registres : traditionnel, civil, original ou plus personnel. Ils conservent pourtant les mêmes repères utiles, comme les prénoms, la date, les horaires et les lieux. [Pretty Orange](https://www.prettyorange.fr/blog/texte-faire-part-mariage) [Popcarte](https://www.popcarte.com/modeles-de-lettres/texte-faire-part-mariage)
 
@@ -88,9 +120,9 @@ Vous pouvez partir de ces débuts de phrase :
 - « [Prénom] et [Prénom] vous donnent rendez-vous le [date] pour partager une journée qui compte beaucoup pour eux. »
 - « Nous avons choisi de nous dire oui, et nous espérons vous avoir près de nous pour ce moment. »
 
-Lisez ensuite la phrase à voix haute. Si elle vous paraît trop solennelle, trop distante ou simplement étrangère à votre manière de parler, ajustez-la. Le bon texte ne cherche pas à devenir une citation gravée dans le marbre. Il ouvre votre journée à ceux que vous aimez…
+Lisez ensuite la phrase à voix haute. Si elle vous paraît trop solennelle, trop distante ou simplement étrangère à votre manière de parler, ajustez-la. Le bon texte invite simplement ceux que vous aimez à partager votre journée…
 
-> **Le regard de Coralie :** à vrai dire, je commence souvent par demander aux couples comment ils parleraient de cette journée à leurs proches. La phrase qui vient naturellement donne souvent le bon ton.
+> **Le regard de Coralie :** à vrai dire, je commence souvent par demander aux couples comment ils parleraient de cette journée à leurs proches. La phrase qui vient naturellement donne en général le bon ton.
 
 ### Évitez les modèles qui racontent une journée qui n’est pas la vôtre
 
@@ -156,7 +188,7 @@ D’ailleurs, vous n’avez pas besoin d’ajouter de grands mots pour donner de
 
 ### Texte pour un petit comité
 
-Un mariage en petit comité peut réunir moins de personnes, mais il ne contient pas moins de liens. Au contraire. Vous choisissez parfois de donner plus de temps à chacun, de partager un repas plus long ou de vivre une journée plus discrète, avec les personnes qui occupent déjà une place forte dans votre histoire.
+Un mariage en petit comité réunit moins de personnes, souvent les plus proches. Vous choisissez parfois de donner plus de temps à chacun, de partager un repas plus long ou de vivre une journée plus discrète, avec les personnes qui occupent déjà une place forte dans votre histoire.
 
 > **Modèle petit comité**  
 > Nous avons choisi de vivre cette journée entourés de nos proches les plus chers.  
@@ -178,13 +210,91 @@ Un mariage en petit comité peut réunir moins de personnes, mais il ne contient
 
 Le petit comité ne demande pas une formule plus courte par principe. Il vous permet surtout d’écrire avec davantage de simplicité. Quelques lignes peuvent suffire. Elles donnent déjà à vos proches la place que vous souhaitez leur offrir dans cette journée !
 
+## Modèles de texte originaux, classés par ton
+
+Un texte original garde les mêmes repères qu’un texte classique : vos prénoms, la date, les lieux, les horaires et la date de réponse. Seule la manière de les annoncer change. Choisissez le ton dans lequel vos proches vous reconnaîtront, puis remplacez chaque crochet par vos informations.
+
+### Texte de faire-part humoristique
+
+> **Modèle humour**  
+> Après [x] ans de réflexion, [nombre] déménagements et un débat jamais tranché sur [la place du canapé], [Prénom] et [Prénom] ont décidé de se dire oui.  
+>  
+> Rendez-vous le [jour] [date], à [heure], à la mairie de [ville], puis au [lieu] pour fêter ça comme il se doit.  
+>  
+> Répondez avant le [date] : passé ce délai, nous mangerons votre part de gâteau.
+
+> **Modèle « communiqué officiel »**  
+> Après une longue période d’essai, [Prénom] et [Prénom] ont le plaisir de vous annoncer la signature de leur contrat à durée indéterminée.  
+>  
+> La signature aura lieu le [jour] [date], à [heure], à la mairie de [ville]. Le pot de départ du célibat suivra au [lieu].  
+>  
+> Merci de confirmer votre présence avant le [date]. Le service des places à table vous en remercie !
+
+L’humour fonctionne mieux quand il porte sur vous : une manie, un lieu, une histoire que vos proches connaissent. Gardez la date, l’heure et l’adresse lisibles d’un coup d’œil, même au milieu d’un jeu de mots.
+
+### Texte de faire-part poétique
+
+> **Modèle poétique**  
+> [Prénom] et [Prénom] ont pris le temps de se trouver. Ils aimeraient maintenant prendre celui de vous réunir.  
+>  
+> Ils se marieront le [jour] [date], à [heure], au [lieu], et seraient heureux de vous avoir près d’eux jusqu’à la nuit tombée.  
+>  
+> Réponse souhaitée avant le [date].
+
+### Texte qui raconte votre histoire
+
+> **Modèle chronologique**  
+> [année] : [Prénom] et [Prénom] se rencontrent [à une soirée / sur un quai de gare].  
+> [année] : premier appartement, premier [chat / potager].  
+> [année] : [Prénom] pose la question. La réponse est oui.  
+> [jour] [date] : vous êtes invités ! Mairie de [ville] à [heure], puis [cocktail / dîner] au [lieu].  
+>  
+> Merci de nous répondre avant le [date].
+
+### Texte court et moderne
+
+> **Modèle court**  
+> On se marie !  
+> [Prénom] et [Prénom], le [date], à [ville].  
+> Mairie à [heure], fête au [lieu] ensuite.  
+> Réponse avant le [date] sur [site / QR code].
+
+### Texte de faire-part pour un mariage civil sans fête
+
+Vous vous mariez à la mairie sans réception ? Avec votre faire-part, vous pouvez annoncer le mariage après coup, inviter vos proches à la mairie seulement, ou leur promettre une fête plus tard. Si vous hésitez encore sur la suite, je vous explique comment se passe un [mariage à la mairie sans cérémonie](/blog/mariage-mairie-sans-ceremonie/) et ce que vous pouvez prévoir après.
+
+> **Annonce après le mariage**  
+> [Prénom] et [Prénom] se sont dit oui le [jour] [date], à la mairie de [ville], en tout petit comité.  
+>  
+> Nous avions envie de vivre ce moment dans l’intimité. Nous tenions maintenant à vous l’annoncer.  
+>  
+> Nous avons hâte de fêter ça avec vous à la prochaine occasion !
+
+> **Invitation à la mairie seule**  
+> [Prénom] et [Prénom] se marieront le [jour] [date], à [heure], à la mairie de [ville].  
+>  
+> Nous serions heureux de partager ce moment avec vous, le temps de la cérémonie.  
+>  
+> Merci de nous dire avant le [date] si vous serez là.
+
+> **Mairie maintenant, fête plus tard**  
+> [Prénom] et [Prénom] se marient le [jour] [date] à la mairie de [ville], entourés de leurs témoins.  
+>  
+> La fête viendra le [date] au [lieu] : nous vous enverrons tous les détails.  
+>  
+> Gardez déjà la date !
+
+### Annoncer votre mariage de façon originale
+
+Pour une annonce originale, jouez sur le support plus que sur la formule : une carte postale du lieu de réception, un faire-part en forme de billet de train ou de programme de concert, une courte vidéo pour les proches qui vivent loin. Vous pouvez aussi réserver la touche décalée au save the date, envoyé quelques mois avant, et garder pour le faire-part les horaires et la date de réponse.
+
 ## RSVP, dress code et informations pratiques : les formules utiles
 
 Votre faire-part donne le ton de la journée. Il doit aussi vous aider à recevoir les réponses dont vous aurez besoin pour préparer le repas, les tables et les derniers détails. Un RSVP clair vous évite les messages dispersés, les réponses tardives et cette impression de devoir mener une petite enquête auprès de chaque invité…
 
 ### Demander une réponse avec simplicité
 
-La demande de réponse peut rester courte. L’essentiel consiste à indiquer une date limite, un contact et, si besoin, les informations que vos invités doivent vous transmettre.
+La demande de réponse peut rester courte. Indiquez une date limite, un contact et, si besoin, les informations que vos invités doivent vous transmettre.
 
 Vous pouvez écrire :
 
@@ -216,9 +326,26 @@ Voici quelques formulations possibles :
 
 Le dress code n’a pas besoin de devenir une consigne rigide. Il peut simplement aider vos proches à se sentir à l’aise et à profiter de la journée sans hésiter devant leur armoire !
 
+## Comment répondre à un faire-part de mariage ?
+
+Répondez dès que vous connaissez votre disponibilité, et au plus tard à la date indiquée sur le carton. Cette date tombe idéalement deux mois avant le mariage, pour que les mariés puissent arrêter le nombre de couverts et le plan de table. [Mariages.net](https://www.mariages.net/articles/quand-envoyer-vos-faire-part-de-mariage--c2407) Passez par le moyen proposé : carton-réponse, formulaire en ligne, téléphone ou e-mail.
+
+Répondez seulement pour les personnes nommées sur l’enveloppe. Si vous souhaitez venir accompagné, posez la question aux mariés avant d’ajouter quelqu’un à votre réponse.
+
+> **Pour accepter**  
+> Merci pour votre faire-part, il nous a beaucoup touchés ! [Prénom] et moi serons ravis d’être à vos côtés le [date], à la mairie comme au dîner.
+
+> **Pour décliner**  
+> Merci de tout cœur pour votre invitation. Nous ne pourrons malheureusement pas être avec vous le [date], ce que nous regrettons sincèrement. Nous penserons fort à vous ce jour-là !
+
+> **Pour une partie de la journée**  
+> Merci pour votre invitation ! Nous serons là pour la cérémonie et le vin d’honneur, mais nous devrons repartir avant le dîner.
+
+Pour décliner, quelques mots chaleureux suffisent. Si vous les envoyez tôt, les mariés pourront ajuster leurs tables sans attendre.
+
 ## Comment annoncer un mariage sans enfants avec tact
 
-Le sujet mérite quelques lignes claires. Certains couples souhaitent une réception entièrement entre adultes. D’autres invitent les enfants de la famille proche, ou les accueillent à la cérémonie sans les prévoir au dîner. Chaque format existe. Il faut seulement l’annoncer avec attention.
+Le sujet mérite quelques lignes claires. Certains couples souhaitent une réception entièrement entre adultes. D’autres invitent les enfants de la famille proche, ou les accueillent à la cérémonie sans les prévoir au dîner. Chacun de ces choix se défend, du moment que vous l’annoncez avec attention.
 
 ### Décidez d’une règle avant de chercher la formule
 
@@ -231,7 +358,7 @@ Vous pouvez prévoir :
 - Les enfants présents à la cérémonie, mais pas au repas du soir
 - Une réception familiale avec tous les enfants invités
 
-Précisons-le : vous n’avez pas à rédiger une justification détaillée pour chaque personne. Une règle cohérente, appliquée aux situations comparables, rend les choses plus lisibles. Elle évite aussi de transformer chaque réponse en négociation.
+Vous n’avez pas à rédiger une justification détaillée pour chaque personne. Une règle cohérente, appliquée aux situations comparables, rend les choses plus lisibles. Elle évite aussi de transformer chaque réponse en négociation.
 
 ### Formules pour une réception réservée aux adultes
 
@@ -246,8 +373,6 @@ Le ton dépend de votre relation avec vos invités. Une formule simple convient 
 > Les enfants de [prénoms, si besoin] seront présents. Pour les autres familles, nous vous retrouverons avec plaisir entre adultes.
 
 Vous pouvez aussi préciser directement les personnes invitées sur l’enveloppe ou dans le message personnel. Cela évite les suppositions. Ah oui, au fait : cette clarté reste plus douce qu’une réponse embarrassée à quelques jours du mariage.
-
-Si vous organisez un mariage civil resserré, sans cérémonie supplémentaire ni grande réception, la formulation peut être encore plus directe. L’article sur le [mariage à la mairie sans cérémonie](/blog/mariage-mairie-sans-ceremonie/) peut vous aider à distinguer ce que vous souhaitez annoncer de ce que vous préférez garder plus intime.
 
 ## Relire votre invitation avant l’envoi
 
@@ -280,9 +405,17 @@ Sa réponse vous montrera rapidement ce qui manque. Elle peut aussi repérer une
 
 Indiquez les prénoms des futurs mariés, la date, les horaires, les lieux et la réponse attendue. Ajoutez les informations utiles pour la réception, comme le dress code, l’accès ou l’hébergement, seulement lorsqu’elles aident vraiment vos invités.
 
+### Quel est le format classique d’un faire-part de mariage ?
+
+Le faire-part classique nomme d’abord les personnes qui invitent, traditionnellement les parents, puis annonce le mariage et les prénoms des mariés. Il indique ensuite la date, l’heure et le lieu de la cérémonie civile, puis ceux de la cérémonie religieuse ou laïque s’il y en a une, la réception et la date limite de réponse.
+
 ### Comment écrire un RSVP sur un faire-part de mariage ?
 
 Ajoutez une phrase courte avec une date limite et un moyen de réponse. Vous pouvez préciser un numéro de téléphone, une adresse e-mail, un carton-réponse ou un formulaire. Si vous devez recueillir des informations alimentaires, demandez-les au même moment.
+
+### Comment répondre à un faire-part de mariage ?
+
+Répondez par le moyen indiqué sur le faire-part, avant la date limite, et seulement pour les personnes invitées. Un mot court suffit, pour accepter comme pour décliner : remerciez les mariés et, si vous venez, dites à quels moments de la journée vous serez là.
 
 ### Comment annoncer un mariage sans enfants ?
 
@@ -298,6 +431,6 @@ Oui, si vous souhaitez inviter des proches à la mairie ou au moment qui suit. V
 
 ## À retenir
 
-Un **texte faire-part mariage** rassemble des mots choisis et des informations très concrètes. Il annonce votre journée, indique à vos proches comment vous rejoindre et leur donne la place que vous souhaitez leur offrir dans ce moment.
+Un **texte de faire-part de mariage** rassemble des mots choisis et des informations très concrètes. Il annonce votre journée, indique à vos proches comment vous rejoindre et leur donne la place que vous souhaitez leur offrir dans ce moment.
 
-Vous pouvez commencer par une phrase qui vous ressemble, puis ajouter la date, les lieux, les horaires et le RSVP. Relisez ensuite votre invitation avec des yeux d’invité. Une formulation claire laisse davantage de place aux retrouvailles, aux regards et à tout ce que vous aurez envie de partager ce jour-là…!!
+Vous pouvez commencer par une phrase qui vous ressemble, puis ajouter la date, les lieux, les horaires et le RSVP. Relisez ensuite votre invitation avec des yeux d’invité. Une formulation claire laisse davantage de place aux retrouvailles, aux regards et à tout ce que vous aurez envie de partager ce jour-là !
