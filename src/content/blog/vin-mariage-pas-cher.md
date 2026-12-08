@@ -1,8 +1,8 @@
 ---
-title: "Vin pour mariage pas cher : choix, quantités et bonnes pistes d’achat"
-description: "Choisissez un vin pour mariage pas cher : sélection à prix relevés, accords, calcul des bouteilles pour 50 à 150 invités et frais à vérifier avant l’achat."
+title: "Vin mariage pas cher (2026) : dès 5 € la bouteille & quantités"
+description: "Choisissez un vin pour mariage pas cher : sélection dès 5 €, accords, calcul des bouteilles pour 50 à 150 invités et frais à vérifier avant l’achat."
 pubDate: 2026-10-16
-updatedDate: 2026-11-30
+updatedDate: 2026-12-08
 category: "organisation-mariage"
 tags:
   - vin mariage pas cher
@@ -69,11 +69,11 @@ Les références ci-dessous ont été repérées sur des sites marchands, sans d
 
 | Référence | Prix affiché pour 75 cl | Pourquoi la comparer |
 | --- | --- | --- |
-| [Maison Castel Merlot Grande Réserve 2024, Pays d’Oc IGP, chez Nicolas](https://www.nicolas.com/fr/VINS/MAISON-CASTEL-MERLOT-GRANDE-RESERVE/p/503097.html) | 5,50 € en promotion, prix de référence affiché 6,90 € | Une piste de rouge dans une enveloppe inférieure à 8 € |
-| [Maison Castel Grande Réserve Chardonnay 2024, chez Nicolas](https://www.nicolas.com/fr/VINS/IGP-DOC/c/0145/) | 5,50 € en promotion, prix de référence affiché 6,90 € | Une proposition de blanc à goûter avec le menu |
+| [Maison Castel Merlot Grande Réserve 2024, Pays d’Oc IGP, chez Nicolas](https://www.nicolas.com/fr/fr/p/maison-castel-merlot-grande-reserve---2024-917.html) | 5,50 € en promotion, prix de référence affiché 6,90 € | Une piste de rouge dans une enveloppe inférieure à 8 € |
+| [Maison Castel Grande Réserve Chardonnay 2024, chez Nicolas](https://www.nicolas.com/fr/fr/vins.html) | 5,50 € en promotion, prix de référence affiché 6,90 € | Une proposition de blanc à goûter avec le menu |
 | [Maison Castel Grande Réserve Viognier 2025, chez Nicolas](https://www.nicolas.com/fr/fr/p/maison-castel-grande-reserve-viognier---2025-2501.html) | 5,50 € en promotion, prix de référence affiché 6,90 € | Un autre cépage blanc pour comparer vos préférences |
-| [Les Petites Récoltes Cinsault / Grenache Rosé 2024, chez Nicolas](https://www.nicolas.com/fr/VINS/IGP-DOC/c/0145/) | 5 € | Une référence de rosé à intégrer à une dégustation comparative |
-| [Les Jamelles Chardonnay Blanc 2024, chez Nicolas](https://www.nicolas.com/fr/VINS/IGP-DOC/c/0145/) | 7,10 € en promotion, prix de référence affiché 8,90 € | Un point de comparaison dans un budget légèrement supérieur |
+| [Les Petites Récoltes Cinsault / Grenache Rosé 2024, chez Nicolas](https://www.nicolas.com/fr/fr/vins.html) | 5 € | Une référence de rosé à intégrer à une dégustation comparative |
+| [Les Jamelles Chardonnay Blanc 2024, chez Nicolas](https://www.nicolas.com/fr/fr/vins.html) | 7,10 € en promotion, prix de référence affiché 8,90 € | Un point de comparaison dans un budget légèrement supérieur |
 
 Les promotions Nicolas mentionnées sont affichées du 5 octobre au 1er novembre 2026. Elles ne constituent pas des prix permanents. Les liens vers le rayon Pays d’Oc permettent de retrouver les références lorsque la fiche précise n’est pas donnée ici.
 
@@ -131,7 +131,7 @@ Prévoyez une offre sans alcool pour tous, aucune boisson alcoolisée pour les m
 
 | Circuit | Ce que vous pouvez demander | Ce qu’il faut vérifier |
 | --- | --- | --- |
-| Caviste local ou réseau comme [Nicolas](https://www.nicolas.com/fr/VINS/c/01/) | Sélection selon le menu, bouteilles d’essai, devis au carton | Disponibilité, millésime, livraison et reprise éventuelle |
+| Caviste local ou réseau comme [Nicolas](https://www.nicolas.com/fr/fr/vins.html) | Sélection selon le menu, bouteilles d’essai, devis au carton | Disponibilité, millésime, livraison et reprise éventuelle |
 | Grande surface ou [rayon vins et effervescents Carrefour](https://www.carrefour.fr/r/boissons/champagnes-petillants) | Prix du magasin et conditions promotionnelles | Carte de fidélité, lots imposés, stock et prix réellement payé |
 | Producteur ou cave coopérative | Vente directe et proposition adaptée au repas | Frais de transport, minimum de commande et référence dégustée |
 | Site spécialisé | Comparaison des cuvées et commande groupée | Frais de port, calendrier d’expédition et conditions de vente |
@@ -189,6 +189,10 @@ Pour un format simplifié, consultez notre guide pour [organiser un mariage pas 
 <a id="faq"></a>
 
 ## Questions fréquentes sur le vin pour mariage pas cher
+
+### Quel est le prix moyen d'un vin de mariage ?
+
+Pour un mariage à petit budget, comptez en moyenne **5 à 8 € par bouteille de 75 cl** pour un vin de table (rouge, blanc ou rosé), soit environ 50 à 145 € de vin pour 50 à 150 invités selon la consommation. Les cuvées d'appellation plus prestigieuses ou les crémants et champagnes se situent généralement entre 8 et 25 € la bouteille.
 
 ### Quel vin choisir à moins de 8 euros ?
 
