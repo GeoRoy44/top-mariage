@@ -53,7 +53,7 @@ Pour y voir plus clair, listez les grands postes :
 - La décoration et les fleurs
 - Les transports, hébergements et imprévus
 
-Un mariage coûte en moyenne 19 293 € en France, soit environ 215 € par invité, d’après le [rapport 2026 de Mariages.net](https://www.mariages.net/articles/quel-budget-pour-mon-mariage--c6243) établi auprès de couples mariés en 2025. Prenez ce chiffre comme un ordre de grandeur, puis [construisez votre budget de mariage poste par poste](/blog/budget-mariage/) à partir de votre nombre d’invités.
+Un mariage coûte en moyenne 19 293 € en France, soit environ 215 € par invité, d’après le [rapport 2026 de Mariages.net](https://www.mariages.net/articles/quel-budget-pour-mon-mariage--c6243) établi auprès de couples mariés en 2025. Prenez ce chiffre comme un ordre de grandeur, puis [construisez votre budget de mariage poste par poste](/blog/budget-mariage/) à partir de votre nombre d’invités. Pour maîtriser ce poste sans sacrifier l’ambiance, vous pouvez aussi prévoir une [décoration de table de mariage à petit budget](/blog/decoration-table-mariage-pas-cher/).
 
 Avec un budget clair, vous demandez des devis comparables et vous prenez vos décisions plus sereinement.
 
@@ -113,7 +113,7 @@ Une douzaine de mois laisse le temps de réserver le lieu et les prestataires sa
 
 ### Quelles sont les étapes d’un mariage traditionnel ?
 
-Le jour J d’un mariage traditionnel commence par le mariage civil à la mairie, seul à avoir une valeur légale en France selon [l’article 165 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432000). La journée se poursuit avec une éventuelle cérémonie religieuse ou une [cérémonie laïque](/blog/ceremonie-laique/), le vin d’honneur, le repas avec les discours, puis la soirée dansante. Beaucoup de couples prolongent avec un brunch le lendemain, mais vous pouvez garder seulement les moments qui comptent pour vous.
+Le jour J d’un mariage traditionnel commence par le mariage civil à la mairie, seul à avoir une valeur légale en France selon [l’article 165 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432000). La journée se poursuit avec une éventuelle cérémonie religieuse ou une [cérémonie laïque](/blog/ceremonie-laique/), le vin d’honneur, le repas avec les [discours de mariage](/blog/discours-mariage/), puis la soirée dansante. Beaucoup de couples prolongent avec un brunch le lendemain, mais vous pouvez garder seulement les moments qui comptent pour vous.
 
 ### Comment appelle-t-on la personne qui organise les mariages ?
 
