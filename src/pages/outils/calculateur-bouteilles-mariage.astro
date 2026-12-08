@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+---
+
+<BaseLayout title="Calculateur de bouteilles de vin pour mariage (gratuit, 2026)" description="Calculez le nombre de bouteilles de vin pour votre mariage selon vos invités, les services et la portion, avec le budget estimé. Outil gratuit.">
+  <section class="page-hero container">
+    <Breadcrumbs items={[{ label: 'Calculateur de bouteilles de vin' }]} />
+    <p class="eyebrow">Outil gratuit</p>
+    <h1>Calculateur de bouteilles de vin pour votre mariage</h1>
+    <p class="lead">Estimez le stock à commander à partir des adultes qui souhaitent boire du vin, pas du nombre total d’invités.</p>
+  </section>
+
+  <section class="section container bottle-calc" aria-labelledby="bottle-calc-title">
+    <h2 id="bottle-calc-title" class="bottle-calc__sr">Calculer vos bouteilles</h2>
+    <div class="bottle-calc__grid">
+      <form class="bottle-calc__form" onsubmit="return false">
+        <label for="bc-guests">Invités au total <output id="bc-guests-out">100</output></label>
+        <input id="bc-guests" type="range" min="10" max="300" step="5" value="100" />
+
+        <label for="bc-share">Adultes qui souhaitent du vin <output id="bc-share-out">60 %</output></label>
+        <input id="bc-share" type="range" min="20" max="100" step="5" value="60" />
+
+        <label for="bc-services">Services de vin prévus <output id="bc-services-out">2</output></label>
+        <input id="bc-services" type="range" min="1" max="4" step="1" value="2" />
+
+        <label for="bc-portion">Portion servie</label>
+        <select id="bc-portion">
+          <option value="10" selected>10 cl</option>
+          <option value="12.5">12,5 cl</option>
+          <option value="15">15 cl</option>
+        </select>
+
+        <label for="bc-price">Prix de la bouteille de 75 cl (€)</label>
+        <input id="bc-price" type="number" min="2" max="60" step="0.5" value="6" />
+      </form>
+
+      <aside class="bottle-calc__result" aria-live="polite">
+        <p class="bottle-calc__label">Bouteilles de 75 cl à prévoir</p>
+        <p class="bottle-calc__total" id="bc-bottles">—</p>
+        <p id="bc-budget">—</p>
+        <ul id="bc-split"></ul>
+        <p class="bottle-calc__note">Simulation indicative : le taux d’adultes buveurs et le nombre de services sont des hypothèses à ajuster. Les rouges, blancs et rosés se répartissent à l’intérieur de ce total, sans le multiplier.</p>
+      </aside>
+    </div>
+
+    <div class="bottle-calc__text">
+      <h2>Comment est calculé le nombre de bouteilles ?</h2>
+      <p>Formule : adultes concernés × services × portion, divisé par 75 cl, arrondi au supérieur. Pour comparer des références et des prix, consultez notre guide du <a href="/blog/vin-mariage-pas-cher/">vin de mariage à petit prix</a>. Reportez ensuite le montant dans votre <a href="/blog/budget-mariage/">budget prévisionnel de mariage</a>.</p>
+      <p>Le calcul exclut les bulles, la bière, les boissons sans alcool, la livraison, le droit de bouchon et la verrerie. Pensez à ces frais en demandant un <a href="/blog/tarif-traiteur-mariage-50-personnes/">devis traiteur détaillé</a>.</p>
+      <p class="bottle-calc__health">L’abus d’alcool est dangereux pour la santé. Prévoyez de l’eau et des boissons sans alcool pour tous, aucune boisson alcoolisée pour les mineurs, et zéro alcool pendant la grossesse.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const euro = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  function update() {
+    const guests = Number($('bc-guests').value);
+    const share = Number($('bc-share').value);
+    const services = Number($('bc-services').value);
+    const portion = Number($('bc-portion').value);
+    const price = Number($('bc-price').value) || 0;
+    $('bc-guests-out').textContent = String(guests);
+    $('bc-share-out').textContent = share + ' %';
+    $('bc-services-out').textContent = String(services);
+    const adults = Math.round((guests * share) / 100);
+    const bottles = Math.ceil((adults * services * portion) / 75);
+    $('bc-bottles').textContent = String(bottles);
+    $('bc-budget').textContent = 'Budget vin estimé : ' + euro.format(bottles * price) + ' pour ' + adults + ' adultes concernés';
+    const split = [['Rouge', 0.4], ['Blanc', 0.4], ['Rosé', 0.2]] as const;
+    const list = $('bc-split');
+    list.replaceChildren(...split.map(([name, ratio]) => {
+      const li = document.createElement('li');
+      li.textContent = name + ' : environ ' + Math.ceil(bottles * ratio) + ' bouteilles (répartition indicative)';
+      return li;
+    }));
+  }
+  ['bc-guests', 'bc-share', 'bc-services', 'bc-portion', 'bc-price'].forEach((id) => $(id).addEventListener('input', update));
+  update();
+</script>
+
+<style>
+  .bottle-calc__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bottle-calc__grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .8fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+  .bottle-calc__form { display: grid; gap: .6rem; padding: 1.5rem; background: #f1f3f3; color: #1e2424; border: 1px solid #dce3df; border-radius: 1rem; }
+  .bottle-calc__form label { display: flex; justify-content: space-between; gap: 1rem; margin-top: .8rem; font-weight: 700; }
+  .bottle-calc__form output { color: #0c4023; }
+  .bottle-calc__form input[type='range'] { width: 100%; accent-color: #0c4023; }
+  .bottle-calc__form select, .bottle-calc__form input[type='number'] { min-height: 44px; padding: .5rem .75rem; border: 1px solid #b8c4bd; border-radius: .5rem; font: inherit; }
+  .bottle-calc__result { position: sticky; top: 1rem; padding: 1.75rem; background: #0c4023; color: #f1f3f3; border-radius: 1rem; }
+  .bottle-calc__label { margin: 0; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .bottle-calc__total { margin: .4rem 0; font-size: clamp(2.5rem, 6vw, 3.75rem); font-weight: 800; line-height: 1; color: #eb5e55; }
+  .bottle-calc__result ul { margin: 1rem 0; padding-left: 1.1rem; }
+  .bottle-calc__note { font-size: .82rem; line-height: 1.55; opacity: .9; }
+  .bottle-calc__text { max-width: 70ch; margin-top: 2.5rem; line-height: 1.75; }
+  .bottle-calc__text a { color: #0c4023; text-decoration: underline; text-underline-offset: .2em; }
+  .bottle-calc__health { padding: 1rem; border-left: 4px solid #eb5e55; background: #f1f3f3; color: #1e2424; }
+  @media (max-width: 760px) {
+    .bottle-calc__grid { grid-template-columns: minmax(0, 1fr); }
+    .bottle-calc__result { position: static; order: -1; }
+  }
+</style>
