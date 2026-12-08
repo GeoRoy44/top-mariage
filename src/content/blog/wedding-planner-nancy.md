@@ -44,7 +44,7 @@ Question à poser : « Quelles missions sont couvertes pour un mariage dans notr
 
 Question à poser : « Qui sera notre interlocuteur pendant les préparatifs puis sur place ? »
 
-[Présentation et prise de contact](https://evenementsignature.fr/services).
+[Présentation et prise de contact](https://evenementsignature.fr/).
 
 ### Christine M Events
 
