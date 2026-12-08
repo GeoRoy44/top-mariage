@@ -1,8 +1,8 @@
 ---
-title: "Tarif wedding planner : combien coûte un organisateur de mariage ?"
-description: "Comparez les tarifs wedding planner : organisation complète, partielle, coordination jour J et coaching, avec prix sourcés et conseils pour lire les devis."
+title: "Tarif wedding planner (2026) : dès 1 200 € (coordination & complet)"
+description: "Comparez les tarifs wedding planner en 2026 : coordination jour J dès 1 200 €, organisation partielle, complète et coaching, avec prix sourcés."
 pubDate: 2026-10-21
-updatedDate: 2026-12-03
+updatedDate: 2026-12-08
 category: "prestataires-mariage"
 tags:
   - tarif wedding planner
@@ -251,6 +251,10 @@ Avant de choisir votre formule, reprenez les étapes de notre guide de l’[orga
 <a id="faq"></a>
 
 ## Questions fréquentes sur le tarif wedding planner
+
+### Quel est le taux horaire d'un wedding planner ?
+
+Pour du conseil ou du coaching à la carte, le taux horaire d'un wedding planner se situe généralement entre **80 et 150 € de l'heure**. Ce tarif couvre l'analyse de votre projet, les réponses ciblées et l'aide à la structuration du planning, mais vérifiez toujours si le temps de préparation et le compte rendu sont inclus.
 
 ### Quel est le prix d’un wedding planner pour une organisation complète ?
 
