@@ -67,7 +67,7 @@ Votre formulation pourrait être : « Nous souhaitons un mariage à la mairie si
 
 ### Prévoir les époux, l’officier d’état civil et les témoins
 
-Les deux époux et leurs témoins assistent à la célébration menée par le maire ou un adjoint, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Un **mariage civil en petit comité** conserve donc ces participants.
+Les deux époux et leurs témoins assistent à la célébration menée par le maire ou un adjoint, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Un **mariage civil en petit comité** conserve donc ces participants.
 
 [L’article 75](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006) impose deux témoins au minimum et quatre au maximum pour le mariage entier. Ils sont choisis ensemble, sans attribution obligatoire à chaque époux, selon [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F1248).
 
@@ -102,15 +102,15 @@ Un témoin manque ? Contactez la mairie : la participation d’un agent comme t�
 
 ### Contacter le service état civil et préparer le dossier
 
-Le mariage exige un lien avec la commune, notamment par le domicile ou la résidence des époux ou d’un parent, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). La mairie la plus proche n’est donc pas forcément compétente, selon [ces règles](https://www.service-public.fr/particuliers/vosdroits/F930).
+Le mariage exige un lien avec la commune, notamment par le domicile ou la résidence des époux ou d’un parent, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). La mairie la plus proche n’est donc pas forcément compétente, selon [ces règles](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
 Demandez au service état civil la liste des pièces adaptée à votre situation. Pour un passage simple à la mairie, vous déposez le même dossier que pour un grand mariage, avec [les mêmes pièces à fournir et les mêmes délais](/blog/dossier-mariage-civil/).
 
 ### Attendre les confirmations avant de fixer votre programme
 
-Les bans sont affichés dix jours, indique [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Hors dérogation, le mariage ne précède pas le dixième jour suivant leur publication, selon [la même fiche](https://www.service-public.fr/particuliers/vosdroits/F930).
+Les bans sont affichés dix jours, indique [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Hors dérogation, le mariage ne précède pas le dixième jour suivant leur publication, selon [la même fiche](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
-> Repère administratif : ce délai ne couvre pas toute la préparation ; la date suppose un dossier complet et l’accord municipal, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
+> Repère administratif : ce délai ne couvre pas toute la préparation ; la date suppose un dossier complet et l’accord municipal, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
 | Sujet | Question à poser |
 | --- | --- |
@@ -155,9 +155,9 @@ Plutôt que d’annoncer une durée trouvée en ligne, procédez ainsi :
 
 Si vous craignez les surprises, demandez aussi qui vous accueillera. Partagez ensuite les indications reçues avec vos témoins pour préparer sereinement votre arrivée ensemble.
 
-Un **livret de famille** est délivré, ou mis à jour lorsque le couple en possède déjà un pour ses enfants communs, précise [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Une copie ou un extrait d’acte se demande dans les jours suivants, indique [la fiche officielle](https://www.service-public.fr/particuliers/vosdroits/F930).
+Un **livret de famille** est délivré, ou mis à jour lorsque le couple en possède déjà un pour ses enfants communs, précise [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Une copie ou un extrait d’acte se demande dans les jours suivants, indique [la fiche officielle](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
-> Repère administratif : livret et copie d’acte suivent des modalités distinctes, décrites par [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
+> Repère administratif : livret et copie d’acte suivent des modalités distinctes, décrites par [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
 Notez ces questions avant votre appel. Votre demande restera claire, sans imposer au service municipal un programme tiré d’un autre mariage.
 
@@ -208,16 +208,16 @@ Notre guide vous accompagne pour [construire un budget mariage sans dépenses de
 
 ### Distinguer l’intimité du couple et la publicité légale
 
-Un **mariage discret à la mairie** reste une célébration publique, conformément à [l’article 165 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432000). La salle des mariages doit être ouverte au public, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
+Un **mariage discret à la mairie** reste une célébration publique, conformément à [l’article 165 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432000). La salle des mariages doit être ouverte au public, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
-L’absence d’invités personnels ne garantit donc pas un huis clos, au regard de [cette règle](https://www.service-public.fr/particuliers/vosdroits/F930). La publication des bans rend également l’annonce publique, selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930).
+L’absence d’invités personnels ne garantit donc pas un huis clos, au regard de [cette règle](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). La publication des bans rend également l’annonce publique, selon [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930).
 
 | Votre projet | Limite à connaître |
 | --- | --- |
 | Petit entourage choisi | Cérémonie publique selon [l’article 165](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432000). |
-| Annonce personnelle différée | Bans publiés selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). |
+| Annonce personnelle différée | Bans publiés selon [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). |
 
-Une dispense de publication relève d’un motif grave soumis au procureur, indique [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Ne présentez pas votre souhait d’intimité comme une dispense déjà acquise.
+Une dispense de publication relève d’un motif grave soumis au procureur, indique [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Ne présentez pas votre souhait d’intimité comme une dispense déjà acquise.
 
 ### Expliquer votre décision aux proches sans vous justifier sans fin
 
@@ -247,11 +247,11 @@ Non : le mariage exige deux témoins au minimum et quatre au maximum, selon [l�
 
 ### Quel délai pour se marier rapidement à la mairie ?
 
-Vous pouvez vous marier au plus tôt le dixième jour qui suit la publication des bans, sauf dispense du procureur, selon [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Vous fixez la date en accord avec la mairie, à condition que votre dossier soit complet. Demandez au service état civil quand déposer ce dossier et quels créneaux restent libres.
+Vous pouvez vous marier au plus tôt le dixième jour qui suit la publication des bans, sauf dispense du procureur, selon [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Vous fixez la date en accord avec la mairie, à condition que votre dossier soit complet. Demandez au service état civil quand déposer ce dossier et quels créneaux restent libres.
 
 ### Peut-on se marier en semaine à la mairie ?
 
-Oui, si la mairie est d’accord : vous fixez le jour de la célébration avec elle, à condition que votre dossier soit complet, indique [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Au dépôt du dossier, proposez au service état civil le jour de semaine qui vous convient et demandez quels horaires restent libres.
+Oui, si la mairie est d’accord : vous fixez le jour de la célébration avec elle, à condition que votre dossier soit complet, indique [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Au dépôt du dossier, proposez au service état civil le jour de semaine qui vous convient et demandez quels horaires restent libres.
 
 ### L’échange des alliances est-il imposé par la cérémonie civile ?
 
@@ -263,11 +263,11 @@ Oui : aucune réception après la célébration n’est prescrite par [l’artic
 
 ### Un mariage sans fête dispense-t-il de la publication des bans ?
 
-Non : l’absence de fête ne figure pas parmi les motifs de dispense présentés par [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Une dispense de publication peut être demandée au procureur pour un motif grave, selon [cette fiche](https://www.service-public.fr/particuliers/vosdroits/F930). Votre souhait de discrétion ne dispense donc pas automatiquement d’affichage.
+Non : l’absence de fête ne figure pas parmi les motifs de dispense présentés par [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Une dispense de publication peut être demandée au procureur pour un motif grave, selon [cette fiche](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Votre souhait de discrétion ne dispense donc pas automatiquement d’affichage.
 
 ### Comment se marier en toute discrétion ?
 
-Limitez les invitations à vos témoins, deux à quatre selon [l’article 75](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006), et à quelques proches qui comptent pour vous. La célébration reste toutefois publique, avec des bans affichés dix jours, rappelle [Service-Public](https://www.service-public.fr/particuliers/vosdroits/F930). Vous décidez ensuite librement quand annoncer la nouvelle au reste de votre entourage.
+Limitez les invitations à vos témoins, deux à quatre selon [l’article 75](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027432006), et à quelques proches qui comptent pour vous. La célébration reste toutefois publique, avec des bans affichés dix jours, rappelle [Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Vous décidez ensuite librement quand annoncer la nouvelle au reste de votre entourage.
 
 <a id="preparer-votre-passage"></a>
 
