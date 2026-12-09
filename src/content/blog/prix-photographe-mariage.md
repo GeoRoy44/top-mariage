@@ -2,6 +2,7 @@
 title: "Prix d’un photographe de mariage : combien prévoir selon la durée et les options"
 description: "Comptez 1 300 € en moyenne, de 500 € pour la mairie à plus de 3 500 € pour la journée et la soirée. Tarifs par durée, options et devis d’un photographe."
 pubDate: 2026-12-03
+updatedDate: 2026-12-09
 category: "prestataires-mariage"
 tags:
   - prix photographe mariage
@@ -152,7 +153,7 @@ Envoyez le même brief à chaque photographe : la date, les adresses de la mairi
 - la personne qui remplace le photographe s’il ne peut pas venir
 - les usages autorisés des photos
 
-<!-- TODO ANECDOTE: ajouter ici, à la première personne, la ligne d’un devis de photographe que Coralie voit le plus souvent mal comprise ou oubliée par les couples (heures en plus, album, déplacements, repas…), et ce qu’elle conseille de faire préciser. Question posée à la propriétaire via l’API. -->
+D’expérience, la ligne que les couples comprennent le plus souvent mal, ce sont les heures supplémentaires. Beaucoup de contrats prévoient un tarif horaire de dépassement, que l’on découvre parfois seulement sur la facture. Avant de signer, je vous conseille de faire préciser le prix de l’heure en plus, la zone de déplacement comprise dans le tarif, le délai de livraison écrit noir sur blanc et le contenu livré : le nombre de photos, la durée d’accès à la galerie, et si l’album ou un second photographe sont vendus à part.
 
 Le photographe reste l’auteur de ses images : le Code de la propriété intellectuelle lui reconnaît [un droit d’auteur du seul fait de leur création](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278868). Faites écrire dans le contrat ce que vous pouvez faire des photos, par exemple les imprimer ou les publier sur vos réseaux, et ce qu’il peut en faire, comme les montrer dans son portfolio.
 
