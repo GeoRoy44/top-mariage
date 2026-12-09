@@ -2,7 +2,7 @@
 title: "Texte faire-part mariage : modèles et formules utiles"
 description: "Texte faire-part mariage : modèles pour une cérémonie civile, laïque, un petit comité ou une réception sans enfants, avec RSVP et dress code."
 pubDate: 2026-10-03
-updatedDate: 2026-12-07
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - texte faire part mariage
@@ -309,6 +309,20 @@ Si votre traiteur doit connaître les allergies ou les régimes alimentaires, aj
 > Merci de nous signaler vos éventuelles contraintes alimentaires lors de votre réponse.
 
 D’ailleurs, la réponse attendue ne concerne pas seulement le nombre de couverts. Elle vous aide aussi à organiser les hébergements, les navettes, les places à table et le rythme de la réception. Pour garder une vue claire sur les échéances et les relances, vous pourrez aussi [suivre un rétroplanning de mariage mois par mois](/blog/retroplanning-mariage-md/).
+
+### Relancer les invités qui n’ont pas répondu
+
+Même avec une date limite bien visible, quelques invités risquent de la laisser passer. Je vous conseille de les relancer par écrit en deux temps, puis de prendre votre téléphone :
+
+- Une semaine environ avant la date limite, envoyez le même rappel court à tous ceux qui n’ont pas encore répondu.
+- 7 à 10 jours après la date limite, écrivez un message individuel à chaque invité resté silencieux.
+- Appelez ensuite les proches qui n’ont toujours pas répondu, avant de transmettre le nombre définitif de couverts à votre traiteur.
+
+Envoyez les deux messages par le même canal que l’invitation. Écrivez deux ou trois lignes sans reproche, avec la nouvelle date limite et le lien pour répondre. Après deux relances écrites, vous aurez votre réponse plus vite en appelant qu’avec un troisième message. À un proche que vous tutoyez, vous pouvez écrire :
+
+> Petit rappel : nous bouclons la liste des invités le [date]. Peux-tu nous dire si tu viens ? Voici ton lien : [lien].
+
+Entre le premier rappel et les derniers appels, comptez environ trois semaines. Prévoyez-les dans votre planning avant la date à laquelle votre traiteur attend le nombre définitif de couverts.
 
 ### Indiquer un dress code sans créer d’incertitude
 
