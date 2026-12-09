@@ -27,6 +27,42 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
       <p>Les délais reprennent les repères de notre <a href="/blog/retroplanning-mariage-md/">guide du rétroplanning sur 12 mois</a>. Ce sont des échéances indicatives : en haute saison, réservez le lieu et le photographe plus tôt. Pour replacer ces étapes dans votre projet, commencez par <a href="/blog/organisation-mariage/">organiser votre mariage étape par étape</a>.</p>
       <p>La date de dépôt du dossier en mairie dépend de chaque commune : confirmez-la, puis préparez <a href="/blog/dossier-mariage-civil/">les pièces du dossier de mariage civil</a>. Pour prévenir vos invités éloignés, voyez comment rédiger un <a href="/blog/save-the-date-mariage/">save the date</a>.</p>
       <p>Votre mariage a lieu dans moins de 12 mois ? Les tâches déjà dépassées sont signalées « À faire maintenant » : traitez-les dans l’ordre, lieu et traiteur d’abord.</p>
+
+      <h2>Planning ou rétroplanning : quelle différence ?</h2>
+      <p>Un planning classique part d’aujourd’hui et avance tâche après tâche. Un rétroplanning fait l’inverse : il part de la date du mariage et remonte le temps pour fixer l’échéance de chaque décision. La méthode vient de la gestion de projet, comme le rappelle <a href="https://www.noemieplanner.com/post/retro-planning-mariage" target="_blank" rel="noopener noreferrer">Noémie Planner</a>. Elle convient bien au mariage, où une réservation tardive peut faire disparaître le lieu, le photographe ou l’officiant qui vous intéressent.</p>
+
+      <h2>Quels délais prévoir selon votre date de mariage ?</h2>
+      <p>Les couples français préparent leur mariage pendant 15 mois en moyenne, d’après le <a href="https://www.mariages.net/articles/organiser-mariage-france-faits-curiosites-rapport-secteur-nuptial--c11444" target="_blank" rel="noopener noreferrer">rapport 2026 de Mariages.net</a>. Si votre date est plus proche, voici l’ordre de priorité que je vous conseille.</p>
+      <table class="retro__table">
+        <caption>Priorités selon le temps qui vous sépare du mariage</caption>
+        <thead><tr><th scope="col">Temps restant</th><th scope="col">À traiter en premier</th></tr></thead>
+        <tbody>
+          <tr><td>Plus de 12 mois</td><td>Suivre le calendrier tel quel ; en haute saison, réserver le lieu 12 à 18 mois avant</td></tr>
+          <tr><td>6 à 12 mois</td><td>Lieu, traiteur et photographe sans attendre ; hors saison, 9 à 12 mois suffisent souvent pour le lieu selon <a href="https://www.1001salles.com/blog/article/1196/reservation-salle-de-mariage-quel-est-le-moment-ideal" target="_blank" rel="noopener noreferrer">1001salles</a></td></tr>
+          <tr><td>3 à 6 mois</td><td>Faire-part immédiatement (pas de save the date), dossier de mairie, tenue et fleuriste</td></tr>
+          <tr><td>Moins de 3 mois</td><td>Format réduit : mairie, lieu disponible, repas simple, photographe sur un créneau court</td></tr>
+        </tbody>
+      </table>
+      <p>Côté mairie, la publication des bans dure dix jours et la célébration a lieu au plus tôt le dixième jour qui suit, sauf dérogation, d’après <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F930" target="_blank" rel="noopener noreferrer">Service-Public.fr</a>. Chaque commune fixe aussi sa fenêtre de dépôt : la <a href="https://www.paris.fr/pages/mariage-et-pacs-93" target="_blank" rel="noopener noreferrer">mairie de Paris</a> demande par exemple au moins quatre semaines entre le dépôt du dossier et le mariage.</p>
+
+      <h2>Comment utiliser votre rétroplanning ?</h2>
+      <ul>
+        <li>Exportez le fichier .ics pour recevoir chaque échéance dans Google Agenda, Outlook ou Apple Calendrier.</li>
+        <li>Imprimez la liste, ou recopiez-la dans Google Sheets ou Excel avec les colonnes responsable, statut et confirmation reçue.</li>
+        <li>Partagez le document avec votre témoin ou votre wedding planner, après avoir obtenu leur accord sur les tâches qu’ils prennent.</li>
+        <li>Repérez les tâches signalées « À faire maintenant » et traitez d’abord celles qui conditionnent les autres : lieu, traiteur, photographe.</li>
+        <li>Notez chaque réservation et chaque devis dans votre <a href="/blog/budget-mariage/">budget de mariage</a> pour ne pas dépasser l’enveloppe.</li>
+      </ul>
+
+      <h2>Questions fréquentes</h2>
+      <h3>Comment faire un joli rétroplanning de mariage ?</h3>
+      <p>Partez de la date, listez les tâches par période (J-12 mois, J-6 mois, J-2 mois, J-15 jours), attribuez un responsable à chacune et gardez un seul document partagé. La mise en page compte moins que la mise à jour régulière.</p>
+      <h3>Quel est l’outil le plus adapté pour faire un rétroplanning ?</h3>
+      <p>Un tableur partagé (Google Sheets, Excel) ou un agenda suffit. Choisissez l’outil que vous ouvrirez tous les deux : ce générateur vous donne les dates, vous les copiez ensuite là où vous travaillez.</p>
+      <h3>Quelle est la différence entre un planning et un rétroplanning ?</h3>
+      <p>Le planning avance depuis aujourd’hui ; le rétroplanning part de la date du mariage et remonte le temps pour déterminer ce qu’il faut faire, et avant quand.</p>
+      <h3>Combien de temps faut-il pour organiser un mariage ?</h3>
+      <p>Comptez 12 à 18 mois en général, 15 mois en moyenne selon Mariages.net. Un mariage préparé en moins de temps reste possible, avec un format plus simple et des réservations faites dans l’ordre : lieu, traiteur, photographe.</p>
     </div>
   </section>
 </BaseLayout>
@@ -147,7 +183,14 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
   .retro__list li strong { text-transform: capitalize; }
   .retro__list li em { padding: .15rem .6rem; border-radius: 999px; background: #eb5e55; color: #1e2424; font-size: .78rem; font-style: normal; font-weight: 700; }
   .retro__text { max-width: 70ch; margin-top: 2.5rem; line-height: 1.75; }
+  .retro__text h2 { margin: 2.25rem 0 .75rem; }
+  .retro__text h3 { margin: 1.5rem 0 .4rem; font-size: 1.1rem; }
   .retro__text a { color: #0c4023; text-decoration: underline; text-underline-offset: .2em; }
-  @media (max-width: 760px) { .retro__list li { grid-template-columns: minmax(0, 1fr); } }
+  .retro__table { width: 100%; margin: 1.25rem 0; border-collapse: collapse; font-size: .95rem; }
+  .retro__table caption { margin-bottom: .5rem; text-align: left; font-weight: 700; color: #1e2424; }
+  .retro__table th, .retro__table td { padding: .65rem .75rem; border: 1px solid #dce3df; text-align: left; vertical-align: top; }
+  .retro__table thead th { background: #0c4023; color: #f1f3f3; }
+  .retro__table tbody tr:nth-child(even) { background: #f1f3f3; }
+  @media (max-width: 760px) { .retro__list li { grid-template-columns: minmax(0, 1fr); } .retro__table { display: block; overflow-x: auto; } }
   @media print { .retro__form, .retro__text { display: none; } }
 </style>
