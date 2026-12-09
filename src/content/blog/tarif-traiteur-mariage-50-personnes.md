@@ -2,7 +2,7 @@
 title: "Tarif traiteur mariage 50 personnes : budget et devis 2026"
 description: "Quel tarif traiteur pour un mariage de 50 personnes en 2026 ? Prix par formule, trois budgets détaillés et conseils pour comparer les devis sans oubli."
 pubDate: 2026-10-15
-updatedDate: 2026-11-30
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - tarif traiteur mariage 50 personnes
@@ -158,6 +158,8 @@ Pour chaque proposition, vérifiez :
 - La dégustation, facturée ou déduite selon l’offre.
 - Le calendrier des paiements, les conditions de report et d’annulation.
 - La date limite de confirmation du nombre de repas et son effet sur la facture.
+
+Dans les mariages que j’ai organisés, les heures supplémentaires et les imprévus ont creusé l’écart entre le prix par personne annoncé et le total final. Avant de signer, faites donc écrire dans le devis l’heure de fin de service comprise dans le forfait (souvent au bout de 6 heures, parfois de 8), le tarif de l’heure supplémentaire par membre du personnel et le nombre de serveurs prévu pour vos 50 invités. La [DGCCRF demande aussi qu’un devis précise](https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Devis) le taux horaire de la main-d’œuvre et les frais de déplacement. Le tarif de l’heure supplémentaire figure rarement sur le premier devis. Je le vois le plus souvent entre 35 et 50 € par heure et par membre du personnel. À 35 € de l’heure, chaque serveur qui reste deux heures de plus ajoute 70 € à la facture.
 
 Si un montant n’est pas chiffré, classez-le comme « à confirmer », pas comme « inclus ». Comparez ensuite le coût complet pour votre réception. Une offre affichée à 65 € par personne peut dépasser une offre à 85 € lorsque les mêmes prestations sont réintégrées.
 

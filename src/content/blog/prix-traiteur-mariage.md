@@ -2,7 +2,7 @@
 title: "Prix d’un traiteur de mariage par personne et selon le nombre d’invités"
 description: "Un traiteur de mariage coûte 60 à 120 € par personne en 2026 selon Traiteur Gallot. Je chiffre aussi les budgets de 30 à 200 invités et les frais à vérifier."
 pubDate: 2026-11-15
-updatedDate: 2026-11-27
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - prix traiteur mariage par personne
@@ -167,10 +167,18 @@ Ramenez ensuite chaque proposition au même périmètre. Une offre à 70 € par
 
 Dans les mariages que j’ai organisés, ce sont surtout les heures en plus et les imprévus qui ont creusé l’écart entre le prix par personne annoncé et le total TTC final. C’est pour cela que je tiens autant au [rétroplanning](/blog/retroplanning-mariage-md/) et à l’accompagnement : les horaires du traiteur sont calés à l’avance, et quelqu’un gère les imprévus le jour J.
 
-Je regarde toujours ces points avant de comparer deux devis :
+Avant de signer, je vous conseille de faire écrire dans le devis :
+
+- l’heure de fin de service comprise dans le forfait, souvent au bout de 6 heures, parfois de 8
+- le tarif de l’heure supplémentaire pour chaque membre du personnel
+- le nombre de serveurs prévu pour votre nombre d’invités
+- le taux horaire de la main-d’œuvre et les frais de déplacement, que la [DGCCRF demande de préciser sur un devis](https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Devis)
+
+Le tarif de l’heure supplémentaire figure rarement sur le premier devis. Je le vois le plus souvent entre 35 et 50 € par heure et par membre du personnel. Avec 10 serveurs à 35 € de l’heure, une soirée qui déborde de deux heures ajoute donc 700 € à la facture.
+
+Je regarde aussi ces points avant de comparer deux devis :
 
 - le total TTC pour votre nombre d’invités, et la date limite pour confirmer ce nombre
-- l’horaire de fin du personnel et le prix d’une heure en plus
 - le menu enfant et les repas des prestataires
 - la dégustation, gratuite, payante ou déduite de la facture
 - le calendrier des acomptes et les conditions d’annulation ou de report
