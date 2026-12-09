@@ -2,7 +2,7 @@
 title: 'Wedding planner Rouen : 5 profils à comparer'
 description: 'Wedding planner Rouen : comparez 5 profils, leurs zones annoncées et les points à vérifier avant de demander un devis pour votre mariage.'
 pubDate: '2026-10-28'
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-09'
 category: prestataires-mariage
 tags:
   - wedding planner Rouen
@@ -82,6 +82,8 @@ Quatre autres agences travaillent à Rouen ou autour. Leurs fiches Mariages.net,
 ## Préparer votre mariage à Rouen
 
 Une agence intervenant en Normandie n’est pas nécessairement installée à Rouen. Indiquez la commune du lieu, les horaires d’installation et vos possibilités de visite. Si une réception associe plusieurs espaces, demandez qui assure les relais plutôt que de supposer une présence simultanée partout.
+
+Si vous habitez loin de la Normandie, votre wedding planner peut être installé près du lieu de réception ou près de chez vous. Je vous conseille de choisir selon le lieu et la formule d’accompagnement que vous retenez. Une organisation complète suppose en général plusieurs déplacements jusqu’au lieu. Pour une coordination du jour J, votre wedding planner vient surtout pour un repérage et pour la journée elle-même. Un wedding planner installé près de chez vous, dans une autre région, peut ajouter des [frais de déplacement](https://frenchweddingstyle.com/planning-a-destination-wedding-in-france/planner-costs-by-region) à son devis : faites-les chiffrer avant de comparer son offre à celle d’une agence normande.
 
 ## Comparer les accompagnements et les devis
 

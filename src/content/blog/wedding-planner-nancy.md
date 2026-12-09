@@ -2,7 +2,7 @@
 title: 'Wedding planner Nancy : 5 profils à comparer'
 description: 'Wedding planner Nancy : comparez 5 profils, leurs zones annoncées et les points à vérifier avant de demander un devis pour votre mariage.'
 pubDate: '2026-10-28'
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-09'
 category: prestataires-mariage
 tags:
   - wedding planner Nancy
@@ -82,6 +82,8 @@ Quatre autres agences sont installées en Lorraine, dont trois à Nancy. Leurs f
 ## Préparer votre mariage à Nancy
 
 Si vous hésitez entre un lieu à Nancy et une réception ailleurs en Lorraine, transmettez les deux hypothèses. Faites chiffrer les déplacements, les visites et l’hébergement éventuel de l’équipe. Une présence annoncée dans le Grand Est ne signifie pas que tous ces frais sont inclus. Si votre réception se tient plutôt en Alsace, comparez aussi les [wedding planners de Strasbourg et du Bas-Rhin](/blog/wedding-planner-strasbourg/).
+
+Si vous habitez loin de la Lorraine, votre wedding planner peut être installé près du lieu de réception ou près de chez vous. Je vous conseille de choisir selon le lieu et la formule d’accompagnement que vous retenez. Regardez d’abord ce que le lieu demande : des visites, des horaires d’installation, des prestataires à rencontrer sur place. Une organisation complète suppose en général plusieurs déplacements jusqu’au lieu. Pour une coordination du jour J, votre wedding planner vient surtout pour un repérage et pour la journée elle-même. Un wedding planner installé près de chez vous, dans une autre région, peut ajouter des [frais de déplacement](https://frenchweddingstyle.com/planning-a-destination-wedding-in-france/planner-costs-by-region) à son devis. Tenez-en compte avant de comparer son offre à celle d’une agence lorraine.
 
 ## Comparer les accompagnements et les devis
 

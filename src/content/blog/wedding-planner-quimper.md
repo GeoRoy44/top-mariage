@@ -2,7 +2,7 @@
 title: 'Wedding planner Quimper : 5 profils à comparer'
 description: 'Wedding planner Quimper : comparez 5 profils, leurs zones annoncées et les points à vérifier avant de demander un devis pour votre mariage.'
 pubDate: '2026-10-28'
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-09'
 category: prestataires-mariage
 tags:
   - wedding planner Quimper
@@ -82,6 +82,8 @@ Quatre autres agences travaillent dans le Finistère ou le couvrent. Leurs fiche
 ## Préparer votre mariage à Quimper
 
 Si vous prévoyez une partie de la réception à l’extérieur, demandez qui prépare le scénario de repli et les décisions associées. Précisez aussi les communes, les horaires de livraison et les besoins d’accueil des invités. Mettez ces éléments par écrit dans le brief.
+
+Si vous habitez loin du Finistère, votre wedding planner peut être installé près du lieu de réception ou près de chez vous. Je vous conseille de choisir selon le lieu et la formule d’accompagnement que vous retenez. Regardez d’abord ce que le lieu demande : des visites, des horaires d’installation, des prestataires à rencontrer sur place. Une organisation complète suppose en général plusieurs déplacements jusqu’au lieu. Pour une coordination du jour J, votre wedding planner vient surtout pour un repérage et pour la journée elle-même. Un wedding planner installé près de chez vous, dans une autre région, peut ajouter des [frais de déplacement](https://frenchweddingstyle.com/planning-a-destination-wedding-in-france/planner-costs-by-region) à son devis : faites-les chiffrer avant de comparer son offre à celle d’une agence finistérienne.
 
 ## Comparer les accompagnements et les devis
 
