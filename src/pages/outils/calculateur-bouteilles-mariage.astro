@@ -48,6 +48,41 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
       <h2>Comment est calculé le nombre de bouteilles ?</h2>
       <p>Formule : adultes concernés × services × portion, divisé par 75 cl, arrondi au supérieur. Pour comparer des références et des prix, consultez notre guide du <a href="/blog/vin-mariage-pas-cher/">vin de mariage à petit prix</a>. Reportez ensuite le montant dans votre <a href="/blog/budget-mariage/">budget prévisionnel de mariage</a>.</p>
       <p>Le calcul exclut les bulles, la bière, les boissons sans alcool, la livraison, le droit de bouchon et la verrerie. Pensez à ces frais en demandant un <a href="/blog/tarif-traiteur-mariage-50-personnes/">devis traiteur détaillé</a>.</p>
+
+      <h2>Quelles quantités de vin les guides recommandent-ils ?</h2>
+      <p>Les repères publiés varient selon que l’on compte tous les invités ou seulement ceux qui boivent du vin, et selon le nombre de services. <a href="https://www.mariages.net/articles/quelle-quantite-de-boissons-pour-votre-mariage--c2963" target="_blank" rel="noopener noreferrer">Mariages.net</a> indique une bouteille de vin pour trois personnes, une bouteille de champagne pour trois à quatre personnes au vin d’honneur et une bouteille pour environ sept au dessert. <a href="https://www.avenuedesvins.fr/fr/nos-conseils-et-selections/post/quelle-quantite-de-vin-et-de-champagne-pour-votre-mariage--b335.html" target="_blank" rel="noopener noreferrer">Avenue des Vins</a> compte six verres par bouteille de 75 cl et conseille d’ajouter 10 à 15 % de bouteilles. <a href="https://www.drinkdong.com/pages/boissons-mariage" target="_blank" rel="noopener noreferrer">Drink Dong</a> retient plutôt une bouteille pour quatre à cinq personnes, soit 20 à 25 bouteilles pour 100 invités.</p>
+      <table class="bottle-calc__table">
+        <caption>Bouteilles de vin pour 100 invités : repères publiés et résultats du calculateur</caption>
+        <thead><tr><th scope="col">Méthode</th><th scope="col">Hypothèse</th><th scope="col">Bouteilles de 75 cl</th></tr></thead>
+        <tbody>
+          <tr><td>Mariages.net</td><td>1 bouteille pour 3 personnes</td><td>environ 33</td></tr>
+          <tr><td>Drink Dong</td><td>1 bouteille pour 4 à 5 personnes</td><td>20 à 25</td></tr>
+          <tr><td>Ce calculateur, réglage par défaut</td><td>60 adultes, 2 services de 10 cl</td><td>16</td></tr>
+          <tr><td>Ce calculateur, soirée plus longue</td><td>60 adultes, 3 services de 12,5 cl</td><td>30</td></tr>
+        </tbody>
+      </table>
+      <p>L’écart vient du périmètre : le calculateur ne compte que les adultes qui boivent du vin et vous laisse choisir la portion. Si vos invités boivent beaucoup de vin pendant une longue soirée, passez à trois services de 12,5 cl : vous retrouvez l’ordre de grandeur des guides.</p>
+
+      <h2>Comment ajuster le résultat à votre réception ?</h2>
+      <ul>
+        <li>Allongez les services si la soirée dure tard : certains cavistes comptent un à deux verres par heure de réception.</li>
+        <li>Prévoyez davantage de bouteilles si vous ne servez qu’un seul vin : Vinodelice passe alors à une bouteille pour deux personnes.</li>
+        <li>Répartissez selon le menu et la saison : plus de rouge avec des viandes ou en hiver, plus de blanc et de rosé avec des poissons ou en été.</li>
+        <li>Ajoutez 10 à 15 % de marge, puis faites confirmer par écrit si le vendeur reprend les bouteilles fermées.</li>
+        <li>Commandez au moins quatre à six semaines avant la date, selon Avenue des Vins, pour éviter une rupture de stock.</li>
+      </ul>
+      <p>Pour comparer le prix d’un apport personnel et d’un forfait, lisez ensuite comment <a href="/blog/organiser-mariage-pas-cher/">organiser un mariage pas cher</a> sans oublier le droit de bouchon.</p>
+
+      <h2>Questions fréquentes</h2>
+      <h3>Combien de bouteilles de vin faut-il pour 70 personnes ?</h3>
+      <p>Avec le réglage par défaut (60 % d’adultes buveurs, deux services de 10 cl), le calculateur donne 12 bouteilles pour 70 invités. Avec trois services de 12,5 cl, il en faut 21. La règle d’une bouteille pour trois personnes conduit à environ 24 bouteilles.</p>
+      <h3>Combien de verres dans une bouteille de vin de 75 cl ?</h3>
+      <p>Une bouteille de 75 cl sert six verres d’environ 12,5 cl, ou sept à huit portions de 10 cl.</p>
+      <h3>Faut-il prévoir une marge de sécurité ?</h3>
+      <p>Oui, ajoutez 10 à 15 % au résultat pour éviter la panne sèche, surtout si la reprise des bouteilles fermées n’est pas confirmée.</p>
+      <h3>Comment répartir le rouge, le blanc et le rosé ?</h3>
+      <p>La répartition dépend du menu et de la saison. Le calculateur affiche 40 % de rouge, 40 % de blanc et 20 % de rosé à titre indicatif ; répartissez ces bouteilles dans le total, sans les additionner.</p>
+
       <p class="bottle-calc__health">L’abus d’alcool est dangereux pour la santé. Prévoyez de l’eau et des boissons sans alcool pour tous, aucune boisson alcoolisée pour les mineurs, et zéro alcool pendant la grossesse.</p>
     </div>
   </section>
@@ -95,10 +130,18 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
   .bottle-calc__result ul { margin: 1rem 0; padding-left: 1.1rem; }
   .bottle-calc__note { font-size: .82rem; line-height: 1.55; opacity: .9; }
   .bottle-calc__text { max-width: 70ch; margin-top: 2.5rem; line-height: 1.75; }
+  .bottle-calc__text h2 { margin: 2.25rem 0 .75rem; }
+  .bottle-calc__text h3 { margin: 1.5rem 0 .4rem; font-size: 1.1rem; }
   .bottle-calc__text a { color: #0c4023; text-decoration: underline; text-underline-offset: .2em; }
+  .bottle-calc__table { width: 100%; margin: 1.25rem 0; border-collapse: collapse; font-size: .95rem; }
+  .bottle-calc__table caption { margin-bottom: .5rem; text-align: left; font-weight: 700; color: #1e2424; }
+  .bottle-calc__table th, .bottle-calc__table td { padding: .65rem .75rem; border: 1px solid #dce3df; text-align: left; }
+  .bottle-calc__table thead th { background: #0c4023; color: #f1f3f3; }
+  .bottle-calc__table tbody tr:nth-child(even) { background: #f1f3f3; }
   .bottle-calc__health { padding: 1rem; border-left: 4px solid #eb5e55; background: #f1f3f3; color: #1e2424; }
   @media (max-width: 760px) {
     .bottle-calc__grid { grid-template-columns: minmax(0, 1fr); }
     .bottle-calc__result { position: static; order: -1; }
+    .bottle-calc__table { display: block; overflow-x: auto; }
   }
 </style>
