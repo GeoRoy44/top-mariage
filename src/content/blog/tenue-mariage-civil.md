@@ -2,7 +2,7 @@
 title: "Tenue pour un mariage civil : que porter à la mairie selon votre journée"
 description: "Robe courte, tailleur pantalon, combinaison ou costume : mes repères pour choisir votre tenue de mariée ou de marié à la mairie, selon la suite de la journée."
 pubDate: 2026-11-21
-updatedDate: 2026-11-21
+updatedDate: 2026-12-09
 category: "robes-tenues"
 tags:
   - tenue mariage civil
@@ -92,7 +92,7 @@ La salle des mariages est souvent petite, les photos se font sur les marches et 
 
 Beaucoup de marques de mariée proposent aujourd’hui des tailleurs pantalons et des combinaisons pour la mairie, y compris en blanc ou en ivoire. Ils conviennent bien à celles qui veulent une tenue de mariée sans porter de robe. Si vous hésitez, essayez une silhouette à laquelle vous n’aviez pas pensé : souvent, elle aide à trancher.
 
-Pour la longueur, pensez à ce que vous ferez pendant la journée plutôt qu’à l’effet en cabine. Une robe longue est très belle dans la salle des mariages, mais vous montez ensuite avec elle dans une voiture, passez la porte du restaurant et vous asseyez sur une banquette.
+Pour la longueur, pensez à ce que vous ferez pendant la journée plutôt qu’à l’effet en cabine. Une robe longue est très belle dans la salle des mariages, mais vous montez ensuite avec elle dans une voiture, passez la porte du restaurant et vous asseyez sur une banquette. À l’essayage, je vous conseille donc de vous asseoir, de marcher, de lever les bras et de danser. Gardez la tenue dans laquelle vous vous reconnaissez et qui reste confortable pendant tous ces gestes.
 
 <!-- TODO ANECDOTE: retour de terrain de Coralie sur les tenues qu’elle voit le plus souvent à la mairie, ou une tenue de mairie qui l’a marquée (question posée au propriétaire, ce942c94). -->
 
@@ -198,7 +198,7 @@ Oui. C’est le choix le plus simple quand la fête suit la mairie le même jour
 
 ## Préparer votre tenue de mairie
 
-Partez de votre journée : la durée pendant laquelle vous porterez la tenue, les marches, le repas, la saison. Choisissez ensuite la silhouette, puis la couleur, en gardant de la marge pour les retouches. Une fois la tenue réglée, il vous reste à préparer les témoins, les démarches et le déroulé pour [vous marier à la mairie simplement](/blog/mariage-mairie-sans-ceremonie/).
+Partez de votre journée : la durée pendant laquelle vous porterez la tenue, les marches, le repas, la saison. Choisissez ensuite la silhouette, puis la couleur, en gardant de la marge pour les retouches. Je vous conseille aussi de fixer votre budget avant le premier essayage. Commencez vos recherches 6 à 12 mois avant le mariage pour une robe de mariée, 3 à 6 mois avant pour un costume. Une fois la tenue réglée, il vous reste à préparer les témoins, les démarches et le déroulé pour [vous marier à la mairie simplement](/blog/mariage-mairie-sans-ceremonie/).
 
 <script type="application/ld+json">
 {
