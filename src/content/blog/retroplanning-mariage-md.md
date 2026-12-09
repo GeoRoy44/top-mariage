@@ -2,7 +2,7 @@
 title: "Rétroplanning mariage : le calendrier des 12 mois"
 description: "Rétroplanning mariage sur 12 mois : les tâches à planifier, de la réservation du lieu aux derniers détails avant le jour J."
 pubDate: 2026-09-25
-updatedDate: 2026-12-08
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - rétroplanning mariage
@@ -107,6 +107,8 @@ Réservez d’abord le lieu de réception, puis le traiteur et le photographe. L
 5. L’officiant d’une cérémonie laïque, tôt lui aussi : le site de location de salles [ABC Salles](https://www.abcsalles.com/guide/mariage/choisir-officiants-ceremonie-laique-preparer-efficacement) indique que les plus demandés se réservent 12 à 18 mois à l’avance pour les mariages de juin à septembre.
 6. Le fleuriste et la décoration, vers 6 mois avant.
 7. La coiffure et le maquillage, vers 3 mois avant, avec les essais.
+
+Aux couples que j’accompagne, je conseille le plus souvent de commencer par le lieu de réception, qui fixe la date, le nombre de places et parfois le traiteur. Le traiteur vient juste après, parce que c’est le plus gros poste du budget. Je fais ensuite réserver le photographe, puis le DJ ou le groupe, car ils ne prennent qu’un mariage par jour. Je passe alors à l’officiant d’une cérémonie laïque et aux animations qui n’existent qu’en un exemplaire. La robe et le costume arrivent juste après, car il faut compter plusieurs mois entre la commande et les retouches. Le fleuriste et la décoration passent ensuite, puis la coiffure et le maquillage, 3 à 4 mois avant. Je garde la papeterie et les détails pour la fin. Je suis le même ordre que les délais de réservation publiés par les sites spécialisés, avec deux étapes en plus : la robe et le costume juste après l’officiant, et la papeterie à la fin.
 
 Côté tenue, Mariages.net conseille de [commencer les recherches de robe 7 à 9 mois avant le mariage](https://www.mariages.net/articles/organisation-mariage--c9633) et de la commander 4 à 6 mois avant, pour laisser le temps des retouches. Si vous faites appel à un wedding planner, contactez-le avant de choisir le lieu : il peut vous aider à le trouver. Vous pouvez vous faire une idée du [prix d’un wedding planner](/blog/tarif-wedding-planner/) avant de demander des devis.
 
