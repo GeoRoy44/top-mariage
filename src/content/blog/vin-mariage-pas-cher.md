@@ -2,7 +2,7 @@
 title: "Vin mariage pas cher (2026) : dès 5 € la bouteille & quantités"
 description: "Choisissez un vin pour mariage pas cher : sélection dès 5 €, accords, calcul des bouteilles pour 50 à 150 invités et frais à vérifier avant l’achat."
 pubDate: 2026-10-16
-updatedDate: 2026-12-08
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - vin mariage pas cher
@@ -105,6 +105,8 @@ Partez des adultes qui souhaitent boire du vin, pas du nombre total de convives.
 
 La formule d’achat est simple : nombre de personnes concernées × nombre de services prévus × volume servi, puis division par le volume d’une bouteille. Arrondissez au supérieur. Une bouteille de 75 cl contient mathématiquement 7,5 portions de 10 cl ou 6 portions de 12,5 cl ; ce ne sont pas des promesses de rendement réel ni des mesures universelles de verre standard.
 
+Pour obtenir ce résultat sans tableur, utilisez notre [calculateur de bouteilles de vin pour mariage](/outils/calculateur-bouteilles-mariage/) : il applique cette formule et chiffre le budget selon votre prix par bouteille.
+
 ### Exemple de calcul pour 50, 100 et 150 invités
 
 Pour illustrer le calcul uniquement, supposons que 60 % des convives soient des adultes souhaitant du vin, et que l’on dimensionne le stock pour deux services de 10 cl chacun. Le taux de 60 % est une hypothèse éditoriale, pas une moyenne observée ; les deux services ne sont ni une consigne de consommation ni un objectif pour chaque invité.
@@ -204,7 +206,7 @@ Vous pouvez chercher dans cette enveloppe chez différents vendeurs et demander 
 
 ### Combien de bouteilles pour 100 personnes ?
 
-Dans notre simulation, 60 adultes concernés et deux services de 10 cl donnent 16 bouteilles de 75 cl. Ce résultat dépend entièrement des hypothèses et ne doit pas être repris comme une règle pour tous les mariages. Ajustez le nombre de personnes, les volumes et les autres boissons avec la coordination de la réception.
+Dans notre simulation, 60 adultes concernés et deux services de 10 cl donnent 16 bouteilles de 75 cl. Ce résultat dépend entièrement des hypothèses et ne doit pas être repris comme une règle pour tous les mariages. Ajustez le nombre de personnes, les volumes et les autres boissons avec la coordination de la réception. Pour tester d’autres hypothèses, le [simulateur de quantités de vin](/outils/calculateur-bouteilles-mariage/) recalcule le total en direct.
 
 ### Faut-il proposer trois couleurs de vin ?
 
