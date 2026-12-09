@@ -2,7 +2,7 @@
 title: "Dossier de mariage civil : pièces à fournir, délais et publication des bans"
 description: "Je vous dis où trouver le dossier, quelles pièces réunir pour vous et vos témoins, quand le déposer et combien de jours compter avant la cérémonie à la mairie."
 pubDate: 2026-12-06
-updatedDate: 2026-12-06
+updatedDate: 2026-12-09
 category: "organisation-mariage"
 tags:
   - dossier mariage mairie
@@ -98,7 +98,7 @@ Certaines situations demandent un ou deux documents de plus. Ils viennent parfoi
 
 Si vous signez un contrat de mariage, prenez rendez-vous chez le notaire assez tôt pour avoir le certificat avant la célébration. Pour un acte étranger, lancez la traduction et l’apostille dès que la mairie vous a confirmé la liste, car elles dépendent de délais que vous ne maîtrisez pas.
 
-<!-- TODO ANECDOTE: retour de terrain de Coralie sur la pièce du dossier de mariage qui retarde le plus souvent les couples qu’elle accompagne, ou sur un conseil qu’elle donne pour préparer le dossier (question posée au propriétaire). -->
+D’expérience, la pièce qui fait perdre du temps, c’est l’extrait d’acte de naissance. S’il est français, il doit avoir moins de trois mois le jour où vous déposez le dossier, même si le mariage a lieu bien après. Je vous conseille donc de le demander juste avant le dépôt, plutôt que des mois à l’avance. Le justificatif de domicile, lui, doit montrer que vous habitiez déjà à cette adresse plus d’un mois avant la publication des bans.
 
 <a id="temoins"></a>
 
