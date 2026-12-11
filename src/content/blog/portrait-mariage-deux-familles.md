@@ -9,6 +9,7 @@ tags:
   - portrait aquarelle
   - cadeau parents mariage
   - cadeau grands-parents
+image: "/images/portrait-mariage-deux-familles-aquarelle.jpg"
 draft: false
 ---
 
