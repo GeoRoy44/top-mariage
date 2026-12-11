@@ -1,0 +1,93 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  url: URL | string;
+}
+
+const { title, description, url } = Astro.props;
+const site = Astro.site ?? new URL('https://top-mariage.fr/');
+const absolute = (path: string) => new URL(path, site).href;
+const pageUrl = new URL(url, site).href;
+const pathname = new URL(pageUrl).pathname;
+const isHome = pathname === '/';
+const pageName = title.replace(/\s*[|–-]\s*Top Mariage\s*$/, '').trim() || title;
+const orgId = absolute('/#organization');
+const websiteId = absolute('/#website');
+
+const pageTypes: Record<string, string> = {
+  '/a-propos/': 'AboutPage',
+  '/devenir-partenaire/': 'ContactPage',
+  '/blog/': 'CollectionPage',
+  '/outils/': 'CollectionPage',
+  '/plan-du-site/': 'CollectionPage',
+  '/organisation-mariage/': 'CollectionPage',
+  '/lieux-mariage/': 'CollectionPage',
+  '/prestataires-mariage/': 'CollectionPage',
+  '/robes-tenues/': 'CollectionPage',
+};
+
+const parentLabels: Record<string, string> = {
+  blog: 'Guides',
+  outils: 'Outils',
+};
+
+const segments = pathname.split('/').filter(Boolean);
+const breadcrumbItems = [{ name: 'Accueil', item: absolute('/') }];
+segments.forEach((segment, index) => {
+  const isLast = index === segments.length - 1;
+  const path = `/${segments.slice(0, index + 1).join('/')}/`;
+  const label = isLast ? pageName : (parentLabels[segment] ?? segment.replace(/-/g, ' '));
+  breadcrumbItems.push({ name: label, item: isLast ? pageUrl : absolute(path) });
+});
+
+const organization = {
+  '@type': 'Organization',
+  '@id': orgId,
+  name: 'Top Mariage',
+  url: absolute('/'),
+  logo: { '@type': 'ImageObject', url: absolute('/favicon.svg') },
+  email: 'contact@top-mariage.fr',
+  founder: { '@type': 'Person', name: 'Coralie Foussard', url: absolute('/a-propos/') },
+};
+
+const website = {
+  '@type': 'WebSite',
+  '@id': websiteId,
+  url: absolute('/'),
+  name: 'Top Mariage',
+  inLanguage: 'fr-FR',
+  publisher: { '@id': orgId },
+};
+
+const webPage: Record<string, unknown> = {
+  '@type': pageTypes[pathname] ?? 'WebPage',
+  '@id': `${pageUrl}#webpage`,
+  url: pageUrl,
+  name: pageName,
+  description,
+  inLanguage: 'fr-FR',
+  isPartOf: { '@id': websiteId },
+  publisher: { '@id': orgId },
+};
+
+const graph: object[] = [organization, website, webPage];
+
+if (!isHome) {
+  webPage.breadcrumb = { '@id': `${pageUrl}#breadcrumb` };
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: breadcrumbItems.map((entry, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: entry.name,
+      item: entry.item,
+    })),
+  });
+}
+
+const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+---
+
+<script type="application/ld+json" set:html={json} />
