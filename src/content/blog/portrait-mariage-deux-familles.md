@@ -54,25 +54,40 @@ Pour un rendu réussi, choisissez des photos nettes, prises de face ou de trois 
 
 ## Questions fréquentes sur le portrait des deux familles
 
-### Quand prendre la photo des deux familles le jour du mariage ?
+<details>
+<summary>Quand prendre la photo des deux familles le jour du mariage ?</summary>
 
 Privilégiez le moment qui suit la cérémonie ou le début du vin d’honneur : les tenues sont impeccables et tout le monde est encore présent. Confiez la liste des groupes à un témoin, qui appellera chacun au bon moment, et placez ce temps de photos dans votre [rétroplanning de mariage](/blog/retroplanning-mariage-md/).
 
-### Comment préparer les photos de famille avec le photographe ?
+</details>
+
+<details>
+<summary>Comment préparer les photos de famille avec le photographe ?</summary>
 
 Remettez-lui la liste des groupes à photographier : les mariés avec chaque famille, puis les deux familles ensemble. Il saura ainsi enchaîner les prises de vue sans faire attendre les invités. Pour choisir un professionnel et poser les bonnes questions sur sa prestation, consultez notre guide sur le [photographe de mariage](/blog/prix-photographe-mariage/).
 
-### Peut-on faire un portrait dessiné sans photo de groupe réussie ?
+</details>
+
+<details>
+<summary>Peut-on faire un portrait dessiné sans photo de groupe réussie ?</summary>
 
 Oui. Un portrait dessiné peut être composé à partir de plusieurs clichés de la journée : chacun y figure avec son plus beau sourire, même s’il n’était pas sur la photo de groupe. Si vous préparez déjà la répartition des invités, votre [plan de table de mariage](/blog/plan-de-table-mariage/) vous aide aussi à repérer qui fait partie de chaque famille.
 
-### Quelles photos choisir pour un portrait de famille à l’aquarelle ?
+</details>
+
+<details>
+<summary>Quelles photos choisir pour un portrait de famille à l’aquarelle ?</summary>
 
 Choisissez des photos nettes, prises de face ou de trois quarts, où les visages sont bien éclairés. Les photos du photographe de mariage sont idéales, mais celles des invités prises au téléphone conviennent souvent très bien.
 
-### À qui offrir le portrait des deux familles ?
+</details>
+
+<details>
+<summary>À qui offrir le portrait des deux familles ?</summary>
 
 Il peut être offert aux parents en remerciement, aux grands-parents, ou à l’occasion du premier anniversaire de mariage (les noces de coton). Pour Noël ou la fête des mères et des pères, il convient aussi s’il n’a pas pu être offert juste après le mariage.
+
+</details>
 
 <script type="application/ld+json">
 {
