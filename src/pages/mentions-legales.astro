@@ -1,9 +1,54 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+
+const contactEmail = 'contact@top-mariage.fr';
+const mailto = `mailto:${contactEmail}`;
 ---
 
-<BaseLayout title="Mentions légales | Top Mariage" description="Mentions légales du site Top Mariage.">
-  <section class="page-hero container"><Breadcrumbs items={[{ label: 'Mentions légales' }]} /><p class="eyebrow">Informations</p><h1>Mentions légales</h1></section>
-  <section class="article-content container"><h2>Éditeur du site</h2><p>Le site Top Mariage est édité par son responsable de publication. Les informations d’identification complètes seront communiquées conformément aux obligations applicables avant toute exploitation commerciale du site.</p><p><small>Contact : <span>contact@top-mariage.fr</span></small></p><h2>Hébergement</h2><p>Le site est hébergé sur l’infrastructure Cloudflare.</p><h2>Propriété intellectuelle</h2><p>Les contenus publiés sur Top Mariage sont protégés par le droit de la propriété intellectuelle. Toute réutilisation nécessite une autorisation préalable, sauf exception légale.</p></section>
+<BaseLayout title="Mentions légales | Top Mariage" description="Mentions légales de Top Mariage : éditeur, hébergement, portée des contenus, propriété intellectuelle, liens, partenariats et droit applicable.">
+  <section class="page-hero container">
+    <Breadcrumbs items={[{ label: 'Mentions légales' }]} />
+    <p class="eyebrow">Informations</p>
+    <h1>Mentions légales</h1>
+    <p class="lead">Cette page rassemble les informations sur l’édition du site, le fonctionnement de ses contenus et les règles qui encadrent leur utilisation.</p>
+  </section>
+
+  <section class="article-content container">
+    <h2>Édition du site</h2>
+    <p>Top Mariage est un média éditorial informatif consacré à l’organisation du mariage. Le site est édité par son responsable de publication. Les informations d’identification complètes seront communiquées conformément aux obligations applicables avant toute exploitation commerciale du site.</p>
+    <p>Toute demande, question ou remarque peut être adressée à l’adresse <a href={mailto}>{contactEmail}</a>.</p>
+
+    <h2>Hébergement</h2>
+    <p>Le site utilise l’infrastructure de Cloudflare et son réseau de distribution de contenus pour héberger et diffuser ses pages.</p>
+
+    <h2>Portée des contenus</h2>
+    <p>Les contenus publiés sur Top Mariage donnent des informations générales pour aider les couples à préparer leur mariage. Ils ne constituent ni un conseil juridique, ni un conseil financier, ni un conseil professionnel personnalisé. Aucun résultat n’est garanti.</p>
+    <p>Les prix, les délais, les démarches administratives et les conditions de service peuvent évoluer. Lorsqu’un chiffre ou une règle est cité, il correspond à la date de la source mentionnée dans l’article. Devis, contrats, assurances et disponibilités restent à vérifier, et les conditions d’une réservation sont à confirmer directement avec le professionnel concerné ou l’administration compétente.</p>
+
+    <h2>Sélections et comparatifs</h2>
+    <p>Les sélections de prestataires et les pistes proposées relevent d’un choix éditorial. Elles ne constituent pas un classement officiel et ne garantissent ni la qualité, ni la disponibilité, ni le tarif d’une prestation.</p>
+
+    <h2>Correction et signalement</h2>
+    <p>Une information vous semble inexacte, datée ou incomplète ? Écrivez-nous à <a href={mailto}>{contactEmail}</a> en indiquant la page concernée. Les informations signalées sont examinées, puis corrigées lorsque cela est justifié.</p>
+
+    <h2>Propriété intellectuelle</h2>
+    <p>Les textes, éléments graphiques, illustrations originales, contenus éditoriaux et la structure du site sont protégés par le droit de la propriété intellectuelle. Toute reproduction, représentation ou réutilisation nécessite une autorisation préalable, sauf exception prévue par la loi.</p>
+    <p>Certaines illustrations proviennent de banques d’images ou de tiers ; leur source est alors indiquée. Une reproduction non autorisée peut engager la responsabilité de son auteur.</p>
+
+    <h2>Liens et partenariats</h2>
+    <p>Le site peut contenir des liens vers des sites externes, des liens affiliés ou des contenus sponsorisés. Les liens affiliés et les contenus sponsorisés sont identifiés lorsqu’ils existent. Un partenariat ne donne droit à aucune promesse de visibilité ou de classement.</p>
+    <p>L’éditeur ne contrôle pas le contenu des sites externes et n’est pas responsable de leurs informations, de leurs services ou de leur disponibilité. Pour proposer une collaboration, consultez la page <a href="/devenir-partenaire/">Devenir partenaire</a>.</p>
+
+    <h2>Données personnelles</h2>
+    <p>Les informations relatives à la collecte et au traitement des données personnelles, ainsi qu’à l’exercice de vos droits, figurent dans la <a href="/politique-confidentialite/">politique de confidentialité</a>.</p>
+
+    <h2>Contenus relatifs à l’alcool</h2>
+    <p>Les contenus évoquant des boissons alcoolisées sont destinés aux personnes majeures et s’inscrivent dans une démarche de consommation responsable. L’abus d’alcool est dangereux pour la santé ; à consommer avec modération.</p>
+
+    <h2>Droit applicable</h2>
+    <p>Le droit français s’applique à ces mentions, sous réserve des règles impératives applicables. Les questions relatives à cette page peuvent être transmises <a href={mailto}>par courriel</a>.</p>
+
+    <p><small>Dernière mise à jour : <time datetime="2026-12-12">12 décembre 2026</time>.</small></p>
+  </section>
 </BaseLayout>
