@@ -170,5 +170,9 @@
   "/blog/theme-mariage/": {
     "title": "Thème de mariage : méthode et 30 idées | Top Mariage",
     "description": "Comment trouver un thème qui vous ressemble : partir du lieu, de la saison et de votre histoire, le résumer en trois couleurs, puis 30 idées classées."
+  },
+  "/blog/temoins-mariage/": {
+    "title": "Nombre de témoins mariage : règles et rôle | Top Mariage",
+    "description": "Deux témoins au moins, quatre au plus : qui peut être témoin à la mairie, ce que le dossier demande sur eux, leur rôle le jour J et que faire sans témoin."
   }
 }
