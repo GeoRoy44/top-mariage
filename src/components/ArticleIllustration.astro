@@ -5,8 +5,9 @@ interface Props {
   slug: string;
   title: string;
   image?: string;
+  credit?: string;
 }
-const { slug, title, image: articleImage } = Astro.props;
+const { slug, title, image: articleImage, credit } = Astro.props;
 const keywords: Record<string, string> = {
   'budget-mariage-100-personnes-md': 'Budget mariage 100 personnes',
   'budget-mariage-200-personnes-md': 'Budget mariage 200 personnes',
@@ -64,6 +65,7 @@ const illustration = articleImage
     referrerpolicy="no-referrer"
   />
   {articleImage ? (
+    credit ? <figcaption>{credit}.</figcaption> :
     isLocal && <figcaption>Cette image ne représente pas une réalisation des prestataires cités ni un lieu identifié dans la ville.</figcaption>
   ) : (
     <figcaption>

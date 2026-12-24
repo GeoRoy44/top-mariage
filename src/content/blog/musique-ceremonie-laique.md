@@ -8,7 +8,8 @@ tags:
   - cérémonie laïque
   - bande-son mariage
   - musique entrée mariés
-image: "/images/musique-ceremonie-laique.jpg"
+image: "/images/musique-ceremonie-laique.webp"
+imageCredit: "Image générée par intelligence artificielle (ChatGPT, OpenAI), création originale, sans banque d’images"
 draft: false
 ---
 
