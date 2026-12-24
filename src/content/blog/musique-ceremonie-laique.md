@@ -8,6 +8,7 @@ tags:
   - cérémonie laïque
   - bande-son mariage
   - musique entrée mariés
+image: "/images/musique-ceremonie-laique.jpg"
 draft: false
 ---
 
@@ -36,3 +37,5 @@ En plein air, le vent et les conversations avalent une partie du son : placez l�
 ## Faire un dernier test d’écoute
 
 Relisez le déroulé à voix haute en lançant chaque morceau à sa place. Vous entendrez tout de suite si deux titres se ressemblent trop, si une transition tombe à plat ou si les paroles disent autre chose que ce que vous pensiez. Gardez enfin un titre de réserve : il sert quand un moment s’étire, et personne ne saura qu’il n’était pas prévu.
+
+*Source des images : image générée par intelligence artificielle (ChatGPT, OpenAI), création originale, sans banque d’images.*
