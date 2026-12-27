@@ -2,6 +2,7 @@
 title: "Musique de cérémonie laïque : préparer une bande-son qui suit votre récit"
 description: "Musique de cérémonie laïque : partir du déroulé, prévoir les durées, désigner qui lance la musique, penser au lieu et faire un dernier test d’écoute."
 pubDate: 2026-12-24
+updatedDate: 2026-12-27
 category: "organisation-mariage"
 tags:
   - musique cérémonie laïque
@@ -17,7 +18,7 @@ Une [cérémonie laïque](/blog/ceremonie-laique/) n’a pas de déroulé impos�
 
 ## Partir du déroulé, pas de la liste de titres
 
-Pour [choisir la musique d’une cérémonie laïque](https://clairekmy.com/index.php/2026/04/30/musique-pour-ceremonie-laique-comment-choisir-les-bons-morceaux-pour-chaque-moment-de-votre-mariage/), commencez par écrire le déroulé de la cérémonie, moment par moment, avec la personne qui officie. L’arrivée des invités, l’entrée, un rituel, l’échange des vœux et la sortie n’appellent pas la même couleur.
+Pour [choisir la musique d’une cérémonie laïque](https://clairekmy.com/index.php/2026/04/30/musique-pour-ceremonie-laique-comment-choisir-les-bons-morceaux-pour-chaque-moment-de-votre-mariage/), commencez par écrire le déroulé de la cérémonie, moment par moment, avec la personne qui officie. L’arrivée des invités, l’entrée, un rituel, l’[échange des vœux](/blog/voeux-de-mariage/) et la sortie n’appellent pas la même couleur.
 
 Notez ensuite, pour chaque moment, si la musique est au premier plan ou en fond. Au premier plan, le morceau porte l’émotion à lui seul : l’entrée ou la sortie. En fond, il accompagne un geste sans couvrir les voix : un rituel ou la remise des alliances.
 
