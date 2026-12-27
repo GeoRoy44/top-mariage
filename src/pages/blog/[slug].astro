@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import BudgetCalculator from '../../components/BudgetCalculator.astro';
+import DjQuoteComparator from '../../components/DjQuoteComparator.astro';
 import ArticleIllustration from '../../components/ArticleIllustration.astro';
 import ArticleAuthor from '../../components/ArticleAuthor.astro';
 
@@ -23,7 +24,7 @@ const budgetMetadata = `${post.slug} ${post.data.title} ${post.data.description}
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
   .toLowerCase();
-const showBudgetCalculator = /budget|pas[\s-]+cher|tarifs?|prix|econom/.test(budgetMetadata);
+const showBudgetCalculator = /budget|pas[\s-]+cher|tarifs?|prix|econom/.test(budgetMetadata) && post.slug !== 'dj-mariage';
 const hasEmbeddedCalculator = /<BudgetCalculator\b/.test(post.body ?? '');
 const categoryLabels: Record<typeof post.data.category, string> = {
   'organisation-mariage': 'Organisation du mariage',
@@ -53,6 +54,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
       </div>
     )}
     <div class="article-content container"><Content /></div>
+    {post.slug === 'dj-mariage' && <div class="container article-tool"><DjQuoteComparator /></div>}
     <ArticleAuthor />
   </article>
   {related.length > 0 && <section class="section section--soft"><div class="container"><div class="section-heading"><div><p class="eyebrow">À lire aussi</p><h2>Dans la même thématique</h2></div></div><div class="card-grid">{related.map((article) => <ArticleCard article={article} />)}</div></div></section>}
