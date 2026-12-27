@@ -79,6 +79,46 @@ Voici ce que disent les principales sources, consultées le 27 décembre 2026 :
 
 Les écarts viennent surtout de ce que chaque source mesure : une soirée seule ou le cocktail, le dîner et la soirée, un tarif TTC ou non précisé, un prix moyen ou un tarif de départ. Ne comparez donc jamais deux montants sans vérifier leur périmètre.
 
+<figure>
+<svg viewBox="0 0 720 300" role="img" aria-labelledby="dj-prix-titre dj-prix-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="dj-prix-titre">Fourchettes de prix d’un DJ de mariage selon six sources</title>
+<desc id="dj-prix-desc">Le Mag de la Conso : 900 à 1 500 €. Mon évènement privé : 800 à 1 500 €. EstimEvent : 960 à 1 440 €. NUPLY : 800 à 2 500 €. TonMariage : 600 à 1 100 € (moitié centrale des tarifs de départ). Quel DJ : 600 à 900 €.</desc>
+<rect x="363.6" y="34" width="134.4" height="236" fill="#E8F0F7"/>
+<text x="363.6" y="26" font-size="13" fill="#302B32">Repère le plus fréquent : 800 à 1 500 €</text>
+<line x1="210" y1="34" x2="210" y2="270" stroke="#E6E1E6"/>
+<line x1="306" y1="34" x2="306" y2="270" stroke="#E6E1E6"/>
+<line x1="402" y1="34" x2="402" y2="270" stroke="#E6E1E6"/>
+<line x1="498" y1="34" x2="498" y2="270" stroke="#E6E1E6"/>
+<line x1="594" y1="34" x2="594" y2="270" stroke="#E6E1E6"/>
+<line x1="690" y1="34" x2="690" y2="270" stroke="#E6E1E6"/>
+<text x="10" y="67" font-size="15" fill="#302B32">Le Mag de la Conso</text>
+<rect x="382.8" y="52" width="115.2" height="20" rx="4" fill="#74364C"/>
+<text x="506" y="67" font-size="14" fill="#302B32">900–1 500 €</text>
+<text x="10" y="105" font-size="15" fill="#302B32">Mon évènement privé</text>
+<rect x="363.6" y="90" width="134.4" height="20" rx="4" fill="#74364C"/>
+<text x="506" y="105" font-size="14" fill="#302B32">800–1 500 €</text>
+<text x="10" y="143" font-size="15" fill="#302B32">EstimEvent</text>
+<rect x="394.3" y="128" width="92.2" height="20" rx="4" fill="#74364C"/>
+<text x="494" y="143" font-size="14" fill="#302B32">960–1 440 €</text>
+<text x="10" y="181" font-size="15" fill="#302B32">NUPLY</text>
+<rect x="363.6" y="166" width="326.4" height="20" rx="4" fill="#74364C"/>
+<text x="372" y="181" font-size="14" fill="#FFFFFF">800–2 500 €</text>
+<text x="10" y="219" font-size="15" fill="#302B32">TonMariage</text>
+<rect x="325.2" y="204" width="96" height="20" rx="4" fill="#74364C"/>
+<text x="429" y="219" font-size="14" fill="#302B32">600–1 100 €</text>
+<text x="10" y="257" font-size="15" fill="#302B32">Quel DJ</text>
+<rect x="325.2" y="242" width="57.6" height="20" rx="4" fill="#74364C"/>
+<text x="391" y="257" font-size="14" fill="#302B32">600–900 €</text>
+<text x="210" y="290" font-size="13" text-anchor="middle" fill="#667085">0 €</text>
+<text x="306" y="290" font-size="13" text-anchor="middle" fill="#667085">500 €</text>
+<text x="402" y="290" font-size="13" text-anchor="middle" fill="#667085">1 000 €</text>
+<text x="498" y="290" font-size="13" text-anchor="middle" fill="#667085">1 500 €</text>
+<text x="594" y="290" font-size="13" text-anchor="middle" fill="#667085">2 000 €</text>
+<text x="690" y="290" font-size="13" text-anchor="middle" fill="#667085">2 500 €</text>
+</svg>
+<figcaption>Fourchettes de prix d’un DJ de mariage publiées par six sources, consultées le 27 décembre 2026. Les périmètres diffèrent : TonMariage affiche la moitié centrale des tarifs de départ, les autres des fourchettes de prix. Sources : <a href="https://lemagdelaconso.ouest-france.fr/dossier-2672-combien-coute-disc-jockey-mariage-fete-privee.html" target="_blank" rel="noopener noreferrer">Le Mag de la Conso</a>, <a href="https://www.mon-evenement-prive.com/guide/mariage/animation-musicale/combien-coute-dj-mariage" target="_blank" rel="noopener noreferrer">Mon évènement privé</a>, <a href="https://www.nuply.fr/prix/dj" target="_blank" rel="noopener noreferrer">NUPLY</a> et <a href="https://tonmariage.fr/prix/dj-mariage" target="_blank" rel="noopener noreferrer">TonMariage</a>. Graphique original de Top Mariage.</figcaption>
+</figure>
+
 > **Le saviez-vous ?** Un devis à 900 € peut ne couvrir que la soirée dansante de 22 h à 2 h, alors qu’un devis à 1 200 € inclut parfois le vin d’honneur, le dîner en fond sonore, la soirée et l’installation, d’après Mon évènement privé.
 
 ### Ce qui fait varier le prix
