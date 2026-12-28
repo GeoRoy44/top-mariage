@@ -1,7 +1,7 @@
 ---
 title: "Tenue invitée mariage : que porter selon la saison"
 description: "Tenue invitée mariage : robe, pantalon ou combinaison, tenue invité homme, saison, mairie, église ou champêtre, couleurs à éviter et FAQ."
-pubDate: 2027-01-12
+pubDate: 2026-12-28
 category: "robes-tenues"
 tags:
   - tenue invitée mariage
@@ -9,7 +9,7 @@ tags:
   - tenue invitée mariage hiver
   - tenue invitée mariage pantalon
   - dress code mariage
-draft: true
+draft: false
 ---
 
 Pour choisir sa tenue d'invité à un mariage, on suit quatre repères : le dress code du faire-part, la saison et le lieu, l'absence de blanc, et le confort de la cérémonie à la dernière danse. Cet article vous donne les repères pour une femme comme pour un homme, avec des tableaux par saison et par type de mariage. Si vous êtes les mariés, la [tenue de mariage civil](/blog/tenue-mariage-civil/) et le [texte du faire-part](/blog/texte-faire-part-mariage/) vous aideront à annoncer le dress code à vos proches.
