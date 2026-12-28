@@ -1,4 +1,23 @@
 ---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
+interface Props {
+  slug?: string;
+}
+const { slug = '' } = Astro.props;
+
+const portraitCandidates = [
+  '/images/coralie-foussard-top-mariage-405.webp',
+  '/images/coralie-foussard-portrait-2.webp',
+  '/images/coralie-foussard-portrait-3.webp',
+  '/images/coralie-foussard-portrait-4.webp',
+  '/images/coralie-foussard-portrait-5.webp',
+];
+const portraits = portraitCandidates.filter((src, index) => index === 0 || existsSync(join(process.cwd(), 'public', src)));
+const portraitIndex = [...slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) % portraits.length;
+const portrait = portraits[portraitIndex];
+
 const socials = [
   {
     name: 'LinkedIn',
@@ -22,7 +41,7 @@ const socials = [
   <div class="article-author__card">
     <img
       class="article-author__portrait"
-      src="/images/coralie-foussard-top-mariage-405.webp"
+      src={portrait}
       alt="Coralie Foussard, créatrice de Top Mariage"
       width="405"
       height="407"
