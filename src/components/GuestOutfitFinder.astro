@@ -1,0 +1,336 @@
+---
+const groups = [
+  {
+    name: 'profile',
+    legend: 'Pour qui ?',
+    options: [
+      { value: 'femme', label: 'Une tenue de femme' },
+      { value: 'homme', label: 'Une tenue d’homme' },
+    ],
+  },
+  {
+    name: 'code',
+    legend: 'Que dit le faire-part ?',
+    options: [
+      { value: 'soiree', label: 'Tenue de soirée, black tie' },
+      { value: 'cocktail', label: 'Cocktail' },
+      { value: 'ville', label: 'Tenue de ville' },
+      { value: 'champetre', label: 'Champêtre, décontracté' },
+      { value: 'aucune', label: 'Aucune mention' },
+    ],
+  },
+  {
+    name: 'season',
+    legend: 'Quelle saison ?',
+    options: [
+      { value: 'ete', label: 'Printemps, été' },
+      { value: 'automne', label: 'Automne' },
+      { value: 'hiver', label: 'Hiver' },
+    ],
+  },
+  {
+    name: 'place',
+    legend: 'Quel lieu ? (facultatif)',
+    options: [
+      { value: 'mairie', label: 'Mairie' },
+      { value: 'eglise', label: 'Église' },
+      { value: 'exterieur', label: 'Jardin, domaine' },
+      { value: 'salle', label: 'Salle, château' },
+    ],
+  },
+];
+---
+
+<section class="guest-finder" aria-labelledby="guest-finder-title">
+  <div class="guest-finder__header">
+    <p class="eyebrow">Outil gratuit</p>
+    <h2 id="guest-finder-title">Trouvez votre tenue d’invité en 30 secondes</h2>
+    <p>Répondez à trois questions pour obtenir la pièce, les matières et les chaussures qui conviennent. Aucune donnée n’est envoyée : tout reste dans votre navigateur.</p>
+  </div>
+
+  <div class="guest-finder__form">
+    {groups.map((group) => (
+      <fieldset class="guest-finder__group">
+        <legend>{group.legend}</legend>
+        <div class="guest-finder__options">
+          {group.options.map((option) => (
+            <label class="guest-finder__option">
+              <input type="radio" name={group.name} value={option.value} />
+              <span>{option.label}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    ))}
+    <label class="guest-finder__rain">
+      <input type="checkbox" name="rain" />
+      <span>Il risque de pleuvoir</span>
+    </label>
+  </div>
+
+  <div class="guest-finder__result" aria-live="polite">
+    <div id="guest-finder-results">
+      <p class="guest-finder__empty">Choisissez la tenue, la mention du faire-part et la saison pour voir vos conseils.</p>
+    </div>
+    <div class="guest-finder__actions">
+      <button type="button" id="guest-finder-copy" disabled>Copier ma checklist</button>
+      <button type="button" id="guest-finder-reset" class="guest-finder__ghost">Tout effacer</button>
+      <p id="guest-finder-status" role="status"></p>
+    </div>
+    <p class="guest-finder__note">Repères indicatifs tirés de guides de style : le faire-part du couple prime toujours. En cas de doute, demandez à un témoin.</p>
+  </div>
+</section>
+
+<script>
+  type Dict = Record<string, string>;
+
+  const labels: Record<string, Dict> = {
+    code: {
+      soiree: 'tenue de soirée',
+      cocktail: 'cocktail',
+      ville: 'tenue de ville',
+      champetre: 'champêtre',
+      aucune: 'sans mention',
+    },
+    season: { ete: 'printemps, été', automne: 'automne', hiver: 'hiver' },
+  };
+
+  const outfit: Record<string, Dict> = {
+    femme: {
+      soiree: 'Robe longue, ou robe midi très habillée.',
+      cocktail: 'Robe midi, combinaison chic ou tailleur-pantalon.',
+      ville: 'Robe midi, tailleur ou combinaison.',
+      champetre: 'Robe fluide midi ou longue, ou pantalon fluide avec une blouse.',
+      aucune: 'Tenue de ville habillée : robe midi, tailleur ou combinaison.',
+    },
+    homme: {
+      soiree: 'Smoking, chemise blanche, nœud papillon.',
+      cocktail: 'Costume foncé, chemise claire, cravate selon l’ambiance.',
+      ville: 'Costume bleu marine ou gris, chemise claire, cravate.',
+      champetre: 'Costume léger sans cravate, ou blazer et chino.',
+      aucune: 'Costume bleu marine ou gris, chemise claire, cravate.',
+    },
+  };
+
+  const fabrics: Record<string, Dict> = {
+    femme: {
+      ete: 'Lin, coton ou soie légère, tons clairs ou pastels.',
+      automne: 'Velours, satin ou crêpe, couleurs profondes (bordeaux, prune, vert forêt).',
+      hiver: 'Velours, crêpe ou laine fine, manches longues, collants opaques.',
+    },
+    homme: {
+      ete: 'Lin, coton ou laine légère, non doublé.',
+      automne: 'Laine plus épaisse, flanelle ou tweed.',
+      hiver: 'Laine, flanelle ou tweed, avec un pull fin sous la veste.',
+    },
+  };
+
+  const layer: Dict = {
+    ete: 'Un châle léger ou une veste fine pour la soirée.',
+    automne: 'Un manteau en laine.',
+    hiver: 'Un manteau long et habillé : la tenue doit rester élégante une fois le manteau retiré.',
+  };
+
+  const shoesWomen: Dict = {
+    mairie: 'Chaussures stables : les photos se font souvent sur un parvis pavé.',
+    eglise: 'Chaussures sobres et stables.',
+    exterieur: 'Talon bloc, compensé ou plat : un talon fin s’enfonce dans l’herbe et le gravier.',
+    salle: 'Talons classiques possibles ; glissez des ballerines dans le sac pour danser.',
+    none: 'Adaptez le talon au sol, et prévoyez une paire plate pour danser.',
+  };
+
+  const shoesMen: Dict = {
+    soiree: 'Richelieus noires.',
+    champetre: 'Derbies ou mocassins en cuir.',
+    other: 'Richelieus ou derbies en cuir, noires ou marron foncé ; la ceinture reprend la couleur des chaussures.',
+  };
+
+  const placeNotes: Record<string, Dict> = {
+    femme: {
+      mairie: 'Une robe courte ou midi convient en journée ; prévoyez une veste.',
+      eglise: 'Épaules couvertes et décolleté discret : prenez une étole ou une veste.',
+      exterieur: 'Prévoyez un châle pour la soirée.',
+      salle: 'Une robe longue ou midi habillée est parfaite en soirée.',
+    },
+    homme: {
+      mairie: 'Une veste suffit en journée ; la cravate dépend de la mention.',
+      eglise: 'Évitez les tenues de plage ou trop décontractées.',
+      exterieur: 'Choisissez une semelle stable pour l’herbe et le gravier.',
+      salle: 'Gardez la veste pour la cérémonie, retirez-la pour danser.',
+    },
+  };
+
+  function initGuestFinder() {
+    const root = document.querySelector<HTMLElement>('.guest-finder');
+    if (!root || root.dataset.initialized === 'true') return;
+    const resultsNode = root.querySelector<HTMLElement>('#guest-finder-results');
+    const copyNode = root.querySelector<HTMLButtonElement>('#guest-finder-copy');
+    const resetNode = root.querySelector<HTMLButtonElement>('#guest-finder-reset');
+    const statusNode = root.querySelector<HTMLElement>('#guest-finder-status');
+    if (!resultsNode || !copyNode || !resetNode || !statusNode) return;
+
+    const finder: HTMLElement = root;
+    const results: HTMLElement = resultsNode;
+    const copyButton: HTMLButtonElement = copyNode;
+    const resetButton: HTMLButtonElement = resetNode;
+    const status: HTMLElement = statusNode;
+    finder.dataset.initialized = 'true';
+    let summaryText = '';
+
+    function selected(name: string) {
+      return finder.querySelector<HTMLInputElement>(`input[name="${name}"]:checked`)?.value ?? '';
+    }
+
+    function make(tag: string, className?: string, text?: string) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function update() {
+      const profile = selected('profile');
+      const code = selected('code');
+      const season = selected('season');
+      const place = selected('place');
+      const rain = finder.querySelector<HTMLInputElement>('input[name="rain"]')?.checked ?? false;
+      status.textContent = '';
+
+      if (!profile || !code || !season) {
+        results.replaceChildren(make('p', 'guest-finder__empty', 'Choisissez la tenue, la mention du faire-part et la saison pour voir vos conseils.'));
+        summaryText = '';
+        copyButton.disabled = true;
+        return;
+      }
+
+      const isWoman = profile === 'femme';
+      const sections: Array<{ title: string; items: string[] }> = [];
+
+      sections.push({ title: 'Votre tenue', items: [outfit[profile][code]] });
+      sections.push({ title: 'Matières et couleurs', items: [fabrics[profile][season]] });
+
+      const shoes: string[] = [];
+      if (isWoman) {
+        shoes.push(shoesWomen[place || 'none']);
+      } else {
+        shoes.push(shoesMen[code] ?? shoesMen.other);
+      }
+      if (rain) shoes.push('Pluie : chaussures fermées et antidérapantes, et une veste ou un trench déperlant.');
+      sections.push({ title: 'Chaussures', items: shoes });
+
+      const extras = [layer[season]];
+      if (place) extras.push(placeNotes[profile][place]);
+      sections.push({ title: 'À prévoir en plus', items: extras });
+
+      const avoid = ['Le blanc, l’ivoire, le crème et le champagne, réservés aux mariés.'];
+      if (['ville', 'champetre', 'aucune'].includes(code)) avoid.push('Le noir intégral, surtout en journée.');
+      if (isWoman && place === 'exterieur') avoid.push('Les talons aiguilles.');
+      if (!isWoman && season === 'hiver') avoid.push('Le lin, qui reste une matière d’été.');
+      if (season === 'ete') avoid.push('Les matières épaisses et les couleurs trop sombres.');
+      avoid.push('Les couleurs portées par les demoiselles d’honneur : demandez au couple.');
+      sections.push({ title: 'À éviter', items: avoid });
+
+      const nodes: HTMLElement[] = [];
+      const head = make('p', 'guest-finder__summary', `${isWoman ? 'Femme' : 'Homme'} · ${labels.code[code]} · ${labels.season[season]}`);
+      nodes.push(head);
+      const grid = make('div', 'guest-finder__cards');
+      const lines: string[] = [`Ma tenue d’invité (${isWoman ? 'femme' : 'homme'}, ${labels.code[code]}, ${labels.season[season]})`];
+      sections.forEach((section) => {
+        const card = make('article', 'guest-finder__card');
+        card.append(make('h3', undefined, section.title));
+        const list = make('ul');
+        lines.push('', `${section.title} :`);
+        section.items.forEach((item) => {
+          list.append(make('li', undefined, item));
+          lines.push(`- ${item}`);
+        });
+        card.append(list);
+        grid.append(card);
+      });
+      nodes.push(grid);
+      results.replaceChildren(...nodes);
+      summaryText = lines.join('\n');
+      copyButton.disabled = false;
+    }
+
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(summaryText);
+        status.textContent = 'Checklist copiée.';
+      } catch {
+        status.textContent = 'La copie a échoué : sélectionnez le texte manuellement.';
+      }
+    });
+
+    resetButton.addEventListener('click', () => {
+      finder.querySelectorAll<HTMLInputElement>('input').forEach((input) => {
+        input.checked = false;
+      });
+      update();
+    });
+
+    finder.addEventListener('change', update);
+    update();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initGuestFinder, { once: true });
+  } else {
+    initGuestFinder();
+  }
+</script>
+
+<style>
+  .guest-finder {
+    --ink: #302b32;
+    --muted: #667085;
+    --line: #e6e1e6;
+    --soft: #f8f4f6;
+    --accent: #74364c;
+    --pale: #e8f0f7;
+    display: grid;
+    gap: 1.6rem;
+    max-width: 1080px;
+    margin: 2rem auto;
+    padding: clamp(1.2rem, 4vw, 2.6rem);
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 18px 45px rgba(48, 43, 50, 0.08);
+  }
+  .guest-finder__header { max-width: 680px; }
+  .guest-finder__header .eyebrow { margin: 0 0 .45rem; color: var(--accent); font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .guest-finder h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; }
+  .guest-finder__header > p:last-child { margin: .8rem 0 0; color: var(--muted); line-height: 1.6; }
+  .guest-finder__form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .guest-finder__group { min-width: 0; margin: 0; padding: 1rem; background: var(--soft); border: 1px solid var(--line); border-radius: 16px; }
+  .guest-finder__group legend { padding: 0 .4rem; font-size: .88rem; font-weight: 800; color: var(--accent); }
+  .guest-finder__options { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .guest-finder__option { position: relative; cursor: pointer; }
+  .guest-finder__option input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .guest-finder__option span { display: inline-block; padding: .5rem .85rem; font-size: .88rem; background: #fff; border: 1px solid var(--line); border-radius: 999px; transition: background-color .15s, color .15s, border-color .15s; }
+  .guest-finder__option input:checked + span { color: #fff; background: var(--accent); border-color: var(--accent); }
+  .guest-finder__option input:focus-visible + span,
+  .guest-finder__rain input:focus-visible,
+  .guest-finder__actions button:focus-visible { outline: 3px solid rgba(116, 54, 76, .35); outline-offset: 2px; }
+  .guest-finder__rain { display: flex; align-items: center; gap: .55rem; grid-column: 1 / -1; font-size: .9rem; cursor: pointer; }
+  .guest-finder__rain input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--accent); }
+  .guest-finder__result { display: grid; gap: 1rem; padding: clamp(1rem, 3vw, 1.6rem); background: var(--pale); border-radius: 18px; }
+  .guest-finder__summary { margin: 0; font-size: .85rem; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+  .guest-finder__cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; }
+  .guest-finder__card { padding: 1rem; background: #fff; border-radius: 14px; }
+  .guest-finder__card h3 { margin: 0 0 .5rem; font-size: 1rem; }
+  .guest-finder__card ul { display: grid; gap: .35rem; margin: 0; padding-left: 1.1rem; font-size: .9rem; line-height: 1.5; }
+  .guest-finder__empty, .guest-finder__note { margin: 0; font-size: .88rem; line-height: 1.55; }
+  .guest-finder__note { color: var(--muted); }
+  .guest-finder__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+  .guest-finder__actions button { padding: .65rem 1.1rem; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 999px; cursor: pointer; }
+  .guest-finder__actions button.guest-finder__ghost { color: var(--accent); background: transparent; border: 1px solid var(--accent); }
+  .guest-finder__actions button:disabled { opacity: .45; cursor: not-allowed; }
+  .guest-finder__actions p { margin: 0; font-size: .85rem; }
+  @media (max-width: 860px) {
+    .guest-finder { margin: 1.2rem auto; border-radius: 18px; }
+    .guest-finder__form { grid-template-columns: 1fr; }
+  }
+</style>

@@ -5,6 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import BudgetCalculator from '../../components/BudgetCalculator.astro';
 import DjQuoteComparator from '../../components/DjQuoteComparator.astro';
+import GuestOutfitFinder from '../../components/GuestOutfitFinder.astro';
 import ArticleIllustration from '../../components/ArticleIllustration.astro';
 import ArticleAuthor from '../../components/ArticleAuthor.astro';
 
@@ -48,6 +49,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
       <p class="article-meta">Publié le <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</time>{post.data.updatedDate && <> · Mis à jour le <time datetime={post.data.updatedDate.toISOString()}>{post.data.updatedDate.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}</time></>}</p>
     </header>
     <ArticleIllustration slug={post.slug} title={post.data.title} image={post.data.image} credit={post.data.imageCredit} />
+    {post.slug === 'tenue-invitee-mariage' && <div class="container article-tool"><GuestOutfitFinder /></div>}
     {showBudgetCalculator && (
       <div class="container article-budget-tool" data-article-budget-tool>
         {!hasEmbeddedCalculator && <BudgetCalculator initialGuests={post.data.budgetCalculatorGuests} />}
