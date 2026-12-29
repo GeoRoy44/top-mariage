@@ -310,6 +310,8 @@ Si votre traiteur doit connaître les allergies ou les régimes alimentaires, aj
 
 D’ailleurs, la réponse attendue ne concerne pas seulement le nombre de couverts. Elle vous aide aussi à organiser les hébergements, les navettes, les places à table et le rythme de la réception. Pour garder une vue claire sur les échéances et les relances, vous pourrez aussi [suivre un rétroplanning de mariage mois par mois](/blog/retroplanning-mariage-md/).
 
+Reste à choisir la date elle-même. Je vous conseille de la fixer 2 à 3 semaines avant celle où votre traiteur veut le chiffre définitif, soit 6 à 8 semaines avant le mariage. Ne calez pas la réponse sur la date du traiteur sans marge : il vous faut le temps de relancer. Les repères varient selon les sources : Mille Mercis indique 4 à 6 semaines avant le mariage, Au Papier de Rêve 6 à 8 semaines. Quant au traiteur, la Bastide du Cauron réclame le chiffre entre 48 h et 1 mois avant la réception. Cette marge de 2 à 3 semaines est ma propre synthèse de ces repères, et elle laisse la place aux relances décrites juste après.
+
 ### Relancer les invités qui n’ont pas répondu
 
 Même avec une date limite bien visible, quelques invités risquent de la laisser passer. Je vous conseille de les relancer par écrit en deux temps, puis de prendre votre téléphone :
