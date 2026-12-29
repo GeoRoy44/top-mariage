@@ -161,6 +161,8 @@ Pour chaque proposition, vérifiez :
 
 Dans les mariages que j’ai organisés, les heures supplémentaires et les imprévus ont creusé l’écart entre le prix par personne annoncé et le total final. Avant de signer, faites donc écrire dans le devis l’heure de fin de service comprise dans le forfait (souvent au bout de 6 heures, parfois de 8), le tarif de l’heure supplémentaire par membre du personnel et le nombre de serveurs prévu pour vos 50 invités. La [DGCCRF demande aussi qu’un devis précise](https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Devis) le taux horaire de la main-d’œuvre et les frais de déplacement. Le tarif de l’heure supplémentaire figure rarement sur le premier devis. Je le vois le plus souvent entre 35 et 50 € par heure et par membre du personnel. À 35 € de l’heure, chaque serveur qui reste deux heures de plus ajoute 70 € à la facture.
 
+Pour juger le nombre de serveurs annoncé, les repères publics varient selon le service. Pour un repas servi à table, DC Prestige Event et MyTraiteur comptent 1 serveur pour 25 invités, soit 2 serveurs au minimum pour 50 invités. Pour un buffet, ils comptent 1 serveur pour 30 à 40 invités. Acteur Fête annonce de son côté 3 à 5 serveurs pour un repas assis, selon le standing et le nombre de plats. Ces chiffres sont des repères de professionnels, pas une norme : demandez au traiteur de justifier son effectif.
+
 Si un montant n’est pas chiffré, classez-le comme « à confirmer », pas comme « inclus ». Comparez ensuite le coût complet pour votre réception. Une offre affichée à 65 € par personne peut dépasser une offre à 85 € lorsque les mêmes prestations sont réintégrées.
 
 Reportez les échéances de dégustation, de paiement et de confirmation des convives dans votre [rétroplanning de mariage](https://top-mariage.fr/blog/retroplanning-mariage-md/). Vérifiez aussi la coordination avec le lieu et les autres prestataires dans notre guide de l’[organisation du mariage](https://top-mariage.fr/blog/organisation-mariage/).
@@ -203,6 +205,10 @@ Seulement si le devis le prévoit. Indiquez son nombre de convives, qui peut dif
 ### Les boissons et la vaisselle sont-elles toujours incluses ?
 
 Non. Certains forfaits les comprennent, d’autres les proposent en supplément. Faites préciser les quantités, les références de boissons, la verrerie, le nappage, la reprise et le nettoyage. Le mot « complet » ne remplace pas cette liste.
+
+### Combien de serveurs prévoir pour 50 invités ?
+
+Pour un repas servi à table, DC Prestige Event et MyTraiteur comptent 1 serveur pour 25 invités, soit 2 au minimum pour 50. Pour un buffet, ils comptent 1 serveur pour 30 à 40 invités. Acteur Fête annonce 3 à 5 serveurs pour un repas assis selon le standing et le nombre de plats. Faites écrire l’effectif dans le devis.
 
 ### Quand contacter les traiteurs ?
 
