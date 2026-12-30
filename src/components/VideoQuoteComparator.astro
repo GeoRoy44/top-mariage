@@ -1,0 +1,267 @@
+---
+const inclusions = [
+  { key: 'duree', label: 'Durée de présence écrite', question: 'Quelle est la durée de présence exacte, et à partir de quelle heure commence-t-elle ?' },
+  { key: 'cadreurs', label: 'Nombre de cadreurs précisé', question: 'Combien de cadreurs seront présents le jour J ?' },
+  { key: 'films', label: 'Films livrés détaillés (teaser, film long)', question: 'Quels films sont livrés (teaser, film long) et de quelle durée ?' },
+  { key: 'rushs', label: 'Rushs inclus ou exclus', question: 'Les rushs sont-ils fournis, et sous quelle forme ?' },
+  { key: 'drone', label: 'Drone : inclus ou en option clairement chiffré', question: 'Le drone est-il inclus, et qui gère les démarches réglementaires ?' },
+  { key: 'livraison', label: 'Délai et mode de remise du film', question: 'Sous quel délai et sous quelle forme le film est-il remis ?' },
+  { key: 'musique', label: 'Musique libre de droits ou sous licence', question: 'Quelle musique est utilisée, et puis-je publier le film en ligne ?' },
+  { key: 'image', label: 'Gestion du droit à l’image des invités', question: 'Comment gérez-vous les invités qui ne souhaitent pas apparaître dans le film ?' },
+  { key: 'acompte', label: 'Mot « acompte » ou « arrhes » écrit', question: 'La somme versée à la réservation est-elle un acompte ou des arrhes ?' },
+  { key: 'annulation', label: 'Clause d’annulation lisible', question: 'Que se passe-t-il en cas d’annulation de ma part ou de la vôtre, ou d’empêchement le jour J ?' },
+  { key: 'contrat', label: 'Contrat écrit et assurance', question: 'Pouvez-vous fournir un contrat écrit et une attestation d’assurance professionnelle ?' },
+];
+const slots = [0, 1, 2];
+---
+
+<section class="video-compare" aria-labelledby="video-compare-title">
+  <div class="video-compare__header">
+    <p class="eyebrow">Outil gratuit</p>
+    <h2 id="video-compare-title">Comparez vos devis de vidéaste de mariage</h2>
+    <p>Saisissez jusqu’à trois devis. L’outil calcule le coût par heure de présence et liste les questions à poser avant de signer. Aucune donnée n’est envoyée : tout reste dans votre navigateur.</p>
+    <label class="video-compare__global">
+      <input type="checkbox" id="video-compare-drone" />
+      <span>Je veux le drone : ajouter son option au total</span>
+    </label>
+  </div>
+
+  <div class="video-compare__slots">
+    {slots.map((index) => (
+      <fieldset class="video-compare__slot" data-slot={index}>
+        <legend>Devis {index + 1}</legend>
+        <label class="video-compare__field">
+          <span>Nom du vidéaste (facultatif)</span>
+          <input type="text" data-field="name" maxlength="40" autocomplete="off" />
+        </label>
+        <label class="video-compare__field">
+          <span>Montant TTC (€)</span>
+          <input type="number" data-field="price" min="0" step="10" inputmode="decimal" />
+        </label>
+        <label class="video-compare__field">
+          <span>Durée de présence (heures)</span>
+          <input type="number" data-field="hours" min="0" step="0.5" inputmode="decimal" />
+        </label>
+        <label class="video-compare__field">
+          <span>Durée du film livré (minutes)</span>
+          <input type="number" data-field="film" min="0" step="1" inputmode="decimal" />
+        </label>
+        <label class="video-compare__field">
+          <span>Drone en option (€, 0 si inclus)</span>
+          <input type="number" data-field="drone" min="0" step="10" inputmode="decimal" />
+        </label>
+        <div class="video-compare__checks">
+          <p>Ce que le devis confirme par écrit</p>
+          {inclusions.map((item) => (
+            <label class="video-compare__check">
+              <input type="checkbox" data-key={item.key} data-label={item.label} data-question={item.question} />
+              <span>{item.label}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    ))}
+  </div>
+
+  <div class="video-compare__result" aria-live="polite">
+    <div id="video-compare-results">
+      <p class="video-compare__empty">Saisissez au moins un montant pour voir la comparaison.</p>
+    </div>
+    <div class="video-compare__actions">
+      <button type="button" id="video-compare-copy" disabled>Copier les questions à poser</button>
+      <p id="video-compare-status" role="status"></p>
+    </div>
+    <p class="video-compare__note">Outil indicatif : il ne contient aucun tarif de référence. Un devis moins cher par heure n’est pas forcément le plus complet.</p>
+  </div>
+</section>
+
+<script>
+  function initVideoComparator() {
+    const root = document.querySelector<HTMLElement>('.video-compare');
+    if (!root || root.dataset.initialized === 'true') return;
+
+    const resultsNode = root.querySelector<HTMLElement>('#video-compare-results');
+    const copyNode = root.querySelector<HTMLButtonElement>('#video-compare-copy');
+    const statusNode = root.querySelector<HTMLElement>('#video-compare-status');
+    const droneNode = root.querySelector<HTMLInputElement>('#video-compare-drone');
+    if (!resultsNode || !copyNode || !statusNode || !droneNode) return;
+
+    const compareRoot: HTMLElement = root;
+    const results: HTMLElement = resultsNode;
+    const copyButton: HTMLButtonElement = copyNode;
+    const status: HTMLElement = statusNode;
+    const wantDrone: HTMLInputElement = droneNode;
+    compareRoot.dataset.initialized = 'true';
+
+    const euro = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+    let summaryText = '';
+
+    function field(slot: HTMLElement, key: string) {
+      return slot.querySelector<HTMLInputElement>(`[data-field="${key}"]`);
+    }
+
+    function readNumber(input: HTMLInputElement | null) {
+      if (!input) return 0;
+      const value = Number(input.value.replace(',', '.'));
+      return Number.isFinite(value) && value > 0 ? value : 0;
+    }
+
+    function make(tag: string, className?: string, text?: string) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function update() {
+      const cards: HTMLElement[] = [];
+      const summaries: string[] = [];
+      const hourly: Array<{ name: string; value: number }> = [];
+
+      compareRoot.querySelectorAll<HTMLElement>('.video-compare__slot').forEach((slot, index) => {
+        const name = field(slot, 'name')?.value.trim() || `Devis ${index + 1}`;
+        const price = readNumber(field(slot, 'price'));
+        const hours = readNumber(field(slot, 'hours'));
+        const film = readNumber(field(slot, 'film'));
+        const drone = readNumber(field(slot, 'drone'));
+        if (price === 0) return;
+
+        const total = price + (wantDrone.checked ? drone : 0);
+        const checks = Array.from(slot.querySelectorAll<HTMLInputElement>('input[type="checkbox"]'));
+        const confirmed = checks.filter((input) => input.checked);
+        const missing = checks.filter((input) => !input.checked);
+
+        const card = make('article', 'video-compare__card');
+        card.append(make('h3', undefined, name));
+
+        const facts = make('ul', 'video-compare__facts');
+        facts.append(make('li', undefined, `Montant du devis : ${euro.format(price)} TTC`));
+        if (wantDrone.checked) {
+          facts.append(make('li', undefined, drone > 0 ? `Total avec drone : ${euro.format(total)} TTC` : 'Drone : aucun surcoût indiqué'));
+        }
+        if (hours > 0) {
+          const perHour = total / hours;
+          hourly.push({ name, value: perHour });
+          facts.append(make('li', undefined, `Par heure de présence : ${euro.format(Math.round(perHour))}`));
+        } else {
+          facts.append(make('li', undefined, 'Indiquez la durée pour calculer le coût par heure.'));
+        }
+        if (film > 0) {
+          facts.append(make('li', undefined, `Film livré : ${film} min`));
+        }
+        facts.append(make('li', undefined, `Éléments confirmés : ${confirmed.length} sur ${checks.length}`));
+        card.append(facts);
+
+        if (missing.length > 0) {
+          card.append(make('p', 'video-compare__label', 'À clarifier avant de signer :'));
+          const list = make('ul', 'video-compare__missing');
+          missing.forEach((input) => list.append(make('li', undefined, input.dataset.label ?? '')));
+          card.append(list);
+        } else {
+          card.append(make('p', 'video-compare__label', 'Tous les éléments de la liste sont confirmés.'));
+        }
+        cards.push(card);
+
+        const lines = [`${name} : ${euro.format(total)} TTC`];
+        if (hours > 0) lines.push(`Durée : ${hours} h, soit ${euro.format(Math.round(total / hours))} par heure`);
+        if (missing.length > 0) {
+          lines.push('Questions à poser :');
+          missing.forEach((input) => lines.push(`- ${input.dataset.question ?? ''}`));
+        }
+        summaries.push(lines.join('\n'));
+      });
+
+      if (cards.length === 0) {
+        results.replaceChildren(make('p', 'video-compare__empty', 'Saisissez au moins un montant pour voir la comparaison.'));
+      } else {
+        const grid = make('div', 'video-compare__cards');
+        grid.append(...cards);
+        const nodes: HTMLElement[] = [grid];
+        if (hourly.length >= 2) {
+          const lowest = hourly.reduce((best, item) => (item.value < best.value ? item : best));
+          nodes.push(make('p', 'video-compare__insight', `Le coût par heure le plus bas est celui de « ${lowest.name} ». Regardez aussi les éléments à clarifier avant de conclure.`));
+        }
+        results.replaceChildren(...nodes);
+      }
+
+      summaryText = summaries.join('\n\n');
+      copyButton.disabled = summaryText.length === 0;
+      status.textContent = '';
+    }
+
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(summaryText);
+        status.textContent = 'Questions copiées.';
+      } catch {
+        status.textContent = 'La copie a échoué : sélectionnez le texte manuellement.';
+      }
+    });
+
+    compareRoot.addEventListener('input', update);
+    compareRoot.addEventListener('change', update);
+    update();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initVideoComparator, { once: true });
+  } else {
+    initVideoComparator();
+  }
+</script>
+
+<style>
+  .video-compare {
+    --ink: #302b32;
+    --muted: #667085;
+    --line: #e6e1e6;
+    --soft: #f8f4f6;
+    --accent: #74364c;
+    --pale: #e8f0f7;
+    display: grid;
+    gap: 2rem;
+    max-width: 1080px;
+    margin: 3rem auto;
+    padding: clamp(1.4rem, 4vw, 3rem);
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 18px 45px rgba(48, 43, 50, 0.08);
+  }
+  .video-compare__header { max-width: 660px; }
+  .video-compare__header .eyebrow { margin: 0 0 .45rem; color: var(--accent); font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .video-compare h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; }
+  .video-compare__header > p:not(.eyebrow) { margin: .85rem 0 0; color: var(--muted); line-height: 1.6; }
+  .video-compare__global { display: flex; align-items: center; gap: .55rem; margin-top: 1rem; font-size: .9rem; font-weight: 700; cursor: pointer; }
+  .video-compare__global input { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: var(--accent); }
+  .video-compare__slots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .video-compare__slot { display: grid; align-content: start; gap: .9rem; min-width: 0; margin: 0; padding: 1.1rem; background: var(--soft); border: 1px solid var(--line); border-radius: 16px; }
+  .video-compare__slot legend { padding: 0 .4rem; font-weight: 800; color: var(--accent); }
+  .video-compare__field { display: grid; gap: .3rem; font-size: .85rem; font-weight: 700; }
+  .video-compare__field input { width: 100%; padding: .6rem .7rem; font: inherit; font-weight: 400; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+  .video-compare__field input:focus-visible,
+  .video-compare__check input:focus-visible,
+  .video-compare__global input:focus-visible,
+  .video-compare__actions button:focus-visible { outline: 3px solid rgba(116, 54, 76, .35); outline-offset: 2px; }
+  .video-compare__checks { display: grid; gap: .45rem; margin-top: .3rem; }
+  .video-compare__checks > p { margin: 0 0 .2rem; font-size: .85rem; font-weight: 700; }
+  .video-compare__check { display: flex; align-items: center; gap: .55rem; font-size: .85rem; cursor: pointer; }
+  .video-compare__check input { width: 1rem; height: 1rem; margin: 0; accent-color: var(--accent); }
+  .video-compare__result { display: grid; gap: 1rem; padding: clamp(1.1rem, 3vw, 1.8rem); background: var(--pale); border-radius: 18px; }
+  .video-compare__cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .9rem; }
+  .video-compare__card { padding: 1rem; background: #fff; border-radius: 14px; }
+  .video-compare__card h3 { margin: 0 0 .6rem; font-size: 1.05rem; }
+  .video-compare__facts, .video-compare__missing { display: grid; gap: .3rem; margin: 0; padding-left: 1.1rem; font-size: .88rem; }
+  .video-compare__label { margin: .8rem 0 .3rem; font-size: .82rem; font-weight: 800; color: var(--accent); }
+  .video-compare__insight, .video-compare__note, .video-compare__empty { margin: 0; font-size: .88rem; line-height: 1.55; color: var(--ink); }
+  .video-compare__note { color: var(--muted); }
+  .video-compare__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+  .video-compare__actions button { padding: .65rem 1.1rem; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 999px; cursor: pointer; }
+  .video-compare__actions button:disabled { opacity: .45; cursor: not-allowed; }
+  .video-compare__actions p { margin: 0; font-size: .85rem; color: var(--ink); }
+  @media (max-width: 860px) {
+    .video-compare { margin: 1.5rem auto; border-radius: 18px; }
+    .video-compare__slots { grid-template-columns: 1fr; }
+  }
+</style>
