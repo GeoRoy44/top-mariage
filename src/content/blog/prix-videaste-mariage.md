@@ -110,10 +110,6 @@ Les plans aériens donnent de l’ampleur au film. Leur prix varie de 190 à 500
 
 Demandez qui se charge des démarches : vous, ou le prestataire.
 
-### Où trouver un vidéaste près de chez vous
-
-Les tarifs changent selon la région. Pour comparer sur place, consultez nos pages [vidéaste mariage à Rennes](/blog/videaste-mariage-rennes/), [à Orléans](/blog/videaste-mariage-orleans/) ou [à Clermont-Ferrand](/blog/videaste-mariage-clermont-ferrand/).
-
 ## Comment choisir son vidéaste de mariage ?
 
 Vous avez trois ou quatre vidéastes en tête et des devis proches. Le prix ne suffit pas : voici ce qu’il vaut mieux regarder avant de signer.

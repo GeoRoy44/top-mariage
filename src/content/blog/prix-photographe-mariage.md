@@ -2,7 +2,7 @@
 title: "Prix d’un photographe de mariage : combien prévoir selon la durée et les options"
 description: "Comptez 1 300 € en moyenne, de 500 € pour la mairie à plus de 3 500 € pour la journée et la soirée. Tarifs par durée, options et devis d’un photographe."
 pubDate: 2026-12-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-30
 category: "prestataires-mariage"
 tags:
   - prix photographe mariage
@@ -91,7 +91,7 @@ L’album, le second photographe et les déplacements figurent rarement dans le 
 | Second photographe | 500 à 1 500 € | Heures de présence, moments couverts |
 | Déplacements | 0,50 à 0,80 € par km au-delà de 30 à 50 km, soit 150 à 600 € au total | Point de départ, péages, nuitée |
 | Drone | 300 à 800 € | Accord du lieu pour le survol |
-| Vidéo | 1 200 à 3 500 € | Durée du film, prise de son, même équipe ou non |
+| Vidéo | 1 200 à 3 500 € | Durée du film, prise de son, même équipe ou non (voir le [prix d’un vidéaste de mariage](/blog/prix-videaste-mariage/)) |
 
 L’album, le second photographe et les déplacements ajoutent ensemble 1 000 à 3 600 € au forfait de présence, aux prix de Plateya.
 
@@ -182,7 +182,7 @@ S’il reste pendant le dîner, oui. Prévenez le traiteur, qui facture souvent 
 
 ### Faut-il prendre un photographe et un vidéaste ?
 
-Les couples réservent bien plus souvent un photographe qu’un vidéaste : 86 % contre 24 % des couples mariés en 2025, selon Mariages.net. Une vidéo coûte 1 200 à 3 500 € selon Plateya. Si vous prenez les deux, demandez si une même équipe les assure et qui couvre les moments où tout se passe en même temps.
+Les couples réservent bien plus souvent un photographe qu’un vidéaste : 86 % contre 24 % des couples mariés en 2025, selon Mariages.net. Une vidéo coûte 1 200 à 3 500 € selon Plateya. Notre guide du [prix d’un vidéaste de mariage](/blog/prix-videaste-mariage/) détaille les forfaits, le drone et les devis. Si vous prenez les deux, demandez si une même équipe les assure et qui couvre les moments où tout se passe en même temps.
 
 ### Quand réserver son photographe de mariage ?
 
