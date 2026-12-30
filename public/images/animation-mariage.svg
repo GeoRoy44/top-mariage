@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Idées d'animation de mariage</title>
+  <desc id="d">Guirlande de fanions, jeu de cartes, appareil photo jetable et micro posés sur un fond crème</desc>
+  <rect width="1200" height="630" fill="#FBF8F4"/>
+  <path d="M0 90 Q600 200 1200 90" fill="none" stroke="#526D5C" stroke-width="4"/>
+  <g>
+    <polygon points="120,115 180,125 146,185" fill="#B9785B"/>
+    <polygon points="270,150 330,158 298,218" fill="#526D5C"/>
+    <polygon points="430,172 490,176 462,236" fill="#0C4023"/>
+    <polygon points="600,178 660,178 630,238" fill="#B9785B"/>
+    <polygon points="710,176 770,172 742,236" fill="#526D5C"/>
+    <polygon points="870,158 930,150 902,218" fill="#0C4023"/>
+    <polygon points="1020,125 1080,115 1054,185" fill="#B9785B"/>
+  </g>
+  <g transform="rotate(-8 300 400)">
+    <rect x="190" y="300" width="170" height="240" rx="16" fill="#fff" stroke="#0C4023" stroke-width="6"/>
+    <circle cx="275" cy="420" r="42" fill="none" stroke="#B9785B" stroke-width="8"/>
+    <circle cx="300" cy="420" r="42" fill="none" stroke="#526D5C" stroke-width="8"/>
+  </g>
+  <g transform="rotate(10 560 420)">
+    <rect x="440" y="340" width="240" height="160" rx="22" fill="#0C4023"/>
+    <rect x="470" y="318" width="70" height="30" rx="8" fill="#0C4023"/>
+    <circle cx="560" cy="420" r="52" fill="#FBF8F4"/>
+    <circle cx="560" cy="420" r="32" fill="#526D5C"/>
+    <rect x="620" y="360" width="38" height="22" rx="5" fill="#B9785B"/>
+  </g>
+  <g transform="rotate(-5 880 430)">
+    <rect x="820" y="320" width="64" height="130" rx="32" fill="#B9785B"/>
+    <rect x="842" y="450" width="20" height="100" rx="8" fill="#26322D"/>
+    <line x1="834" y1="350" x2="870" y2="350" stroke="#FBF8F4" stroke-width="5"/>
+    <line x1="834" y1="372" x2="870" y2="372" stroke="#FBF8F4" stroke-width="5"/>
+    <line x1="834" y1="394" x2="870" y2="394" stroke="#FBF8F4" stroke-width="5"/>
+  </g>
+  <circle cx="1020" cy="470" r="60" fill="none" stroke="#526D5C" stroke-width="6" stroke-dasharray="14 10"/>
+  <text x="600" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#26322D">Animations de mariage</text>
+</svg>
