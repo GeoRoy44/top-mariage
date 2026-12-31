@@ -10,6 +10,7 @@ import FlowerBudgetEstimator from '../../components/FlowerBudgetEstimator.astro'
 import GuestOutfitFinder from '../../components/GuestOutfitFinder.astro';
 import ArticleIllustration from '../../components/ArticleIllustration.astro';
 import ArticleAuthor from '../../components/ArticleAuthor.astro';
+import ArticleSidebar from '../../components/ArticleSidebar.astro';
 
 export const prerender = true;
 
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const budgetMetadata = `${post.slug} ${post.data.title} ${post.data.description} ${(post.data.tags ?? []).join(' ')}`
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
@@ -57,7 +58,10 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
         {!hasEmbeddedCalculator && <BudgetCalculator initialGuests={post.data.budgetCalculatorGuests} />}
       </div>
     )}
-    <div class="article-content container"><Content /></div>
+    <div class="article-layout container">
+      <div class="article-content"><Content /></div>
+      <ArticleSidebar slug={post.slug} headings={headings} />
+    </div>
     {post.slug === 'dj-mariage' && <div class="container article-tool"><DjQuoteComparator /></div>}
     {post.slug === 'prix-videaste-mariage' && <div class="container article-tool"><VideoQuoteComparator /></div>}
     {post.slug === 'prix-fleuriste-mariage' && <div class="container article-tool"><FlowerBudgetEstimator /></div>}
@@ -83,3 +87,22 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
   }
   document.addEventListener('astro:page-load', positionArticleBudgetCalculator);
 </script>
+
+<style>
+  .article-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 3rem;
+    align-items: start;
+  }
+  .article-layout :global(.article-content h2),
+  .article-layout :global(.article-content h3) {
+    scroll-margin-top: 92px;
+  }
+  @media (max-width: 1023px) {
+    .article-layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+  }
+</style>

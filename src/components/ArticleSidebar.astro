@@ -1,0 +1,193 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+interface Props {
+  slug?: string;
+  headings?: Heading[];
+}
+const { slug = '', headings = [] } = Astro.props;
+
+const portraitCandidates = [
+  '/images/coralie-foussard-top-mariage-405.webp',
+  '/images/coralie-foussard-portrait-2.webp',
+  '/images/coralie-foussard-portrait-3.webp',
+  '/images/coralie-foussard-portrait-4.webp',
+  '/images/coralie-foussard-portrait-5.webp',
+];
+const portraits = portraitCandidates.filter((src, index) => index === 0 || existsSync(join(process.cwd(), 'public', src)));
+const portraitIndex = [...slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) % portraits.length;
+const portrait = portraits[portraitIndex];
+
+const tocItems = headings.filter((heading) => heading.depth === 2 && !/^sommaire$/i.test(heading.text.trim()));
+---
+
+<aside class="article-sidebar" aria-label="Sommaire et auteure">
+  {tocItems.length > 1 && (
+    <nav class="sidebar-toc" aria-labelledby="sidebar-toc-title">
+      <p id="sidebar-toc-title" class="sidebar-label">Sommaire</p>
+      <ol class="sidebar-toc__list">
+        {tocItems.map((heading) => (
+          <li>
+            <a href={`#${heading.slug}`} data-toc-link>{heading.text}</a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )}
+  <section class="sidebar-author" aria-labelledby="sidebar-author-name">
+    <img
+      class="sidebar-author__portrait"
+      src={portrait}
+      alt="Coralie Foussard, créatrice de Top Mariage"
+      width="405"
+      height="407"
+      loading="lazy"
+      decoding="async"
+    />
+    <p class="sidebar-label">L’auteure</p>
+    <p id="sidebar-author-name" class="sidebar-author__name">Coralie Foussard</p>
+    <p class="sidebar-author__teaser">Wedding planner depuis 2015, Coralie vous aide à préparer un mariage qui vous ressemble.</p>
+    <a class="sidebar-author__link" href="/a-propos/" rel="author">Découvrir son parcours</a>
+  </section>
+</aside>
+
+<script>
+  function initSidebarToc() {
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+    if (links.length === 0 || !('IntersectionObserver' in window)) return;
+
+    const linkById = new Map<string, HTMLAnchorElement>();
+    links.forEach((link) => {
+      linkById.set(decodeURIComponent(link.hash.slice(1)), link);
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          links.forEach((link) => link.removeAttribute('aria-current'));
+          linkById.get(entry.target.id)?.setAttribute('aria-current', 'true');
+        });
+      },
+      { rootMargin: '-90px 0px -70% 0px' },
+    );
+
+    linkById.forEach((_link, id) => {
+      const target = document.getElementById(id);
+      if (target) observer.observe(target);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initSidebarToc, { once: true });
+  } else {
+    initSidebarToc();
+  }
+</script>
+
+<style>
+  .article-sidebar {
+    position: sticky;
+    top: 92px;
+    display: grid;
+    gap: 1.25rem;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    padding-bottom: 1rem;
+  }
+  .sidebar-label {
+    margin: 0 0 0.6rem;
+    color: var(--accent);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .sidebar-toc {
+    padding: 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+  }
+  .sidebar-toc__list {
+    display: grid;
+    gap: 0.15rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .sidebar-toc__list a {
+    display: block;
+    padding: 0.35rem 0.6rem;
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.4;
+    text-decoration: none;
+    border-left: 2px solid transparent;
+  }
+  .sidebar-toc__list a:hover {
+    color: var(--signature);
+  }
+  .sidebar-toc__list a[aria-current='true'] {
+    color: var(--signature);
+    font-weight: 700;
+    border-left-color: var(--signature);
+    background: var(--accent-soft);
+  }
+  .sidebar-toc__list a:focus-visible,
+  .sidebar-author__link:focus-visible {
+    outline: 2px solid var(--signature);
+    outline-offset: 2px;
+  }
+  .sidebar-author {
+    padding: 1.25rem;
+    text-align: center;
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+  }
+  .sidebar-author__portrait {
+    width: 7rem;
+    height: 7rem;
+    margin: 0 auto 0.9rem;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .sidebar-author__name {
+    margin: 0 0 0.5rem;
+    color: var(--text);
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    line-height: 1.2;
+  }
+  .sidebar-author__teaser {
+    margin: 0 0 0.9rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+  .sidebar-author__link {
+    color: var(--signature);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-underline-offset: 0.2em;
+  }
+  @media (max-width: 1023px) {
+    .article-sidebar {
+      position: static;
+      order: -1;
+      max-height: none;
+      overflow: visible;
+      padding-bottom: 0;
+    }
+    .sidebar-author {
+      display: none;
+    }
+  }
+</style>
