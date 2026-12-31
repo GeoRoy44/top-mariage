@@ -1,0 +1,264 @@
+---
+const items = [
+  { key: 'bouquet', label: 'Bouquet de la mariée', per: 'par bouquet', min: 30, max: 150, qty: 1 },
+  { key: 'demoiselles', label: 'Bouquets de demoiselles d’honneur', per: 'par bouquet', min: 20, max: 70, qty: 0 },
+  { key: 'boutonnieres', label: 'Boutonnières', per: 'par pièce', min: 5, max: 20, qty: 2 },
+  { key: 'couronne', label: 'Couronne de fleurs', per: 'par pièce', min: 30, max: 75, qty: 0 },
+  { key: 'arche', label: 'Arche florale', per: 'par arche', min: 150, max: 600, qty: 0 },
+  { key: 'bancs', label: 'Fleurs de bouts de banc ou de chaise', per: 'par pièce', min: 5, max: 20, qty: 0 },
+  { key: 'centres', label: 'Centres de table (un par table)', per: 'par table', min: 20, max: 150, qty: 0, auto: true },
+  { key: 'voiture', label: 'Décoration fleurie de voiture', per: 'par voiture', min: 40, max: 100, qty: 0 },
+  { key: 'installation', label: 'Livraison et installation', per: 'au forfait', min: 60, max: 250, qty: 1 },
+];
+---
+
+<section class="flower-budget" aria-labelledby="flower-budget-title">
+  <div class="flower-budget__header">
+    <p class="eyebrow">Outil gratuit</p>
+    <h2 id="flower-budget-title">Estimez votre budget fleurs</h2>
+    <p>Indiquez votre nombre d’invités et les éléments souhaités. L’outil additionne les fourchettes publiées citées dans cet article et prépare un brief à envoyer aux fleuristes. Aucune donnée n’est envoyée : tout reste dans votre navigateur.</p>
+  </div>
+
+  <div class="flower-budget__event">
+    <label class="flower-budget__field">
+      <span>Nombre d’invités</span>
+      <input type="number" data-field="guests" min="0" step="1" inputmode="numeric" value="100" />
+    </label>
+    <label class="flower-budget__field">
+      <span>Nombre de tables</span>
+      <input type="number" data-field="tables" min="0" step="1" inputmode="numeric" value="12" />
+    </label>
+    <label class="flower-budget__field">
+      <span>Budget total du mariage (€, facultatif)</span>
+      <input type="number" data-field="budget" min="0" step="500" inputmode="decimal" />
+    </label>
+  </div>
+
+  <ul class="flower-budget__items">
+    {items.map((item) => (
+      <li
+        class="flower-budget__item"
+        data-item
+        data-key={item.key}
+        data-min={item.min}
+        data-max={item.max}
+        data-label={item.label}
+        data-auto={item.auto ? 'tables' : undefined}
+      >
+        <div class="flower-budget__item-text">
+          <span class="flower-budget__item-label">{item.label}</span>
+          <span class="flower-budget__item-hint">{item.min} à {item.max} € {item.per}</span>
+        </div>
+        {item.auto ? (
+          <label class="flower-budget__toggle">
+            <input type="checkbox" data-include checked />
+            <span>Inclure</span>
+          </label>
+        ) : (
+          <input type="number" data-qty min="0" step="1" inputmode="numeric" value={item.qty} aria-label={`Quantité : ${item.label}`} />
+        )}
+      </li>
+    ))}
+  </ul>
+
+  <div class="flower-budget__result" aria-live="polite">
+    <div id="flower-budget-results">
+      <p class="flower-budget__empty">Choisissez au moins un élément pour voir l’estimation.</p>
+    </div>
+    <div class="flower-budget__actions">
+      <button type="button" id="flower-budget-copy" disabled>Copier le brief pour le fleuriste</button>
+      <p id="flower-budget-status" role="status"></p>
+    </div>
+    <p class="flower-budget__note">Estimation indicative fondée sur des fourchettes publiées par des fleuristes et des sites spécialisés. Seul un devis donne le prix réel de votre mariage.</p>
+  </div>
+</section>
+
+<script>
+  function initFlowerBudget() {
+    const root = document.querySelector<HTMLElement>('.flower-budget');
+    if (!root || root.dataset.initialized === 'true') return;
+
+    const guestsNode = root.querySelector<HTMLInputElement>('[data-field="guests"]');
+    const tablesNode = root.querySelector<HTMLInputElement>('[data-field="tables"]');
+    const budgetNode = root.querySelector<HTMLInputElement>('[data-field="budget"]');
+    const resultsNode = root.querySelector<HTMLElement>('#flower-budget-results');
+    const copyNode = root.querySelector<HTMLButtonElement>('#flower-budget-copy');
+    const statusNode = root.querySelector<HTMLElement>('#flower-budget-status');
+    if (!guestsNode || !tablesNode || !budgetNode || !resultsNode || !copyNode || !statusNode) return;
+
+    const flowerRoot: HTMLElement = root;
+    const guestsInput: HTMLInputElement = guestsNode;
+    const tablesInput: HTMLInputElement = tablesNode;
+    const budgetInput: HTMLInputElement = budgetNode;
+    const results: HTMLElement = resultsNode;
+    const copyButton: HTMLButtonElement = copyNode;
+    const status: HTMLElement = statusNode;
+    flowerRoot.dataset.initialized = 'true';
+
+    const euro = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+    const decimal = new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 1 });
+    let briefText = '';
+
+    function readNumber(input: HTMLInputElement | null) {
+      if (!input) return 0;
+      const value = Number(input.value.replace(',', '.'));
+      return Number.isFinite(value) && value > 0 ? value : 0;
+    }
+
+    function make(tag: string, className?: string, text?: string) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    }
+
+    function buildRow(cells: string[], header: boolean) {
+      const row = document.createElement('tr');
+      cells.forEach((text) => {
+        const cell = make(header ? 'th' : 'td', undefined, text);
+        if (header) cell.setAttribute('scope', 'col');
+        row.append(cell);
+      });
+      return row;
+    }
+
+    function update() {
+      const guests = Math.floor(readNumber(guestsInput));
+      const tables = Math.floor(readNumber(tablesInput));
+      const budget = readNumber(budgetInput);
+      const lines: Array<{ label: string; qty: number; low: number; high: number }> = [];
+      let low = 0;
+      let high = 0;
+
+      flowerRoot.querySelectorAll<HTMLElement>('[data-item]').forEach((row) => {
+        const min = Number(row.dataset.min);
+        const max = Number(row.dataset.max);
+        const label = row.dataset.label ?? '';
+        let qty = 0;
+        if (row.dataset.auto === 'tables') {
+          const include = row.querySelector<HTMLInputElement>('[data-include]');
+          qty = include && include.checked ? tables : 0;
+        } else {
+          qty = Math.floor(readNumber(row.querySelector<HTMLInputElement>('[data-qty]')));
+        }
+        if (!Number.isFinite(min) || !Number.isFinite(max) || qty <= 0) return;
+        lines.push({ label, qty, low: qty * min, high: qty * max });
+        low += qty * min;
+        high += qty * max;
+      });
+
+      if (lines.length === 0) {
+        results.replaceChildren(make('p', 'flower-budget__empty', 'Choisissez au moins un élément pour voir l’estimation.'));
+        briefText = '';
+        copyButton.disabled = true;
+        status.textContent = '';
+        return;
+      }
+
+      const table = make('table', 'flower-budget__table');
+      const head = document.createElement('thead');
+      head.append(buildRow(['Poste', 'Quantité', 'Estimation'], true));
+      const body = document.createElement('tbody');
+      lines.forEach((line) => {
+        body.append(buildRow([line.label, String(line.qty), `${euro.format(line.low)} à ${euro.format(line.high)}`], false));
+      });
+      table.append(head, body);
+      const wrapper = make('div', 'flower-budget__table-wrap');
+      wrapper.append(table);
+
+      const nodes: HTMLElement[] = [wrapper];
+      nodes.push(make('p', 'flower-budget__total', `Total estimé : ${euro.format(low)} à ${euro.format(high)}`));
+      if (guests > 0) {
+        nodes.push(make('p', 'flower-budget__line', `Soit ${euro.format(Math.round(low / guests))} à ${euro.format(Math.round(high / guests))} par invité.`));
+      }
+      if (budget > 0) {
+        const lowShare = (low / budget) * 100;
+        const highShare = (high / budget) * 100;
+        nodes.push(make('p', 'flower-budget__line', `Cela représente ${decimal.format(lowShare)} à ${decimal.format(highShare)} % de votre budget total. Les sources citées dans l’article situent les fleurs entre 5 et 10 % d’un budget de mariage.`));
+      }
+      results.replaceChildren(...nodes);
+
+      const briefLines = ['Brief fleuriste mariage', `Nombre d’invités : ${guests}`, `Nombre de tables : ${tables}`, 'Date et lieux : à compléter', 'Style et couleurs : à compléter', 'Compositions souhaitées :'];
+      lines.forEach((line) => briefLines.push(`- ${line.label} : ${line.qty}`));
+      briefLines.push('Merci de détailler chaque poste, la livraison, l’installation, la reprise, l’acompte et les conditions d’annulation.');
+      briefText = briefLines.join('\n');
+      copyButton.disabled = false;
+      status.textContent = '';
+    }
+
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(briefText);
+        status.textContent = 'Brief copié.';
+      } catch {
+        status.textContent = 'La copie a échoué : sélectionnez le texte manuellement.';
+      }
+    });
+
+    flowerRoot.addEventListener('input', update);
+    flowerRoot.addEventListener('change', update);
+    update();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFlowerBudget, { once: true });
+  } else {
+    initFlowerBudget();
+  }
+</script>
+
+<style>
+  .flower-budget {
+    --ink: #302b32;
+    --muted: #667085;
+    --line: #e6e1e6;
+    --soft: #f8f4f6;
+    --accent: #74364c;
+    --pale: #e8f0f7;
+    display: grid;
+    gap: 1.6rem;
+    max-width: 1080px;
+    margin: 3rem auto;
+    padding: clamp(1.4rem, 4vw, 3rem);
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 18px 45px rgba(48, 43, 50, 0.08);
+  }
+  .flower-budget__header { max-width: 660px; }
+  .flower-budget__header .eyebrow { margin: 0 0 .45rem; color: var(--accent); font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  .flower-budget h2 { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; }
+  .flower-budget__header > p:not(.eyebrow) { margin: .85rem 0 0; color: var(--muted); line-height: 1.6; }
+  .flower-budget__event { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 1.1rem; background: var(--soft); border: 1px solid var(--line); border-radius: 16px; }
+  .flower-budget__field { display: grid; gap: .3rem; font-size: .85rem; font-weight: 700; }
+  .flower-budget input[type="number"] { width: 100%; padding: .6rem .7rem; font: inherit; font-weight: 400; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+  .flower-budget input:focus-visible,
+  .flower-budget__actions button:focus-visible { outline: 3px solid rgba(116, 54, 76, .35); outline-offset: 2px; }
+  .flower-budget__items { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+  .flower-budget__item { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 1rem; border: 1px solid var(--line); border-radius: 12px; }
+  .flower-budget__item-text { display: grid; gap: .15rem; min-width: 0; }
+  .flower-budget__item-label { font-weight: 700; font-size: .92rem; }
+  .flower-budget__item-hint { font-size: .8rem; color: var(--muted); }
+  .flower-budget__item input[type="number"] { width: 5.5rem; flex: none; }
+  .flower-budget__toggle { display: flex; align-items: center; gap: .5rem; font-size: .88rem; font-weight: 700; cursor: pointer; }
+  .flower-budget__toggle input { width: 1.05rem; height: 1.05rem; margin: 0; accent-color: var(--accent); }
+  .flower-budget__result { display: grid; gap: 1rem; padding: clamp(1.1rem, 3vw, 1.8rem); background: var(--pale); border-radius: 18px; }
+  .flower-budget__table-wrap { overflow-x: auto; }
+  .flower-budget__table { width: 100%; border-collapse: collapse; font-size: .9rem; background: #fff; border-radius: 12px; }
+  .flower-budget__table th,
+  .flower-budget__table td { padding: .6rem .8rem; text-align: left; border-bottom: 1px solid var(--line); }
+  .flower-budget__table th { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+  .flower-budget__total { margin: 0; font-size: 1.15rem; font-weight: 800; }
+  .flower-budget__line, .flower-budget__note, .flower-budget__empty { margin: 0; font-size: .88rem; line-height: 1.55; }
+  .flower-budget__note { color: var(--muted); }
+  .flower-budget__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+  .flower-budget__actions button { padding: .65rem 1.1rem; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 999px; cursor: pointer; }
+  .flower-budget__actions button:disabled { opacity: .45; cursor: not-allowed; }
+  .flower-budget__actions p { margin: 0; font-size: .85rem; }
+  @media (max-width: 860px) {
+    .flower-budget { margin: 1.5rem auto; border-radius: 18px; }
+    .flower-budget__event { grid-template-columns: 1fr; }
+    .flower-budget__item { flex-wrap: wrap; }
+  }
+</style>
