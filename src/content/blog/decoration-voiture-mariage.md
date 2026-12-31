@@ -2,7 +2,7 @@
 title: "Décoration de voiture de mariage : idées par style, fixation sans dégâts et règles de la route"
 description: "Idées pour décorer la voiture des mariés selon le style et la somme prévue, fixations qui ménagent la carrosserie, code de la route et rôles du jour J."
 pubDate: 2026-11-27
-updatedDate: 2026-11-30
+updatedDate: 2026-12-31
 category: "organisation-mariage"
 tags:
   - décoration voiture mariage
@@ -59,7 +59,7 @@ La dépense dépend surtout de la matière : du tulle et du ruban, des fleurs ar
 - Joyeuses Fées, enseigne de fête, affiche son [kit déco voiture mariage or](https://www.joyeusesfees.fr/boutique/evenements/mariage/kit-deco-voiture-mariage-or/) à 7,99 €.
 - Porte-Alliance, boutique en ligne d’accessoires de mariage, affiche plusieurs [décorations de voiture de mariage](https://porte-alliance.com/blogs/infos/decoration-voiture-mariage-idees-kits) : une fleur à ventouse à 22,90 €, un lot de 6 nœuds à 37,90 €, des rubans en V à partir de 50,90 € et un kit complet à partir de 115,90 €.
 
-Pour des fleurs fraîches, demandez le prix au fleuriste qui prépare déjà votre bouquet : il connaît vos fleurs et peut chiffrer la voiture en même temps que le reste. Précisez la taille de la composition, le lieu et l’heure de pose, et demandez si l’installation sur place est comprise.
+Pour des fleurs fraîches, demandez le prix au fleuriste qui prépare déjà votre bouquet : il connaît vos fleurs et peut chiffrer la voiture en même temps que le reste. Les sources réunies dans notre guide du [prix d’un fleuriste de mariage](/blog/prix-fleuriste-mariage/) donnent un repère : environ 40 € pour une décoration fleurie de voiture chez 123Fleurs, 100 € pour une décoration complète chez ThePerfectWedding. Précisez la taille de la composition, le lieu et l’heure de pose, et demandez si l’installation sur place est comprise.
 
 | Niveau | Matériel | Repère de dépense | Point à vérifier |
 | --- | --- | --- | --- |
@@ -126,7 +126,7 @@ Décidez aussi à l’avance ce que vous ferez en cas de pluie. Des fleurs fraî
 
 ## Quelle décoration pour la voiture des invités et la voiture-balai ?
 
-Pour les voitures des invités, un nœud de tulle par véhicule suffit à repérer le cortège. Nouez-le à une poignée de porte ou à l’antenne, jamais sur un rétroviseur dont il gênerait le réglage. Distribuez les nœuds à la sortie de la cérémonie, avec une personne chargée de les tendre aux conducteurs.
+Pour les voitures des invités, un nœud de tulle par véhicule suffit à repérer le cortège. Nouez-le à une poignée de porte ou à l’antenne, jamais sur un rétroviseur dont il gênérait le réglage. Distribuez les nœuds à la sortie de la cérémonie, avec une personne chargée de les tendre aux conducteurs.
 
 La voiture-balai ferme le cortège. Le nom vient du cyclisme, où la voiture-balai suit les derniers coureurs, rappelle [Mariages.net](https://www.mariages.net/articles/la-voiture-balai--c2833). Son rôle est pratique : elle part en dernier et s’assure que personne ne se perd entre la cérémonie et la réception. Confiez-la à quelqu’un qui connaît le trajet, idéalement avec un passager pour surveiller les voitures qui la précèdent. Choisissez pour ce rôle une voiture ordinaire qui ne craint pas quelques éraflures. Sa décoration peut être drôle, balais et pancartes compris, tant que rien ne traîne au sol.
 

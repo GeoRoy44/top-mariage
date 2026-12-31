@@ -24,22 +24,28 @@ const portraits = portraitCandidates.filter((src, index) => index === 0 || exist
 const portraitIndex = [...slug].reduce((sum, char) => sum + char.charCodeAt(0), 0) % portraits.length;
 const portrait = portraits[portraitIndex];
 
-const tocItems = headings.filter((heading) => heading.depth === 2 && !/^sommaire$/i.test(heading.text.trim()));
+const sectionHeadings = headings.filter((heading) => !/^sommaire$/i.test(heading.text.trim()));
+const mainHeadings = sectionHeadings.filter((heading) => heading.depth === 2);
+const tocItems = mainHeadings.length >= 2 ? mainHeadings : sectionHeadings.filter((heading) => heading.depth === 2 || heading.depth === 3);
 ---
 
 <aside class="article-sidebar" aria-label="Sommaire et auteure">
-  {tocItems.length > 1 && (
-    <nav class="sidebar-toc" aria-labelledby="sidebar-toc-title">
-      <p id="sidebar-toc-title" class="sidebar-label">Sommaire</p>
-      <ol class="sidebar-toc__list">
-        {tocItems.map((heading) => (
-          <li>
+  <nav class="sidebar-toc" aria-labelledby="sidebar-toc-title">
+    <p id="sidebar-toc-title" class="sidebar-label">Sommaire</p>
+    <ol class="sidebar-toc__list">
+      {tocItems.length > 0 ? (
+        tocItems.map((heading) => (
+          <li class={heading.depth === 3 ? 'sidebar-toc__item sidebar-toc__item--sub' : 'sidebar-toc__item'}>
             <a href={`#${heading.slug}`} data-toc-link>{heading.text}</a>
           </li>
-        ))}
-      </ol>
-    </nav>
-  )}
+        ))
+      ) : (
+        <li class="sidebar-toc__item">
+          <a href="#contenu-article">Lire l’article</a>
+        </li>
+      )}
+    </ol>
+  </nav>
   <section class="sidebar-author" aria-labelledby="sidebar-author-name">
     <img
       class="sidebar-author__portrait"
@@ -130,6 +136,10 @@ const tocItems = headings.filter((heading) => heading.depth === 2 && !/^sommaire
     line-height: 1.4;
     text-decoration: none;
     border-left: 2px solid transparent;
+  }
+  .sidebar-toc__item--sub a {
+    padding-left: 1.4rem;
+    font-size: 0.82rem;
   }
   .sidebar-toc__list a:hover {
     color: var(--signature);

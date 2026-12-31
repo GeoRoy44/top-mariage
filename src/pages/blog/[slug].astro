@@ -59,7 +59,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
       </div>
     )}
     <div class="article-layout container">
-      <div class="article-content"><Content /></div>
+      <div class="article-content" id="contenu-article"><Content /></div>
       <ArticleSidebar slug={post.slug} headings={headings} />
     </div>
     {post.slug === 'dj-mariage' && <div class="container article-tool"><DjQuoteComparator /></div>}
