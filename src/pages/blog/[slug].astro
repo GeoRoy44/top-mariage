@@ -7,6 +7,7 @@ import BudgetCalculator from '../../components/BudgetCalculator.astro';
 import DjQuoteComparator from '../../components/DjQuoteComparator.astro';
 import VideoQuoteComparator from '../../components/VideoQuoteComparator.astro';
 import GuestOutfitFinder from '../../components/GuestOutfitFinder.astro';
+import WixCostEstimator from '../../components/WixCostEstimator.astro';
 import ArticleIllustration from '../../components/ArticleIllustration.astro';
 import ArticleAuthor from '../../components/ArticleAuthor.astro';
 
@@ -26,7 +27,7 @@ const budgetMetadata = `${post.slug} ${post.data.title} ${post.data.description}
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
   .toLowerCase();
-const showBudgetCalculator = /budget|pas[\s-]+cher|tarifs?|prix|econom/.test(budgetMetadata) && post.slug !== 'dj-mariage' && post.slug !== 'prix-videaste-mariage';
+const showBudgetCalculator = /budget|pas[\s-]+cher|tarifs?|prix|econom/.test(budgetMetadata) && post.slug !== 'dj-mariage' && post.slug !== 'prix-videaste-mariage' && post.slug !== 'avis-wix-site-mariage';
 const hasEmbeddedCalculator = /<BudgetCalculator\b/.test(post.body ?? '');
 const categoryLabels: Record<typeof post.data.category, string> = {
   'organisation-mariage': 'Organisation du mariage',
@@ -59,6 +60,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
     <div class="article-content container"><Content /></div>
     {post.slug === 'dj-mariage' && <div class="container article-tool"><DjQuoteComparator /></div>}
     {post.slug === 'prix-videaste-mariage' && <div class="container article-tool"><VideoQuoteComparator /></div>}
+    {post.slug === 'avis-wix-site-mariage' && <div class="container article-tool"><WixCostEstimator /></div>}
     <ArticleAuthor slug={post.slug} />
   </article>
   {related.length > 0 && <section class="section section--soft"><div class="container"><div class="section-heading"><div><p class="eyebrow">À lire aussi</p><h2>Dans la même thématique</h2></div></div><div class="card-grid">{related.map((article) => <ArticleCard article={article} />)}</div></div></section>}
