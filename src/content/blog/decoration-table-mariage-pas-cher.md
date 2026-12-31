@@ -2,7 +2,7 @@
 title: "Décoration de table de mariage pas chère : 20 idées élégantes"
 description: "Je partage 20 idées de décoration de table de mariage pas chère, des centres de table DIY, des budgets pour 6 à 10 invités et une sélection de boutiques."
 pubDate: 2026-10-16
-updatedDate: 2026-12-06
+updatedDate: 2026-12-31
 category: "organisation-mariage"
 tags:
   - décoration table mariage
@@ -92,7 +92,7 @@ Les montants suivants sont des simulations faites pour l’exemple, à partir d�
 | Total hypothétique par table | 12 € | 35 € |
 | Coût décoratif par convive à 8 | 1,50 € | Environ 4,38 € |
 
-Ces enveloppes montrent deux niveaux de décoration possibles. Vos propres achats peuvent coûter davantage. La solution à 12 € suppose notamment des contenants et des outils déjà disponibles.
+Ces enveloppes montrent deux niveaux de décoration possibles. Vos propres achats peuvent coûter davantage. La solution à 12 € suppose notamment des contenants et des outils déjà disponibles. Un fleuriste facture en général plus cher : les fourchettes publiées pour un centre de table vont de 15 à 280 € l’unité, comme le détaille notre guide du [prix d’un fleuriste de mariage](/blog/prix-fleuriste-mariage/).
 
 ### Comment adapter le calcul à 6 ou 10 personnes ?
 
@@ -106,7 +106,7 @@ Une grande table peut demander plusieurs compositions sur sa longueur. Le nombre
 
 ### 1. Trois bocaux transparents et quelques tiges
 
-Récupérez des contenants propres et stables, retirez les étiquettes et composez un petit groupe bas. Ajoutez quelques fleurs choisies avec le fleuriste selon l’enveloppe disponible. Vérifiez que le verre n’a pas d’éclats.
+Récupérez des contenants propres et stables, retirez les étiquettes et composez un petit groupe bas. Ajoutez quelques fleurs choisies avec le fleuriste selon l’enveloppe disponible : demandez-lui un devis par poste, comme l’explique le guide sur le [devis d’un fleuriste de mariage](/blog/prix-fleuriste-mariage/#que-contient-le-devis-dun-fleuriste-de-mariage). Vérifiez que le verre n’a pas d’éclats.
 
 ### 2. Une bouteille en soliflore
 

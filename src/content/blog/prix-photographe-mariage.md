@@ -2,7 +2,7 @@
 title: "Prix d’un photographe de mariage : combien prévoir selon la durée et les options"
 description: "Comptez 1 300 € en moyenne, de 500 € pour la mairie à plus de 3 500 € pour la journée et la soirée. Tarifs par durée, options et devis d’un photographe."
 pubDate: 2026-12-03
-updatedDate: 2026-12-30
+updatedDate: 2026-12-31
 category: "prestataires-mariage"
 tags:
   - prix photographe mariage
@@ -190,7 +190,7 @@ Pour un samedi très demandé, je trouve raisonnable de commencer les recherches
 
 ## Fixer votre budget photo, puis comparer les devis
 
-Choisissez d’abord les moments que vous voulez garder en photo. Ces moments fixent la durée de présence, qui fait l’essentiel du prix. Estimez ensuite votre enveloppe avec le calculateur de budget de cette page, puis replacez le photographe parmi les autres postes de votre [budget de mariage](/blog/budget-mariage/). Pour chercher votre photographe, appuyez-vous sur mes [conseils pour choisir et comparer vos prestataires de mariage](/prestataires-mariage/).
+Choisissez d’abord les moments que vous voulez garder en photo. Ces moments fixent la durée de présence, qui fait l’essentiel du prix. Estimez ensuite votre enveloppe avec le calculateur de budget de cette page, puis replacez le photographe parmi les autres postes de votre [budget de mariage](/blog/budget-mariage/). Les fleurs se comparent de la même façon : le guide du [prix d’un fleuriste de mariage](/blog/prix-fleuriste-mariage/) détaille le bouquet, les centres de table et le devis. Pour chercher votre photographe, appuyez-vous sur mes [conseils pour choisir et comparer vos prestataires de mariage](/prestataires-mariage/).
 
 <script type="application/ld+json">
 {
