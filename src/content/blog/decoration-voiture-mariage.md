@@ -126,7 +126,7 @@ Décidez aussi à l’avance ce que vous ferez en cas de pluie. Des fleurs fraî
 
 ## Quelle décoration pour la voiture des invités et la voiture-balai ?
 
-Pour les voitures des invités, un nœud de tulle par véhicule suffit à repérer le cortège. Nouez-le à une poignée de porte ou à l’antenne, jamais sur un rétroviseur dont il gênérait le réglage. Distribuez les nœuds à la sortie de la cérémonie, avec une personne chargée de les tendre aux conducteurs.
+Pour les voitures des invités, un nœud de tulle par véhicule suffit à repérer le cortège. Nouez-le à une poignée de porte ou à l’antenne, jamais sur un rétroviseur dont il gênerait le réglage. Distribuez les nœuds à la sortie de la cérémonie, avec une personne chargée de les tendre aux conducteurs.
 
 La voiture-balai ferme le cortège. Le nom vient du cyclisme, où la voiture-balai suit les derniers coureurs, rappelle [Mariages.net](https://www.mariages.net/articles/la-voiture-balai--c2833). Son rôle est pratique : elle part en dernier et s’assure que personne ne se perd entre la cérémonie et la réception. Confiez-la à quelqu’un qui connaît le trajet, idéalement avec un passager pour surveiller les voitures qui la précèdent. Choisissez pour ce rôle une voiture ordinaire qui ne craint pas quelques éraflures. Sa décoration peut être drôle, balais et pancartes compris, tant que rien ne traîne au sol.
 

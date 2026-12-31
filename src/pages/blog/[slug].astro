@@ -80,12 +80,52 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', positionArticleBudgetCalculator, { once: true });
-  } else {
-    positionArticleBudgetCalculator();
+  function enhanceFaqAccordion() {
+    const content = document.querySelector<HTMLElement>('.article-content');
+    if (!content) return;
+    const faqTitle = /questions?\s+(fr[eé]quentes?|courantes?)|^\s*faq\b|foire aux questions/i;
+
+    content.querySelectorAll<HTMLElement>('h2').forEach((title) => {
+      if (!faqTitle.test(title.textContent ?? '') || title.dataset.faqEnhanced === 'true') return;
+      title.dataset.faqEnhanced = 'true';
+
+      let node: Element | null = title.nextElementSibling;
+      while (node && node.tagName !== 'H2' && node.tagName !== 'SCRIPT') {
+        if (node.tagName !== 'H3') {
+          node = node.nextElementSibling;
+          continue;
+        }
+        const question = node;
+        const firstAnswer = question.nextElementSibling;
+        const details = document.createElement('details');
+        details.className = 'faq-item';
+        const summary = document.createElement('summary');
+        question.parentNode?.insertBefore(details, question);
+        summary.append(question);
+        details.append(summary);
+
+        let answer: Element | null = firstAnswer;
+        while (answer && answer.tagName !== 'H3' && answer.tagName !== 'H2' && answer.tagName !== 'SCRIPT') {
+          const following: Element | null = answer.nextElementSibling;
+          details.append(answer);
+          answer = following;
+        }
+        node = details.nextElementSibling;
+      }
+    });
   }
-  document.addEventListener('astro:page-load', positionArticleBudgetCalculator);
+
+  function initArticlePage() {
+    positionArticleBudgetCalculator();
+    enhanceFaqAccordion();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initArticlePage, { once: true });
+  } else {
+    initArticlePage();
+  }
+  document.addEventListener('astro:page-load', initArticlePage);
 </script>
 
 <style>
@@ -98,6 +138,46 @@ const related = (await getCollection('blog', ({ data }) => !data.draft && data.c
   .article-layout :global(.article-content h2),
   .article-layout :global(.article-content h3) {
     scroll-margin-top: 92px;
+  }
+  .article-layout :global(.faq-item) {
+    border-bottom: 1px solid var(--border);
+  }
+  .article-layout :global(.faq-item:first-of-type) {
+    border-top: 1px solid var(--border);
+  }
+  .article-layout :global(.faq-item > summary) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    cursor: pointer;
+    list-style: none;
+  }
+  .article-layout :global(.faq-item > summary::-webkit-details-marker) {
+    display: none;
+  }
+  .article-layout :global(.faq-item > summary::after) {
+    flex: none;
+    color: var(--signature);
+    font-size: 1.5rem;
+    line-height: 1;
+    content: '+';
+  }
+  .article-layout :global(.faq-item[open] > summary::after) {
+    content: '\2212';
+  }
+  .article-layout :global(.faq-item > summary h3) {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.35;
+  }
+  .article-layout :global(.faq-item > summary:focus-visible) {
+    outline: 2px solid var(--signature);
+    outline-offset: 2px;
+  }
+  .article-layout :global(.faq-item > :not(summary)) {
+    margin: 0 0 1rem;
   }
   @media (max-width: 1023px) {
     .article-layout {
