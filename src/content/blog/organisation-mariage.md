@@ -2,7 +2,7 @@
 title: "Organisation mariage : étapes, budget et conseils pour tout préparer"
 description: "Organisez votre mariage étape par étape : budget, invités, lieu, prestataires et planning pour préparer sereinement votre journée."
 pubDate: 2026-09-25
-updatedDate: 2026-12-06
+updatedDate: 2026-12-31
 category: "organisation-mariage"
 draft: false
 ---
@@ -71,7 +71,7 @@ Demandez également ce qui est compris dans le prix : mobilier, vaisselle, netto
 
 Pour un mariage civil, la date se fixe aussi avec la mairie, une fois votre dossier complet. La publication des bans dure dix jours et la célébration a lieu au plus tôt le dixième jour qui suit, sauf dérogation, selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F930). Contactez donc la mairie dès que votre période se précise, pour vérifier qu’elle peut vous marier le jour où votre lieu de réception est libre. Préparez en même temps [les pièces à fournir pour le dossier de mariage](/blog/dossier-mariage-civil/).
 
-Dès que la date et le lieu sont réservés, vous pouvez [envoyer un save the date à vos invités](/blog/save-the-date-mariage/), surtout à ceux qui doivent organiser un voyage.
+Dès que la date et le lieu sont réservés, vous pouvez [envoyer un save the date à vos invités](/blog/save-the-date-mariage/), surtout à ceux qui doivent organiser un voyage. Pour regrouper la date, le programme et les réponses au même endroit, vous pouvez aussi créer un site de mariage : j’ai relevé [les prix, les limites et les alternatives de Wix pour un site de mariage](/blog/avis-wix-site-mariage/).
 
 ## Réserver les prestataires essentiels
 

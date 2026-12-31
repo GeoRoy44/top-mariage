@@ -2,7 +2,7 @@
 title: "Save the date mariage : quand l’envoyer, à qui et quoi écrire"
 description: "Envoyez votre save the date 8 à 12 mois avant le jour J, 12 mois ou plus pour un mariage à l’étranger. Qui le reçoit, carte ou numérique, et 8 textes à adapter."
 pubDate: 2026-11-30
-updatedDate: 2026-11-30
+updatedDate: 2026-12-31
 category: "organisation-mariage"
 tags:
   - save the date mariage
@@ -108,6 +108,8 @@ Les deux formats fonctionnent. Le choix dépend surtout de vos invités et de la
 Vous pouvez aussi mélanger les formats : une carte pour les grands-parents, un message pour les amis. Gardez simplement le même canal entre le save the date et le faire-part pour chaque invité. Une personne qui a reçu une carte par la poste cherchera le faire-part dans sa boîte aux lettres et risque de passer à côté d’un e-mail.
 
 Un save the date par e-mail ou par message est tout à fait accepté. Écrivez plutôt à chaque proche qu’à un groupe : dans un message collectif, chaque invité voit la liste de tous les autres.
+
+Si vous optez pour un site de mariage, comparez d’abord les prix et les limites de la version gratuite : je les détaille dans mon [avis sur Wix pour un site de mariage](/blog/avis-wix-site-mariage/).
 
 <a id="contenu"></a>
 
